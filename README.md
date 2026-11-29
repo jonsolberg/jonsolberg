@@ -28,7 +28,7 @@ A metronome you feel: it buzzes the beat on your Garmin watch.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/strymoniridiumcontrol"><img src="assets/iridium.webp" alt="Iridium Control" width="100%"></a>
 <h3>🎛️ <a href="https://github.com/jonsolberg/strymoniridiumcontrol">Iridium Control</a></h3>
-<sub>Web · Android · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/tag/v1.1.9">v1.1.9</a></sub><br>
+<sub>Web · Android · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/tag/v1.2.0">v1.2.0</a></sub><br>
 Editor and 300-preset library for the Strymon Iridium.<br>
 <sub><a href="https://jonsolberg.github.io/strymoniridiumcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/latest/download/IridiumControl.apk">Android app</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol">Source</a></sub>
 </td>
@@ -81,14 +81,14 @@ DIY MIDI foot switch you set up in the browser: pick your pedal, pick a command 
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/levain"><img src="assets/levain.webp" alt="Levain" width="100%"></a>
 <h3>🍞 <a href="https://github.com/jonsolberg/levain">Levain</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.6">v1.6</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.7">v1.7</a></sub><br>
 Bread calculator with baker's percentages and step timers.<br>
 <sub><a href="https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk">Android app</a> · <a href="https://github.com/jonsolberg/levain">Source</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/lamell"><img src="assets/lamell.webp" alt="Lamell" width="100%"></a>
 <h3>🍄 <a href="https://github.com/jonsolberg/lamell">Lamell</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.3">v1.3</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.4">v1.4</a></sub><br>
 Offline field guide to Swedish mushrooms with image recognition.<br>
 <sub><a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk">Android app</a> · <a href="https://github.com/jonsolberg/lamell">Source</a></sub>
 </td>
@@ -138,13 +138,13 @@ Point-and-click: get Barnaby off Santa's Naughty List.<br>
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>✨ <a href="https://github.com/jonsolberg/SM_i_skog_results_reporter">SM_i_skog_results_reporter</a></h3>
-<sub><a href="https://github.com/jonsolberg/SM_i_skog_results_reporter">Source</a></sub>
-</td>
-<td width="50%" valign="top">
 <h3>✨ <a href="https://github.com/jonsolberg/side_b">side_b</a></h3>
 An Android Portastudio and sonic sketch pad for musiscians on the go<br>
 <sub><a href="https://github.com/jonsolberg/side_b">Source</a></sub>
+</td>
+<td width="50%" valign="top">
+<h3>✨ <a href="https://github.com/jonsolberg/SM_i_skog_results_reporter">SM_i_skog_results_reporter</a></h3>
+<sub><a href="https://github.com/jonsolberg/SM_i_skog_results_reporter">Source</a></sub>
 </td>
 </tr>
 </table>
