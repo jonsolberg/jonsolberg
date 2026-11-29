@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://jonsolberg.se:8080">🌐 Website</a> &nbsp;·&nbsp; <a href="https://jonsolberg.se:8080/tools.html">🧰 Tools</a> &nbsp;·&nbsp; <a href="https://jonsolberg.se:8080/music.html">🎸 Music</a> &nbsp;·&nbsp; <a href="https://jonsolberg.se:8080/games.html">🎮 Games</a> &nbsp;·&nbsp; <a href="https://ko-fi.com/jonsolberg">❤️ Support me</a> &nbsp;·&nbsp; <a href="mailto:github@jonsolberg.se">✉️ github@jonsolberg.se</a></p>
 
-<p align="center"><i>I make free apps for musicians – pedal editors, a chord and scale toolbox, a metronome for your watch – plus a few everyday helpers and some games you can play in the browser. The apps are open source under GPL v3.</i></p>
+<p align="center"><i>I make free apps for musicians – pedal editors, a four-track portastudio, a chord and scale toolbox, a metronome for your watch – plus a few everyday helpers and some games you can play in the browser. The apps are open source under GPL v3.</i></p>
 <p align="center">By day I work with IT strategy, requirements and information architecture – see my <a href="https://jonsolberg.se:8080">portfolio and CV</a>.</p>
 
 <h2 align="center">🎸 For musicians</h2>
@@ -17,14 +17,21 @@ Chords, tuner, scales and progressions for every string instrument.<br>
 <sub><a href="https://github.com/jonsolberg/plektrum/releases/latest/download/Plektrum.apk">Android app</a> · <a href="https://github.com/jonsolberg/plektrum">Source</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/jonsolberg/Side-B"><img src="assets/sideb.webp" alt="Side B" width="100%"></a>
+<h3>📼 <a href="https://github.com/jonsolberg/Side-B">Side B</a></h3>
+<sub>Android · <a href="https://github.com/jonsolberg/Side-B/releases/tag/v1.1">v1.1</a></sub><br>
+A four-track portastudio in your phone for catching ideas.<br>
+<sub><a href="https://github.com/jonsolberg/Side-B/releases/latest/download/SideB.apk">Android app</a> · <a href="https://github.com/jonsolberg/Side-B">Source</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/tactus"><img src="assets/tactus.webp" alt="Tactus" width="100%"></a>
 <h3>⌚ <a href="https://github.com/jonsolberg/tactus">Tactus</a></h3>
 <sub>Garmin Connect IQ · <a href="https://github.com/jonsolberg/tactus/releases/tag/v1.0.0">v1.0.0</a></sub><br>
 A metronome you feel: it buzzes the beat on your Garmin watch.<br>
 <sub><a href="https://apps.garmin.com/apps/4fb22149-d95c-454f-a482-f644301c5345">Connect IQ Store</a> · <a href="https://github.com/jonsolberg/tactus">Source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/strymoniridiumcontrol"><img src="assets/iridium.webp" alt="Iridium Control" width="100%"></a>
 <h3>🎛️ <a href="https://github.com/jonsolberg/strymoniridiumcontrol">Iridium Control</a></h3>
@@ -32,6 +39,8 @@ A metronome you feel: it buzzes the beat on your Garmin watch.<br>
 Editor and 300-preset library for the Strymon Iridium.<br>
 <sub><a href="https://jonsolberg.github.io/strymoniridiumcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/latest/download/IridiumControl.apk">Android app</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol">Source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/wamplerterraformcontrol"><img src="assets/terraform.webp" alt="Terraform Control" width="100%"></a>
 <h3>🌀 <a href="https://github.com/jonsolberg/wamplerterraformcontrol">Terraform Control</a></h3>
@@ -39,8 +48,6 @@ Editor and 300-preset library for the Strymon Iridium.<br>
 Editor and presets for the Wampler Terraform pedal.<br>
 <sub><a href="https://jonsolberg.github.io/wamplerterraformcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/wamplerterraformcontrol/releases/latest/download/TerraformControl.apk">Android app</a> · <a href="https://github.com/jonsolberg/wamplerterraformcontrol">Source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/hxstompcontrol"><img src="assets/hxstomp-v6.webp" alt="HX Stomp Control" width="100%"></a>
 <h3>🎚️ <a href="https://github.com/jonsolberg/hxstompcontrol">HX Stomp Control</a></h3>
@@ -48,6 +55,8 @@ Editor and presets for the Wampler Terraform pedal.<br>
 Play and edit the Line 6 HX Stomp from your phone or browser.<br>
 <sub><a href="https://jonsolberg.github.io/hxstompcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/hxstompcontrol/releases/latest/download/HXStompControl.apk">Android app (test)</a> · <a href="https://github.com/jonsolberg/hxstompcontrol">Source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/rc500editor"><img src="assets/rc500.webp" alt="RC-500 Editor" width="100%"></a>
 <h3>🔁 <a href="https://github.com/jonsolberg/rc500editor">RC-500 Editor</a></h3>
@@ -55,8 +64,6 @@ Play and edit the Line 6 HX Stomp from your phone or browser.<br>
 Editor and live control for the BOSS RC-500 looper over its USB port.<br>
 <sub><a href="https://jonsolberg.github.io/rc500editor/">Web editor</a> · <a href="https://github.com/jonsolberg/rc500editor/releases/latest/download/RC500Editor.apk">Android app</a> · <a href="https://github.com/jonsolberg/rc500editor">Source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/efx-le-loop-swither-editor"><img src="assets/efx-le.webp" alt="EFX-LE Editor" width="100%"></a>
 <h3>🔀 <a href="https://github.com/jonsolberg/efx-le-loop-swither-editor">EFX-LE Editor</a></h3>
@@ -64,6 +71,8 @@ Editor and live control for the BOSS RC-500 looper over its USB port.<br>
 Editor and live control for the Musicom Lab EFX-LE loop switcher.<br>
 <sub><a href="https://jonsolberg.github.io/efx-le-loop-swither-editor/">Web editor</a> · <a href="https://github.com/jonsolberg/efx-le-loop-swither-editor">Source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/midi_muppet_max"><img src="assets/midimuppet-editor.webp" alt="MIDI Muppet Max" width="100%"></a>
 <h3>🎹 <a href="https://github.com/jonsolberg/midi_muppet_max">MIDI Muppet Max</a></h3>
@@ -71,6 +80,7 @@ Editor and live control for the Musicom Lab EFX-LE loop switcher.<br>
 DIY MIDI foot switch you set up in the browser: pick your pedal, pick a command for every switch.<br>
 <sub><a href="https://jonsolberg.github.io/midi_muppet_max/">Web editor</a> · <a href="https://github.com/jonsolberg/midi_muppet_max/releases/latest/download/MidiMuppetMax.apk">Android app</a> · <a href="https://github.com/jonsolberg/midi_muppet_max#hardware">Build guide</a> · <a href="https://github.com/jonsolberg/midi_muppet_max">Source</a></sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -138,14 +148,10 @@ Point-and-click: get Barnaby off Santa's Naughty List.<br>
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>✨ <a href="https://github.com/jonsolberg/side_b">side_b</a></h3>
-An Android Portastudio and sonic sketch pad for musiscians on the go<br>
-<sub><a href="https://github.com/jonsolberg/side_b">Source</a></sub>
-</td>
-<td width="50%" valign="top">
 <h3>✨ <a href="https://github.com/jonsolberg/SM_i_skog_results_reporter">SM_i_skog_results_reporter</a></h3>
 <sub><a href="https://github.com/jonsolberg/SM_i_skog_results_reporter">Source</a></sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
