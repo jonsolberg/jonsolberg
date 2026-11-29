@@ -32,6 +32,10 @@
    "version": "1.7",
    "date": "2026-11-29"
   },
+  "lamell": {
+   "version": "1.4",
+   "date": "2026-11-29"
+  },
   "tea-timer": {
    "version": "1.5",
    "date": "2026-11-22"
@@ -46,6 +50,15 @@
   }
  },
  "updates": [
+  {
+   "date": "2026-11-29",
+   "time": "10:17",
+   "repo": "lamell",
+   "title": "Lamell 1.4",
+   "text": "Script and workflow for GBIF taxon keys; GBIF taxon keys; Maps for finds and distribution (OpenStreetMap, GBIF), sorting, clearer poison warnings; Drop Svamp…",
+   "url": "https://github.com/jonsolberg/lamell/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-11-29",
    "time": "10:14",
@@ -165,6 +178,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-11-29",
+   "time": "10:17",
+   "repo": "lamell",
+   "app": "Lamell",
+   "version": "1.4",
+   "text": "Script and workflow for GBIF taxon keys; GBIF taxon keys; Maps for finds and distribution (OpenStreetMap, GBIF), sorting, clearer poison warnings; Drop Svamp…",
+   "url": "https://github.com/jonsolberg/lamell/releases"
+  },
   {
    "date": "2026-11-29",
    "time": "10:14",
