@@ -41,15 +41,37 @@
    "date": "2026-11-22"
   },
   "wallpaper": {
-   "version": "Android 1.5 · Linux 1.6 · Windows 1.11",
-   "date": "2026-11-22"
+   "version": "Android 1.5 · Linux 1.6 · Windows 1.12",
+   "date": "2026-11-29"
   },
   "efx-le-loop-swither-editor": {
    "version": "1.0",
    "date": "2026-11-22"
+  },
+  "Side-B": {
+   "version": "1.1",
+   "date": "2026-11-29"
   }
  },
  "updates": [
+  {
+   "date": "2026-11-29",
+   "time": "21:55",
+   "repo": "wallpaper",
+   "title": "Wallpapers Android 1.5 · Linux 1.6 · Windows 1.12",
+   "text": "Choose where the wallpaper goes – desktop, lock screen or both; Fix variable name clash",
+   "url": "https://github.com/jonsolberg/wallpaper/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-11-29",
+   "time": "20:33",
+   "repo": "Side-B",
+   "title": "Side B 1.1",
+   "text": "Side B: four-track portastudio for Android; Freeze latency per take, silence tracks being recorded over, fewer relayouts; Keep the tape zoom when closing the…",
+   "url": "https://github.com/jonsolberg/Side-B/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-11-29",
    "time": "10:17",
@@ -178,6 +200,24 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-11-29",
+   "time": "21:55",
+   "repo": "wallpaper",
+   "app": "Wallpapers",
+   "version": "Android 1.5 · Linux 1.6 · Windows 1.12",
+   "text": "Choose where the wallpaper goes – desktop, lock screen or both; Fix variable name clash",
+   "url": "https://github.com/jonsolberg/wallpaper/releases"
+  },
+  {
+   "date": "2026-11-29",
+   "time": "20:33",
+   "repo": "Side-B",
+   "app": "Side B",
+   "version": "1.1",
+   "text": "Side B: four-track portastudio for Android; Freeze latency per take, silence tracks being recorded over, fewer relayouts; Keep the tape zoom when closing the…",
+   "url": "https://github.com/jonsolberg/Side-B/releases"
+  },
   {
    "date": "2026-11-29",
    "time": "10:17",
