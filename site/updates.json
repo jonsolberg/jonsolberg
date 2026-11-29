@@ -5,8 +5,8 @@
    "date": "2026-11-22"
   },
   "strymoniridiumcontrol": {
-   "version": "1.1.9",
-   "date": "2026-11-22"
+   "version": "1.2.0",
+   "date": "2026-11-29"
   },
   "wamplerterraformcontrol": {
    "version": "1.0.6",
@@ -29,8 +29,8 @@
    "date": "2026-11-16"
   },
   "levain": {
-   "version": "1.6",
-   "date": "2026-11-22"
+   "version": "1.7",
+   "date": "2026-11-29"
   },
   "tea-timer": {
    "version": "1.5",
@@ -46,6 +46,24 @@
   }
  },
  "updates": [
+  {
+   "date": "2026-11-29",
+   "time": "10:14",
+   "repo": "strymoniridiumcontrol",
+   "title": "Iridium Control 1.2.0",
+   "text": "Open the app when the Iridium is plugged in; Keep the screen on while connected",
+   "url": "https://github.com/jonsolberg/strymoniridiumcontrol/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-11-29",
+   "time": "10:14",
+   "repo": "levain",
+   "title": "Levain 1.7",
+   "text": "Tabs, and remove the stray line at the bottom",
+   "url": "https://github.com/jonsolberg/levain/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-11-22",
    "time": "21:24",
@@ -147,6 +165,24 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-11-29",
+   "time": "10:14",
+   "repo": "levain",
+   "app": "Levain",
+   "version": "1.7",
+   "text": "Tabs, and remove the stray line at the bottom",
+   "url": "https://github.com/jonsolberg/levain/releases"
+  },
+  {
+   "date": "2026-11-29",
+   "time": "10:14",
+   "repo": "strymoniridiumcontrol",
+   "app": "Iridium Control",
+   "version": "1.2.0",
+   "text": "Open the app when the Iridium is plugged in; Keep the screen on while connected",
+   "url": "https://github.com/jonsolberg/strymoniridiumcontrol/releases"
+  },
   {
    "date": "2026-11-22",
    "time": "21:24",
