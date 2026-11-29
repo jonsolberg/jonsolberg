@@ -137,8 +137,7 @@ def main():
         h = ['<td width="50%" valign="top">']
         if p.get("image"):
             h.append(f'<a href="{main}"><img src="{p["image"]}" alt="{esc(p["name"])}" width="100%"></a>')
-        # Bold text, not a heading: GitHub adds a permalink icon to every heading.
-        h.append(f'<p><b>{p.get("emoji", "")} <a href="{main}">{esc(p["name"])}</a></b></p>')
+        h.append(f'<h3>{p.get("emoji", "")} <a href="{main}">{esc(p["name"])}</a></h3>')
         if meta:
             h.append("<sub>" + " · ".join(meta) + "</sub><br>")
         if tagline:
