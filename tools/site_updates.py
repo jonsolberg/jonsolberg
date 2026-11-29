@@ -14,7 +14,7 @@ TZ = ZoneInfo('Europe/Stockholm')
 APPS = {
     'plektrum': 'Plektrum', 'strymoniridiumcontrol': 'Iridium Control', 'wamplerterraformcontrol': 'Terraform Control',
     'rc500editor': 'RC-500 Editor', 'hxstompcontrol': 'HX Stomp Control', 'midi_muppet_max': 'MIDI Muppet Max',
-    'tactus': 'Tactus', 'levain': 'Levain', 'tea-timer': 'Tea Timer', 'wallpaper': 'Wallpapers',
+    'tactus': 'Tactus', 'levain': 'Levain', 'lamell': 'Lamell', 'tea-timer': 'Tea Timer', 'wallpaper': 'Wallpapers',
     'efx-le-loop-swither-editor': 'EFX-LE Editor',
 }
 DAYS_PER_APP = 6
