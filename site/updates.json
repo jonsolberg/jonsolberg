@@ -49,16 +49,16 @@
    "date": "2026-11-22"
   },
   "Side-B": {
-   "version": "3.2",
+   "version": "3.3",
    "date": "2026-11-30"
   }
  },
  "updates": [
   {
    "date": "2026-11-30",
-   "time": "05:32",
+   "time": "16:14",
    "repo": "Side-B",
-   "title": "Side B 3.2",
+   "title": "Side B 3.3",
    "text": "Foot switch/MIDI, MIDI clock, takes, range editing, background recording; Demo shots for round 2; Foot switch control (MIDI and Bluetooth keys, learnable), M…",
    "url": "https://github.com/jonsolberg/Side-B/releases",
    "kind": "update"
@@ -209,6 +209,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-11-30",
+   "time": "16:14",
+   "repo": "Side-B",
+   "app": "Side B",
+   "version": "3.3",
+   "text": "Foot switch/MIDI, MIDI clock, takes, range editing, background recording; Demo shots for round 2; Foot switch control (MIDI and Bluetooth keys, learnable), M…",
+   "url": "https://github.com/jonsolberg/Side-B/releases"
+  },
   {
    "date": "2026-11-30",
    "time": "05:32",
