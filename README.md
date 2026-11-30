@@ -19,7 +19,7 @@ Chords, tuner, scales and progressions for every string instrument.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/Side-B"><img src="assets/sideb.webp" alt="Side B" width="100%"></a>
 <h3>📼 <a href="https://github.com/jonsolberg/Side-B">Side B</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/Side-B/releases/tag/v3.2">v3.2</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/Side-B/releases/tag/v3.3">v3.3</a></sub><br>
 An eight-track portastudio in your phone for catching ideas.<br>
 <sub><a href="https://github.com/jonsolberg/Side-B/releases/latest/download/SideB.apk">Android app</a> · <a href="https://github.com/jonsolberg/Side-B">Source</a></sub>
 </td>
@@ -83,7 +83,7 @@ DIY MIDI foot switch you set up in the browser: pick your pedal, pick a command 
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/trampa"><img src="assets/trampa.webp" alt="Trampa" width="100%"></a>
 <h3>🦶 <a href="https://github.com/jonsolberg/trampa">Trampa</a></h3>
-<sub>ESP32 · DIY · <a href="https://github.com/jonsolberg/trampa/releases/tag/v1.0.0">v1.0.0</a></sub><br>
+<sub>ESP32 · DIY · <a href="https://github.com/jonsolberg/trampa/releases/tag/v1.1.0">v1.1.0</a></sub><br>
 DIY ESP32 Bluetooth foot switch: page turner, keyboard or MIDI controller, set up in the browser.<br>
 <sub><a href="https://jonsolberg.github.io/trampa/">Web editor</a> · <a href="https://github.com/jonsolberg/trampa/tree/main/hardware">Build guide</a> · <a href="https://github.com/jonsolberg/trampa">Source</a></sub>
 </td>
