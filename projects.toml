@@ -138,6 +138,17 @@ blurb = "A DIY Arduino MIDI foot switch with four buttons (or two, as MIDI Muppe
 platform = "Arduino · DIY · Android"
 links = [ ["Web editor", "https://jonsolberg.github.io/midi_muppet_max/"], ["Android app", "https://github.com/jonsolberg/midi_muppet_max/releases/latest/download/MidiMuppetMax.apk"], ["Build guide", "https://github.com/jonsolberg/midi_muppet_max#hardware"] ]
 
+[[project]]
+repo = "trampa"
+name = "Trampa"
+image = "assets/trampa.webp"
+tagline = "DIY ESP32 Bluetooth foot switch: page turner, keyboard or MIDI controller, set up in the browser."
+section = "music"
+emoji = "🦶"
+blurb = "A DIY ESP32 foot switch with two to four buttons in a 1590B box. Works as a Bluetooth keyboard (page turner for tabs and scores, foot switch for Side B, media keys) or as Bluetooth MIDI, with short and long press on every switch. Battery powered with automatic power-off; the pedal serves its own web editor over Wi-Fi."
+platform = "ESP32 · DIY"
+links = [ ["Build guide", "https://github.com/jonsolberg/trampa/tree/main/hardware"] ]
+
 # --- Everyday tools ------------------------------------------------------
 
 [[project]]
