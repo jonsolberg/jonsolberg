@@ -21,8 +21,8 @@
    "date": "2026-11-22"
   },
   "midi_muppet_max": {
-   "version": "2.1.1",
-   "date": "2026-11-22"
+   "version": "2.2.0",
+   "date": "2026-11-30"
   },
   "tactus": {
    "version": "1.0.0",
@@ -56,6 +56,15 @@
  "updates": [
   {
    "date": "2026-11-30",
+   "time": "19:27",
+   "repo": "midi_muppet_max",
+   "title": "MIDI Muppet Max 2.2.0",
+   "text": "Firmware 6 (2.2.0): program change flashes count from the number in the editor – 1 once, 2 twice, 3 three, 4 four times",
+   "url": "https://github.com/jonsolberg/midi_muppet_max/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-11-30",
    "time": "16:14",
    "repo": "Side-B",
    "title": "Side B 3.3",
@@ -83,15 +92,6 @@
   },
   {
    "date": "2026-11-29",
-   "time": "10:17",
-   "repo": "lamell",
-   "title": "Lamell 1.4",
-   "text": "Script and workflow for GBIF taxon keys; GBIF taxon keys; Maps for finds and distribution (OpenStreetMap, GBIF), sorting, clearer poison warnings; Drop Svamp…",
-   "url": "https://github.com/jonsolberg/lamell/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-11-29",
    "time": "10:14",
    "repo": "strymoniridiumcontrol",
    "title": "Iridium Control 1.2.0",
@@ -110,15 +110,6 @@
   },
   {
    "date": "2026-11-22",
-   "time": "21:24",
-   "repo": "wallpaper",
-   "title": "Wallpapers Android 1.5 · Linux 1.6 · Windows 1.11",
-   "text": "Copyright and GitHub links; Fixed-name .deb in releases; Check for new versions on GitHub; Preview pictures from the site's Images/thumbs folder",
-   "url": "https://github.com/jonsolberg/wallpaper/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-11-22",
    "time": "14:41",
    "repo": "wamplerterraformcontrol",
    "title": "Terraform Control 1.0.6",
@@ -129,37 +120,10 @@
   {
    "date": "2026-11-22",
    "time": "14:40",
-   "repo": "strymoniridiumcontrol",
-   "title": "Iridium Control 1.1.9",
-   "text": "About tab; Amp description under the amp bypass setting; Install note; Web editor: the pedal looks like the real one, as in the Android app; Web editor: squa…",
-   "url": "https://github.com/jonsolberg/strymoniridiumcontrol/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-11-22",
-   "time": "14:40",
    "repo": "hxstompcontrol",
    "title": "HX Stomp Control 0.2.5",
    "text": "About in Help (copyright, GitHub, jonsolberg.se, Support me); Keep the app clear of the status and navigation bars; Direct mode shows the pedal as a panel wi…",
    "url": "https://github.com/jonsolberg/hxstompcontrol/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-11-22",
-   "time": "14:40",
-   "repo": "midi_muppet_max",
-   "title": "MIDI Muppet Max 2.1.1",
-   "text": "Editor: more commands for the Strymon Iridium, BOSS MD-200 and RC-500, from the official MIDI documentation; Editor: MIDI Muppet Max in the MD-200 note; Andr…",
-   "url": "https://github.com/jonsolberg/midi_muppet_max/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-11-22",
-   "time": "14:40",
-   "repo": "levain",
-   "title": "Levain 1.6",
-   "text": "Copyright, GitHub and jonsolberg.se under Support; Check for new versions on GitHub",
-   "url": "https://github.com/jonsolberg/levain/releases",
    "kind": "update"
   },
   {
@@ -209,6 +173,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-11-30",
+   "time": "19:27",
+   "repo": "midi_muppet_max",
+   "app": "MIDI Muppet Max",
+   "version": "2.2.0",
+   "text": "Firmware 6 (2.2.0): program change flashes count from the number in the editor – 1 once, 2 twice, 3 three, 4 four times",
+   "url": "https://github.com/jonsolberg/midi_muppet_max/releases"
+  },
   {
    "date": "2026-11-30",
    "time": "16:14",
