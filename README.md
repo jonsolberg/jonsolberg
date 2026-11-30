@@ -19,7 +19,7 @@ Chords, tuner, scales and progressions for every string instrument.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/Side-B"><img src="assets/sideb.webp" alt="Side B" width="100%"></a>
 <h3>📼 <a href="https://github.com/jonsolberg/Side-B">Side B</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/Side-B/releases/tag/v2.3">v2.3</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/Side-B/releases/tag/v2.4">v2.4</a></sub><br>
 A four-track portastudio in your phone for catching ideas.<br>
 <sub><a href="https://github.com/jonsolberg/Side-B/releases/latest/download/SideB.apk">Android app</a> · <a href="https://github.com/jonsolberg/Side-B">Source</a></sub>
 </td>
