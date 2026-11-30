@@ -19,7 +19,7 @@ Chords, tuner, scales and progressions for every string instrument.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/Side-B"><img src="assets/sideb.webp" alt="Side B" width="100%"></a>
 <h3>📼 <a href="https://github.com/jonsolberg/Side-B">Side B</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/Side-B/releases/tag/v1.3">v1.3</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/Side-B/releases/tag/v2.1">v2.1</a></sub><br>
 A four-track portastudio in your phone for catching ideas.<br>
 <sub><a href="https://github.com/jonsolberg/Side-B/releases/latest/download/SideB.apk">Android app</a> · <a href="https://github.com/jonsolberg/Side-B">Source</a></sub>
 </td>
@@ -98,7 +98,7 @@ Bread calculator with baker's percentages and step timers.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/lamell"><img src="assets/lamell.webp" alt="Lamell" width="100%"></a>
 <h3>🍄 <a href="https://github.com/jonsolberg/lamell">Lamell</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.4">v1.4</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.6">v1.6</a></sub><br>
 Field guide to Swedish mushrooms with image recognition, distribution maps and a map of your finds.<br>
 <sub><a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk">Android app</a> · <a href="https://github.com/jonsolberg/lamell">Source</a></sub>
 </td>
