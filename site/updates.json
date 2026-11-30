@@ -33,8 +33,8 @@
    "date": "2026-11-29"
   },
   "lamell": {
-   "version": "1.4",
-   "date": "2026-11-29"
+   "version": "1.6",
+   "date": "2026-11-30"
   },
   "tea-timer": {
    "version": "1.5",
@@ -49,11 +49,38 @@
    "date": "2026-11-22"
   },
   "Side-B": {
-   "version": "1.1",
-   "date": "2026-11-29"
+   "version": "2.0.1",
+   "date": "2026-11-30"
   }
  },
  "updates": [
+  {
+   "date": "2026-11-30",
+   "time": "01:29",
+   "repo": "lamell",
+   "title": "Lamell 1.6",
+   "text": "Distribution map: keep GBIF finds visible when zoomed in (v1.5); Distribution map: larger hexagons and find markers when zoomed in (v1.6)",
+   "url": "https://github.com/jonsolberg/lamell/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "00:32",
+   "repo": "Side-B",
+   "title": "Side B 2.0.1",
+   "text": "Foot switch/MIDI, MIDI clock, takes, range editing, background recording; Demo shots for round 2; Foot switch control (MIDI and Bluetooth keys, learnable), M…",
+   "url": "https://github.com/jonsolberg/Side-B/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-11-29",
+   "time": "23:55",
+   "repo": "Side-B",
+   "title": "Side B 1.8",
+   "text": "Side B: four-track portastudio for Android; Freeze latency per take, silence tracks being recorded over, fewer relayouts; Keep the tape zoom when closing the…",
+   "url": "https://github.com/jonsolberg/Side-B/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-11-29",
    "time": "21:55",
@@ -61,15 +88,6 @@
    "title": "Wallpapers Android 1.5 · Linux 1.6 · Windows 1.12",
    "text": "Choose where the wallpaper goes – desktop, lock screen or both; Fix variable name clash",
    "url": "https://github.com/jonsolberg/wallpaper/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "20:33",
-   "repo": "Side-B",
-   "title": "Side B 1.1",
-   "text": "Side B: four-track portastudio for Android; Freeze latency per take, silence tracks being recorded over, fewer relayouts; Keep the tape zoom when closing the…",
-   "url": "https://github.com/jonsolberg/Side-B/releases",
    "kind": "update"
   },
   {
@@ -200,6 +218,33 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-11-30",
+   "time": "01:29",
+   "repo": "lamell",
+   "app": "Lamell",
+   "version": "1.6",
+   "text": "Distribution map: keep GBIF finds visible when zoomed in (v1.5); Distribution map: larger hexagons and find markers when zoomed in (v1.6)",
+   "url": "https://github.com/jonsolberg/lamell/releases"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "00:32",
+   "repo": "Side-B",
+   "app": "Side B",
+   "version": "2.0.1",
+   "text": "Foot switch/MIDI, MIDI clock, takes, range editing, background recording; Demo shots for round 2; Foot switch control (MIDI and Bluetooth keys, learnable), M…",
+   "url": "https://github.com/jonsolberg/Side-B/releases"
+  },
+  {
+   "date": "2026-11-29",
+   "time": "23:55",
+   "repo": "Side-B",
+   "app": "Side B",
+   "version": "1.8",
+   "text": "Side B: four-track portastudio for Android; Freeze latency per take, silence tracks being recorded over, fewer relayouts; Keep the tape zoom when closing the…",
+   "url": "https://github.com/jonsolberg/Side-B/releases"
+  },
   {
    "date": "2026-11-29",
    "time": "21:55",
