@@ -14,7 +14,7 @@ site = "https://jonsolberg.se:8080"
 kofi = "https://ko-fi.com/jonsolberg"
 email = "github@jonsolberg.se"
 
-intro = """I make free apps for musicians – pedal editors, a four-track portastudio, \
+intro = """I make free apps for musicians – pedal editors, an eight-track portastudio, \
 a chord and scale toolbox, a metronome for your watch – plus a few everyday helpers and some games you can play \
 in the browser. The apps are open source under GPL v3."""
 
@@ -53,10 +53,10 @@ links = [ ["Android app", "https://github.com/jonsolberg/plektrum/releases/lates
 repo = "Side-B"
 name = "Side B"
 image = "assets/sideb.webp"
-tagline = "A four-track portastudio in your phone for catching ideas."
+tagline = "An eight-track portastudio in your phone for catching ideas."
 section = "music"
 emoji = "📼"
-blurb = "Record from your pedalboard over USB-C or with the phone's microphone, overdub with count-in and metronome, punch in and loop, and mix with EQ, reverb and delay. Bounce tracks and export the mix or separate tracks as WAV or M4A."
+blurb = "Record from your pedalboard over USB-C or with the phone's microphone, overdub with count-in and metronome, punch in and loop, cut, copy and move sound right on the tape, and mix with EQ, reverb and delay. Bounce tracks and export the mix or separate tracks as WAV or M4A."
 platform = "Android"
 links = [ ["Android app", "https://github.com/jonsolberg/Side-B/releases/latest/download/SideB.apk"] ]
 

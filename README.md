@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://jonsolberg.se:8080">🌐 Website</a> &nbsp;·&nbsp; <a href="https://jonsolberg.se:8080/tools.html">🧰 Tools</a> &nbsp;·&nbsp; <a href="https://jonsolberg.se:8080/music.html">🎸 Music</a> &nbsp;·&nbsp; <a href="https://jonsolberg.se:8080/games.html">🎮 Games</a> &nbsp;·&nbsp; <a href="https://ko-fi.com/jonsolberg">❤️ Support me</a> &nbsp;·&nbsp; <a href="mailto:github@jonsolberg.se">✉️ github@jonsolberg.se</a></p>
 
-<p align="center"><i>I make free apps for musicians – pedal editors, a four-track portastudio, a chord and scale toolbox, a metronome for your watch – plus a few everyday helpers and some games you can play in the browser. The apps are open source under GPL v3.</i></p>
+<p align="center"><i>I make free apps for musicians – pedal editors, an eight-track portastudio, a chord and scale toolbox, a metronome for your watch – plus a few everyday helpers and some games you can play in the browser. The apps are open source under GPL v3.</i></p>
 <p align="center">By day I work with IT strategy, requirements and information architecture – see my <a href="https://jonsolberg.se:8080">portfolio and CV</a>.</p>
 
 <h2 align="center">🎸 For musicians</h2>
@@ -20,7 +20,7 @@ Chords, tuner, scales and progressions for every string instrument.<br>
 <a href="https://github.com/jonsolberg/Side-B"><img src="assets/sideb.webp" alt="Side B" width="100%"></a>
 <h3>📼 <a href="https://github.com/jonsolberg/Side-B">Side B</a></h3>
 <sub>Android · <a href="https://github.com/jonsolberg/Side-B/releases/tag/v2.4">v2.4</a></sub><br>
-A four-track portastudio in your phone for catching ideas.<br>
+An eight-track portastudio in your phone for catching ideas.<br>
 <sub><a href="https://github.com/jonsolberg/Side-B/releases/latest/download/SideB.apk">Android app</a> · <a href="https://github.com/jonsolberg/Side-B">Source</a></sub>
 </td>
 </tr>
