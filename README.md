@@ -76,16 +76,16 @@ Editor and live control for the Musicom Lab EFX-LE loop switcher.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/midi_muppet_max"><img src="assets/midimuppet-editor.webp" alt="MIDI Muppet Max" width="100%"></a>
 <h3>🎹 <a href="https://github.com/jonsolberg/midi_muppet_max">MIDI Muppet Max</a></h3>
-<sub>Arduino · DIY · Android · <a href="https://github.com/jonsolberg/midi_muppet_max/releases/tag/v2.1.1">v2.1.1</a></sub><br>
+<sub>Arduino · DIY · Android · <a href="https://github.com/jonsolberg/midi_muppet_max/releases/tag/v2.2.0">v2.2.0</a></sub><br>
 DIY MIDI foot switch you set up in the browser: pick your pedal, pick a command for every switch.<br>
 <sub><a href="https://jonsolberg.github.io/midi_muppet_max/">Web editor</a> · <a href="https://github.com/jonsolberg/midi_muppet_max/releases/latest/download/MidiMuppetMax.apk">Android app</a> · <a href="https://github.com/jonsolberg/midi_muppet_max#hardware">Build guide</a> · <a href="https://github.com/jonsolberg/midi_muppet_max">Source</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/jonsolberg/trampa"><img src="assets/trampa.webp" alt="Trampa" width="100%"></a>
-<h3>🦶 <a href="https://github.com/jonsolberg/trampa">Trampa</a></h3>
-<sub>ESP32 · DIY · <a href="https://github.com/jonsolberg/trampa/releases/tag/v1.1.0">v1.1.0</a></sub><br>
+<a href="https://github.com/jonsolberg/Trampa"><img src="assets/trampa.webp" alt="Trampa" width="100%"></a>
+<h3>🦶 <a href="https://github.com/jonsolberg/Trampa">Trampa</a></h3>
+<sub>ESP32 · DIY · <a href="https://github.com/jonsolberg/Trampa/releases/tag/v1.1.0">v1.1.0</a></sub><br>
 DIY ESP32 Bluetooth foot switch: page turner, keyboard or MIDI controller, set up in the browser.<br>
-<sub><a href="https://jonsolberg.github.io/trampa/">Web editor</a> · <a href="https://github.com/jonsolberg/trampa/tree/main/hardware">Build guide</a> · <a href="https://github.com/jonsolberg/trampa">Source</a></sub>
+<sub><a href="https://jonsolberg.github.io/trampa/">Web editor</a> · <a href="https://github.com/jonsolberg/trampa/tree/main/hardware">Build guide</a> · <a href="https://github.com/jonsolberg/Trampa">Source</a></sub>
 </td>
 </tr>
 </table>
