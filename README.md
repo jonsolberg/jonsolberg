@@ -85,7 +85,7 @@ DIY MIDI foot switch you set up in the browser: pick your pedal, pick a command 
 <h3>🦶 <a href="https://github.com/jonsolberg/Trampa">Trampa</a></h3>
 <sub>ESP32 · DIY · <a href="https://github.com/jonsolberg/Trampa/releases/tag/v1.1.0">v1.1.0</a></sub><br>
 DIY ESP32 Bluetooth foot switch: page turner, keyboard or MIDI controller, set up in the browser.<br>
-<sub><a href="https://jonsolberg.github.io/Trampa/">Web editor</a> · <a href="https://github.com/jonsolberg/trampa/tree/main/hardware">Build guide</a> · <a href="https://github.com/jonsolberg/Trampa">Source</a></sub>
+<sub><a href="https://jonsolberg.github.io/trampa/">Web editor</a> · <a href="https://github.com/jonsolberg/trampa/tree/main/hardware">Build guide</a> · <a href="https://github.com/jonsolberg/Trampa">Source</a></sub>
 </td>
 </tr>
 </table>
