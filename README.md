@@ -97,7 +97,7 @@ DIY ESP32 Bluetooth foot switch: page turner, keyboard or MIDI controller, set u
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/levain"><img src="assets/levain.webp" alt="Levain" width="100%"></a>
 <h3>🍞 <a href="https://github.com/jonsolberg/levain">Levain</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.7.2">v1.7.2</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.8">v1.8</a></sub><br>
 Bread calculator with baker's percentages and step timers.<br>
 <sub><a href="https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk">Android app</a> · <a href="https://github.com/jonsolberg/levain">Source</a></sub>
 </td>
@@ -113,7 +113,7 @@ Field guide to Swedish mushrooms with image recognition, distribution maps and a
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/tea-timer"><img src="assets/teatimer.webp" alt="Tea Timer" width="100%"></a>
 <h3>🍵 <a href="https://github.com/jonsolberg/tea-timer">Tea Timer</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/tea-timer/releases/tag/v1.5.1">v1.5.1</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/tea-timer/releases/tag/v1.6">v1.6</a></sub><br>
 Steep times and temperatures for eleven kinds of tea.<br>
 <sub><a href="https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer.apk">Android app</a> · <a href="https://github.com/jonsolberg/tea-timer">Source</a></sub>
 </td>
