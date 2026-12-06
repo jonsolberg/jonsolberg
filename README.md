@@ -12,7 +12,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/plektrum"><img src="assets/plektrum.webp" alt="Plektrum" width="100%"></a>
 <h3>🎸 <a href="https://github.com/jonsolberg/plektrum">Plektrum</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/plektrum/releases/tag/v1.38">v1.38</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/plektrum/releases/tag/v1.39">v1.39</a></sub><br>
 Chords, tuner, scales and progressions for every string instrument.<br>
 <sub><a href="https://github.com/jonsolberg/plektrum/releases/latest/download/Plektrum.apk">Android app</a> · <a href="https://github.com/jonsolberg/plektrum">Source</a></sub>
 </td>
@@ -76,7 +76,7 @@ Editor and live control for the Musicom Lab EFX-LE loop switcher.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/midi_muppet_max"><img src="assets/midimuppet-editor.webp" alt="MIDI Muppet Max" width="100%"></a>
 <h3>🎹 <a href="https://github.com/jonsolberg/midi_muppet_max">MIDI Muppet Max</a></h3>
-<sub>Arduino · DIY · Android · <a href="https://github.com/jonsolberg/midi_muppet_max/releases/tag/v2.2.0">v2.2.0</a></sub><br>
+<sub>Arduino · DIY · Android · <a href="https://github.com/jonsolberg/midi_muppet_max/releases/tag/v2.3.0">v2.3.0</a></sub><br>
 DIY MIDI foot switch you set up in the browser: pick your pedal, pick a command for every switch.<br>
 <sub><a href="https://jonsolberg.github.io/midi_muppet_max/">Web editor</a> · <a href="https://github.com/jonsolberg/midi_muppet_max/releases/latest/download/MidiMuppetMax.apk">Android app</a> · <a href="https://github.com/jonsolberg/midi_muppet_max#hardware">Build guide</a> · <a href="https://github.com/jonsolberg/midi_muppet_max">Source</a></sub>
 </td>
@@ -97,14 +97,14 @@ DIY ESP32 Bluetooth foot switch: page turner, keyboard or MIDI controller, set u
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/levain"><img src="assets/levain.webp" alt="Levain" width="100%"></a>
 <h3>🍞 <a href="https://github.com/jonsolberg/levain">Levain</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.7">v1.7</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.7.1">v1.7.1</a></sub><br>
 Bread calculator with baker's percentages and step timers.<br>
 <sub><a href="https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk">Android app</a> · <a href="https://github.com/jonsolberg/levain">Source</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/lamell"><img src="assets/lamell.webp" alt="Lamell" width="100%"></a>
 <h3>🍄 <a href="https://github.com/jonsolberg/lamell">Lamell</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.6">v1.6</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.9">v1.9</a></sub><br>
 Field guide to Swedish mushrooms with image recognition, distribution maps and a map of your finds.<br>
 <sub><a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk">Android app</a> · <a href="https://github.com/jonsolberg/lamell">Source</a></sub>
 </td>
