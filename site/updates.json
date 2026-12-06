@@ -29,7 +29,7 @@
    "date": "2026-11-16"
   },
   "levain": {
-   "version": "1.7.2",
+   "version": "1.8",
    "date": "2026-12-06"
   },
   "lamell": {
@@ -37,7 +37,7 @@
    "date": "2026-12-06"
   },
   "tea-timer": {
-   "version": "1.5.1",
+   "version": "1.6",
    "date": "2026-12-06"
   },
   "wallpaper": {
@@ -56,20 +56,20 @@
  "updates": [
   {
    "date": "2026-12-06",
-   "time": "14:49",
-   "repo": "levain",
-   "title": "Levain 1.7.2",
-   "text": "Keep the tab bar visible while typing; New app icon with shading and detail, plus a themed icon (1.7.2)",
-   "url": "https://github.com/jonsolberg/levain/releases",
+   "time": "15:04",
+   "repo": "tea-timer",
+   "title": "Tea Timer 1.6",
+   "text": "New app icon with shading and detail, plus a themed icon (1.5.1); Auto, light or dark theme, and the support links no longer wrap",
+   "url": "https://github.com/jonsolberg/tea-timer/releases",
    "kind": "update"
   },
   {
    "date": "2026-12-06",
-   "time": "14:49",
-   "repo": "tea-timer",
-   "title": "Tea Timer 1.5.1",
-   "text": "New app icon with shading and detail, plus a themed icon (1.5.1)",
-   "url": "https://github.com/jonsolberg/tea-timer/releases",
+   "time": "14:57",
+   "repo": "levain",
+   "title": "Levain 1.8",
+   "text": "Keep the tab bar visible while typing; New app icon with shading and detail, plus a themed icon (1.7.2); Feels like an app – fixed tab bar that follows the k…",
+   "url": "https://github.com/jonsolberg/levain/releases",
    "kind": "update"
   },
   {
@@ -145,15 +145,6 @@
    "kind": "update"
   },
   {
-   "date": "2026-11-29",
-   "time": "10:14",
-   "repo": "levain",
-   "title": "Levain 1.7",
-   "text": "Tabs, and remove the stray line at the bottom",
-   "url": "https://github.com/jonsolberg/levain/releases",
-   "kind": "update"
-  },
-  {
    "date": "2026-11-22",
    "time": "14:41",
    "repo": "wamplerterraformcontrol",
@@ -218,6 +209,24 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-06",
+   "time": "15:04",
+   "repo": "tea-timer",
+   "app": "Tea Timer",
+   "version": "1.6",
+   "text": "New app icon with shading and detail, plus a themed icon (1.5.1); Auto, light or dark theme, and the support links no longer wrap",
+   "url": "https://github.com/jonsolberg/tea-timer/releases"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "14:57",
+   "repo": "levain",
+   "app": "Levain",
+   "version": "1.8",
+   "text": "Keep the tab bar visible while typing; New app icon with shading and detail, plus a themed icon (1.7.2); Feels like an app – fixed tab bar that follows the k…",
+   "url": "https://github.com/jonsolberg/levain/releases"
+  },
   {
    "date": "2026-12-06",
    "time": "14:49",
