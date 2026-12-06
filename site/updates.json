@@ -5,8 +5,8 @@
    "date": "2026-12-06"
   },
   "strymoniridiumcontrol": {
-   "version": "1.2.0",
-   "date": "2026-11-29"
+   "version": "1.2.2",
+   "date": "2026-12-06"
   },
   "wamplerterraformcontrol": {
    "version": "1.0.6",
@@ -33,7 +33,7 @@
    "date": "2026-12-06"
   },
   "lamell": {
-   "version": "1.9",
+   "version": "1.12",
    "date": "2026-12-06"
   },
   "tea-timer": {
@@ -56,20 +56,29 @@
  "updates": [
   {
    "date": "2026-12-06",
-   "time": "03:03",
-   "repo": "midi_muppet_max",
-   "title": "MIDI Muppet Max 2.4.0",
-   "text": "Firmware 7 (2.3.0): MIDI clock and tap tempo; Firmware 8 (2.4.0): pages and up to four commands per press",
-   "url": "https://github.com/jonsolberg/midi_muppet_max/releases",
+   "time": "11:37",
+   "repo": "strymoniridiumcontrol",
+   "title": "Iridium Control 1.2.2",
+   "text": "Refresh contributors; New app icon; App icon of the pedal itself; App icon: square pedal, like the real Iridium",
+   "url": "https://github.com/jonsolberg/strymoniridiumcontrol/releases",
    "kind": "update"
   },
   {
    "date": "2026-12-06",
-   "time": "02:47",
+   "time": "11:33",
    "repo": "lamell",
-   "title": "Lamell 1.9",
+   "title": "Lamell 1.12",
    "text": "Describe the mushroom: a key that ranks species from a description, combined with image recognition (v1.7); Key: sections, colour chips, one row per species,…",
    "url": "https://github.com/jonsolberg/lamell/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "03:03",
+   "repo": "midi_muppet_max",
+   "title": "MIDI Muppet Max 2.4.0",
+   "text": "Firmware 7 (2.3.0): MIDI clock and tap tempo; Firmware 8 (2.4.0): pages and up to four commands per press; Update the manual for firmware 8 and editor 2.4",
+   "url": "https://github.com/jonsolberg/midi_muppet_max/releases",
    "kind": "update"
   },
   {
@@ -211,11 +220,29 @@
  "history": [
   {
    "date": "2026-12-06",
+   "time": "11:37",
+   "repo": "strymoniridiumcontrol",
+   "app": "Iridium Control",
+   "version": "1.2.2",
+   "text": "Refresh contributors; New app icon; App icon of the pedal itself; App icon: square pedal, like the real Iridium",
+   "url": "https://github.com/jonsolberg/strymoniridiumcontrol/releases"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "11:33",
+   "repo": "lamell",
+   "app": "Lamell",
+   "version": "1.12",
+   "text": "Describe the mushroom: a key that ranks species from a description, combined with image recognition (v1.7); Key: sections, colour chips, one row per species,…",
+   "url": "https://github.com/jonsolberg/lamell/releases"
+  },
+  {
+   "date": "2026-12-06",
    "time": "03:03",
    "repo": "midi_muppet_max",
    "app": "MIDI Muppet Max",
    "version": "2.4.0",
-   "text": "Firmware 7 (2.3.0): MIDI clock and tap tempo; Firmware 8 (2.4.0): pages and up to four commands per press",
+   "text": "Firmware 7 (2.3.0): MIDI clock and tap tempo; Firmware 8 (2.4.0): pages and up to four commands per press; Update the manual for firmware 8 and editor 2.4",
    "url": "https://github.com/jonsolberg/midi_muppet_max/releases"
   },
   {
