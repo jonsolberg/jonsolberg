@@ -97,14 +97,14 @@ DIY ESP32 Bluetooth foot switch: page turner, keyboard or MIDI controller, set u
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/levain"><img src="assets/levain.webp" alt="Levain" width="100%"></a>
 <h3>🍞 <a href="https://github.com/jonsolberg/levain">Levain</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.7.1">v1.7.1</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.7.2">v1.7.2</a></sub><br>
 Bread calculator with baker's percentages and step timers.<br>
 <sub><a href="https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk">Android app</a> · <a href="https://github.com/jonsolberg/levain">Source</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/lamell"><img src="assets/lamell.webp" alt="Lamell" width="100%"></a>
 <h3>🍄 <a href="https://github.com/jonsolberg/lamell">Lamell</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.20">v1.20</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.21">v1.21</a></sub><br>
 Field guide to Swedish mushrooms with image recognition, distribution maps and a map of your finds.<br>
 <sub><a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk">Android app</a> · <a href="https://github.com/jonsolberg/lamell">Source</a></sub>
 </td>
@@ -113,7 +113,7 @@ Field guide to Swedish mushrooms with image recognition, distribution maps and a
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/tea-timer"><img src="assets/teatimer.webp" alt="Tea Timer" width="100%"></a>
 <h3>🍵 <a href="https://github.com/jonsolberg/tea-timer">Tea Timer</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/tea-timer/releases/tag/v1.5">v1.5</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/tea-timer/releases/tag/v1.5.1">v1.5.1</a></sub><br>
 Steep times and temperatures for eleven kinds of tea.<br>
 <sub><a href="https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer.apk">Android app</a> · <a href="https://github.com/jonsolberg/tea-timer">Source</a></sub>
 </td>
