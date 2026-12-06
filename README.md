@@ -104,7 +104,7 @@ Bread calculator with baker's percentages and step timers.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/lamell"><img src="assets/lamell.webp" alt="Lamell" width="100%"></a>
 <h3>🍄 <a href="https://github.com/jonsolberg/lamell">Lamell</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.12">v1.12</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.20">v1.20</a></sub><br>
 Field guide to Swedish mushrooms with image recognition, distribution maps and a map of your finds.<br>
 <sub><a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk">Android app</a> · <a href="https://github.com/jonsolberg/lamell">Source</a></sub>
 </td>
