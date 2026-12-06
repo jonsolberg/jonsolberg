@@ -29,16 +29,16 @@
    "date": "2026-11-16"
   },
   "levain": {
-   "version": "1.7.1",
+   "version": "1.7.2",
    "date": "2026-12-06"
   },
   "lamell": {
-   "version": "1.20",
+   "version": "1.21",
    "date": "2026-12-06"
   },
   "tea-timer": {
-   "version": "1.5",
-   "date": "2026-11-22"
+   "version": "1.5.1",
+   "date": "2026-12-06"
   },
   "wallpaper": {
    "version": "Android 1.5 · Linux 1.6 · Windows 1.12",
@@ -56,9 +56,27 @@
  "updates": [
   {
    "date": "2026-12-06",
-   "time": "12:18",
+   "time": "14:49",
+   "repo": "levain",
+   "title": "Levain 1.7.2",
+   "text": "Keep the tab bar visible while typing; New app icon with shading and detail, plus a themed icon (1.7.2)",
+   "url": "https://github.com/jonsolberg/levain/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "14:49",
+   "repo": "tea-timer",
+   "title": "Tea Timer 1.5.1",
+   "text": "New app icon with shading and detail, plus a themed icon (1.5.1)",
+   "url": "https://github.com/jonsolberg/tea-timer/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "12:58",
    "repo": "lamell",
-   "title": "Lamell 1.20",
+   "title": "Lamell 1.21",
    "text": "Describe the mushroom: a key that ranks species from a description, combined with image recognition (v1.7); Key: sections, colour chips, one row per species,…",
    "url": "https://github.com/jonsolberg/lamell/releases",
    "kind": "update"
@@ -88,15 +106,6 @@
    "title": "Plektrum 1.39",
    "text": "Other names for each chord; Swedish course books",
    "url": "https://github.com/jonsolberg/plektrum/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "02:03",
-   "repo": "levain",
-   "title": "Levain 1.7.1",
-   "text": "Keep the tab bar visible while typing",
-   "url": "https://github.com/jonsolberg/levain/releases",
    "kind": "update"
   },
   {
@@ -209,6 +218,33 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-06",
+   "time": "14:49",
+   "repo": "tea-timer",
+   "app": "Tea Timer",
+   "version": "1.5.1",
+   "text": "New app icon with shading and detail, plus a themed icon (1.5.1)",
+   "url": "https://github.com/jonsolberg/tea-timer/releases"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "14:49",
+   "repo": "levain",
+   "app": "Levain",
+   "version": "1.7.2",
+   "text": "Keep the tab bar visible while typing; New app icon with shading and detail, plus a themed icon (1.7.2)",
+   "url": "https://github.com/jonsolberg/levain/releases"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "12:58",
+   "repo": "lamell",
+   "app": "Lamell",
+   "version": "1.21",
+   "text": "Describe the mushroom: a key that ranks species from a description, combined with image recognition (v1.7); Key: sections, colour chips, one row per species,…",
+   "url": "https://github.com/jonsolberg/lamell/releases"
+  },
   {
    "date": "2026-12-06",
    "time": "12:18",
