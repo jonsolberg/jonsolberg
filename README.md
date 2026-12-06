@@ -35,7 +35,7 @@ A metronome you feel: it buzzes the beat on your Garmin watch.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/strymoniridiumcontrol"><img src="assets/iridium.webp" alt="Iridium Control" width="100%"></a>
 <h3>🎛️ <a href="https://github.com/jonsolberg/strymoniridiumcontrol">Iridium Control</a></h3>
-<sub>Web · Android · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/tag/v1.2.0">v1.2.0</a></sub><br>
+<sub>Web · Android · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/tag/v1.2.2">v1.2.2</a></sub><br>
 Editor and 300-preset library for the Strymon Iridium.<br>
 <sub><a href="https://jonsolberg.github.io/strymoniridiumcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/latest/download/IridiumControl.apk">Android app</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol">Source</a></sub>
 </td>
@@ -104,7 +104,7 @@ Bread calculator with baker's percentages and step timers.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/lamell"><img src="assets/lamell.webp" alt="Lamell" width="100%"></a>
 <h3>🍄 <a href="https://github.com/jonsolberg/lamell">Lamell</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.9">v1.9</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.12">v1.12</a></sub><br>
 Field guide to Swedish mushrooms with image recognition, distribution maps and a map of your finds.<br>
 <sub><a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk">Android app</a> · <a href="https://github.com/jonsolberg/lamell">Source</a></sub>
 </td>
