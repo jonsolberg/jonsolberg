@@ -104,12 +104,11 @@ def main():
                 "repo": r["name"],
                 "name": r["name"],
                 "section": "new",
-                "emoji": "✨",
                 "blurb": r.get("description") or "",
                 "links": [["Website", r["homepage"]]] if r.get("homepage") else [],
             })
 
-    sections = cfg["section"] + [{"id": "new", "title": "✨ New & other"}]
+    sections = cfg["section"] + [{"id": "new", "title": "New & other"}]
 
     def esc(t):
         return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
@@ -137,7 +136,7 @@ def main():
         h = ['<td width="50%" valign="top">']
         if p.get("image"):
             h.append(f'<a href="{main}"><img src="{p["image"]}" alt="{esc(p["name"])}" width="100%"></a>')
-        h.append(f'<h3>{p.get("emoji", "")} <a href="{main}">{esc(p["name"])}</a></h3>')
+        h.append(f'<h3><a href="{main}">{esc(p["name"])}</a></h3>')
         if meta:
             h.append("<sub>" + " · ".join(meta) + "</sub><br>")
         if tagline:
