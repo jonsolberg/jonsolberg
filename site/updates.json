@@ -1,8 +1,8 @@
 {
  "versions": {
   "plektrum": {
-   "version": "1.38",
-   "date": "2026-11-22"
+   "version": "1.39",
+   "date": "2026-12-06"
   },
   "strymoniridiumcontrol": {
    "version": "1.2.0",
@@ -21,20 +21,20 @@
    "date": "2026-11-22"
   },
   "midi_muppet_max": {
-   "version": "2.2.0",
-   "date": "2026-11-30"
+   "version": "2.3.0",
+   "date": "2026-12-06"
   },
   "tactus": {
    "version": "1.0.0",
    "date": "2026-11-16"
   },
   "levain": {
-   "version": "1.7",
-   "date": "2026-11-29"
+   "version": "1.7.1",
+   "date": "2026-12-06"
   },
   "lamell": {
-   "version": "1.6",
-   "date": "2026-11-30"
+   "version": "1.9",
+   "date": "2026-12-06"
   },
   "tea-timer": {
    "version": "1.5",
@@ -54,6 +54,42 @@
   }
  },
  "updates": [
+  {
+   "date": "2026-12-06",
+   "time": "02:47",
+   "repo": "lamell",
+   "title": "Lamell 1.9",
+   "text": "Describe the mushroom: a key that ranks species from a description, combined with image recognition (v1.7); Key: sections, colour chips, one row per species,…",
+   "url": "https://github.com/jonsolberg/lamell/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "02:29",
+   "repo": "midi_muppet_max",
+   "title": "MIDI Muppet Max 2.3.0",
+   "text": "Firmware 7 (2.3.0): MIDI clock and tap tempo",
+   "url": "https://github.com/jonsolberg/midi_muppet_max/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "02:07",
+   "repo": "plektrum",
+   "title": "Plektrum 1.39",
+   "text": "Other names for each chord; Swedish course books",
+   "url": "https://github.com/jonsolberg/plektrum/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "02:03",
+   "repo": "levain",
+   "title": "Levain 1.7.1",
+   "text": "Keep the tab bar visible while typing",
+   "url": "https://github.com/jonsolberg/levain/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-11-30",
    "time": "19:27",
@@ -173,6 +209,42 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-06",
+   "time": "02:47",
+   "repo": "lamell",
+   "app": "Lamell",
+   "version": "1.9",
+   "text": "Describe the mushroom: a key that ranks species from a description, combined with image recognition (v1.7); Key: sections, colour chips, one row per species,…",
+   "url": "https://github.com/jonsolberg/lamell/releases"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "02:29",
+   "repo": "midi_muppet_max",
+   "app": "MIDI Muppet Max",
+   "version": "2.3.0",
+   "text": "Firmware 7 (2.3.0): MIDI clock and tap tempo",
+   "url": "https://github.com/jonsolberg/midi_muppet_max/releases"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "02:07",
+   "repo": "plektrum",
+   "app": "Plektrum",
+   "version": "1.39",
+   "text": "Other names for each chord; Swedish course books",
+   "url": "https://github.com/jonsolberg/plektrum/releases"
+  },
+  {
+   "date": "2026-12-06",
+   "time": "02:03",
+   "repo": "levain",
+   "app": "Levain",
+   "version": "1.7.1",
+   "text": "Keep the tab bar visible while typing",
+   "url": "https://github.com/jonsolberg/levain/releases"
+  },
   {
    "date": "2026-11-30",
    "time": "19:27",
