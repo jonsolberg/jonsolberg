@@ -33,7 +33,7 @@
    "date": "2026-12-06"
   },
   "lamell": {
-   "version": "1.12",
+   "version": "1.20",
    "date": "2026-12-06"
   },
   "tea-timer": {
@@ -56,20 +56,20 @@
  "updates": [
   {
    "date": "2026-12-06",
+   "time": "12:18",
+   "repo": "lamell",
+   "title": "Lamell 1.20",
+   "text": "Describe the mushroom: a key that ranks species from a description, combined with image recognition (v1.7); Key: sections, colour chips, one row per species,…",
+   "url": "https://github.com/jonsolberg/lamell/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-06",
    "time": "11:37",
    "repo": "strymoniridiumcontrol",
    "title": "Iridium Control 1.2.2",
    "text": "Refresh contributors; New app icon; App icon of the pedal itself; App icon: square pedal, like the real Iridium",
    "url": "https://github.com/jonsolberg/strymoniridiumcontrol/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "11:33",
-   "repo": "lamell",
-   "title": "Lamell 1.12",
-   "text": "Describe the mushroom: a key that ranks species from a description, combined with image recognition (v1.7); Key: sections, colour chips, one row per species,…",
-   "url": "https://github.com/jonsolberg/lamell/releases",
    "kind": "update"
   },
   {
@@ -115,15 +115,6 @@
    "title": "Side B 3.3",
    "text": "Foot switch/MIDI, MIDI clock, takes, range editing, background recording; Demo shots for round 2; Foot switch control (MIDI and Bluetooth keys, learnable), M…",
    "url": "https://github.com/jonsolberg/Side-B/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "01:29",
-   "repo": "lamell",
-   "title": "Lamell 1.6",
-   "text": "Distribution map: keep GBIF finds visible when zoomed in (v1.5); Distribution map: larger hexagons and find markers when zoomed in (v1.6)",
-   "url": "https://github.com/jonsolberg/lamell/releases",
    "kind": "update"
   },
   {
@@ -218,6 +209,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-06",
+   "time": "12:18",
+   "repo": "lamell",
+   "app": "Lamell",
+   "version": "1.20",
+   "text": "Describe the mushroom: a key that ranks species from a description, combined with image recognition (v1.7); Key: sections, colour chips, one row per species,…",
+   "url": "https://github.com/jonsolberg/lamell/releases"
+  },
   {
    "date": "2026-12-06",
    "time": "11:37",
