@@ -21,7 +21,7 @@
    "date": "2026-11-22"
   },
   "midi_muppet_max": {
-   "version": "2.3.0",
+   "version": "2.4.0",
    "date": "2026-12-06"
   },
   "tactus": {
@@ -56,20 +56,20 @@
  "updates": [
   {
    "date": "2026-12-06",
+   "time": "03:03",
+   "repo": "midi_muppet_max",
+   "title": "MIDI Muppet Max 2.4.0",
+   "text": "Firmware 7 (2.3.0): MIDI clock and tap tempo; Firmware 8 (2.4.0): pages and up to four commands per press",
+   "url": "https://github.com/jonsolberg/midi_muppet_max/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-06",
    "time": "02:47",
    "repo": "lamell",
    "title": "Lamell 1.9",
    "text": "Describe the mushroom: a key that ranks species from a description, combined with image recognition (v1.7); Key: sections, colour chips, one row per species,…",
    "url": "https://github.com/jonsolberg/lamell/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "02:29",
-   "repo": "midi_muppet_max",
-   "title": "MIDI Muppet Max 2.3.0",
-   "text": "Firmware 7 (2.3.0): MIDI clock and tap tempo",
-   "url": "https://github.com/jonsolberg/midi_muppet_max/releases",
    "kind": "update"
   },
   {
@@ -209,6 +209,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-06",
+   "time": "03:03",
+   "repo": "midi_muppet_max",
+   "app": "MIDI Muppet Max",
+   "version": "2.4.0",
+   "text": "Firmware 7 (2.3.0): MIDI clock and tap tempo; Firmware 8 (2.4.0): pages and up to four commands per press",
+   "url": "https://github.com/jonsolberg/midi_muppet_max/releases"
+  },
   {
    "date": "2026-12-06",
    "time": "02:47",
