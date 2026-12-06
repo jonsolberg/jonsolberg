@@ -5,7 +5,7 @@
 <p align="center"><i>I make free apps for musicians – pedal editors, an eight-track portastudio, a chord and scale toolbox, a metronome for your watch – plus a few everyday helpers and some games you can play in the browser. The apps are open source under GPL v3.</i></p>
 <p align="center">By day I work with IT strategy, requirements and information architecture – see my <a href="https://jonsolberg.se:8080">portfolio and CV</a>.</p>
 
-<h2 align="center">🎸 For musicians</h2>
+<h2 align="center">For musicians</h2>
 
 <table>
 <tr>
@@ -34,7 +34,7 @@ A metronome you feel: it buzzes the beat on your Garmin watch.<br>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/strymoniridiumcontrol"><img src="assets/iridium.webp" alt="Iridium Control" width="100%"></a>
-<h3>🎛️ <a href="https://github.com/jonsolberg/strymoniridiumcontrol">Iridium Control</a></h3>
+<h3><a href="https://github.com/jonsolberg/strymoniridiumcontrol">Iridium Control</a></h3>
 <sub>Web · Android · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/tag/v1.2.2">v1.2.2</a></sub><br>
 Editor and 300-preset library for the Strymon Iridium.<br>
 <sub><a href="https://jonsolberg.github.io/strymoniridiumcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/latest/download/IridiumControl.apk">Android app</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol">Source</a></sub>
