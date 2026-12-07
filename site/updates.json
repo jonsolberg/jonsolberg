@@ -110,15 +110,6 @@
   },
   {
    "date": "2026-11-30",
-   "time": "19:27",
-   "repo": "midi_muppet_max",
-   "title": "MIDI Muppet Max 2.2.0",
-   "text": "Firmware 6 (2.2.0): program change flashes count from the number in the editor – 1 once, 2 twice, 3 three, 4 four times",
-   "url": "https://github.com/jonsolberg/midi_muppet_max/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-11-30",
    "time": "16:14",
    "repo": "Side-B",
    "title": "Side B 3.3",
@@ -133,15 +124,6 @@
    "title": "Wallpapers Android 1.5 · Linux 1.6 · Windows 1.12",
    "text": "Choose where the wallpaper goes – desktop, lock screen or both; Fix variable name clash",
    "url": "https://github.com/jonsolberg/wallpaper/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "10:14",
-   "repo": "strymoniridiumcontrol",
-   "title": "Iridium Control 1.2.0",
-   "text": "Open the app when the Iridium is plugged in; Keep the screen on while connected",
-   "url": "https://github.com/jonsolberg/strymoniridiumcontrol/releases",
    "kind": "update"
   },
   {
@@ -160,24 +142,6 @@
    "title": "HX Stomp Control 0.2.5",
    "text": "About in Help (copyright, GitHub, jonsolberg.se, Support me); Keep the app clear of the status and navigation bars; Direct mode shows the pedal as a panel wi…",
    "url": "https://github.com/jonsolberg/hxstompcontrol/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-11-22",
-   "time": "14:40",
-   "repo": "tea-timer",
-   "title": "Tea Timer 1.5",
-   "text": "GitHub and jonsolberg.se links and copyright under Support; Check for new versions on GitHub",
-   "url": "https://github.com/jonsolberg/tea-timer/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-11-22",
-   "time": "14:39",
-   "repo": "plektrum",
-   "title": "Plektrum 1.38",
-   "text": "Quiz levels, E/A-string and count-up quizzes, Listen shows the input and recommends a cable, website link in About; Room for \"Advanced\" in the quiz level but…",
-   "url": "https://github.com/jonsolberg/plektrum/releases",
    "kind": "update"
   },
   {
