@@ -53,16 +53,16 @@
    "date": "2026-11-30"
   },
   "stamma": {
-   "version": "1.2.0",
+   "version": "1.3.0",
    "date": "2026-12-07"
   }
  },
  "updates": [
   {
    "date": "2026-12-07",
-   "time": "15:52",
+   "time": "16:21",
    "repo": "stamma",
-   "title": "Stämma 1.2.0",
+   "title": "Stämma 1.3.0",
    "text": "Hear each instrument in any song on your PC; Store batch files with Windows line endings; Windows app with installer and new mixer interface; Build the insta…",
    "url": "https://github.com/jonsolberg/stamma/releases",
    "kind": "update"
@@ -186,6 +186,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-07",
+   "time": "16:21",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.3.0",
+   "text": "Hear each instrument in any song on your PC; Store batch files with Windows line endings; Windows app with installer and new mixer interface; Build the insta…",
+   "url": "https://github.com/jonsolberg/stamma/releases"
+  },
   {
    "date": "2026-12-07",
    "time": "15:52",
