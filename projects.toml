@@ -64,7 +64,7 @@ name = "Stämma"
 image = "assets/stamma.webp"
 tagline = "Hear each instrument in any song playing on your PC."
 section = "music"
-blurb = "Splits the music from Spotify, YouTube or any other app into vocals, bass, keys, guitar, drums and other with AI, in near real time, and lets you choose what you hear – learn a bass line, play drums without the drums or sing without the singer. The guitar can also be split into left, centre and right to tell the lead from the rhythm guitars."
+blurb = "Splits the music from Spotify, YouTube or any other app into vocals, bass, keys, guitar, drums and other with AI, in near real time, and lets you choose what you hear – learn a bass line, play drums without the drums or sing without the singer. The vocals can be split into lead and backing vocals, and the guitar into left, centre and right to tell the lead from the rhythm guitars."
 platform = "Windows"
 links = [ ["Windows app", "https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe"], ["Setup guide", "https://github.com/jonsolberg/stamma#installation"] ]
 
