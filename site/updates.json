@@ -5,8 +5,8 @@
    "date": "2026-12-06"
   },
   "strymoniridiumcontrol": {
-   "version": "1.2.2",
-   "date": "2026-12-06"
+   "version": "1.3.0",
+   "date": "2026-12-07"
   },
   "wamplerterraformcontrol": {
    "version": "1.0.6",
@@ -51,9 +51,31 @@
   "Side-B": {
    "version": "3.3",
    "date": "2026-11-30"
+  },
+  "stamma": {
+   "version": "1.2.0",
+   "date": "2026-12-07"
   }
  },
  "updates": [
+  {
+   "date": "2026-12-07",
+   "time": "15:52",
+   "repo": "stamma",
+   "title": "Stämma 1.2.0",
+   "text": "Hear each instrument in any song on your PC; Store batch files with Windows line endings; Windows app with installer and new mixer interface; Build the insta…",
+   "url": "https://github.com/jonsolberg/stamma/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "11:47",
+   "repo": "strymoniridiumcontrol",
+   "title": "Iridium Control 1.3.0",
+   "text": "Import and export Nixie 2 .syx presets (app and web)",
+   "url": "https://github.com/jonsolberg/strymoniridiumcontrol/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-12-06",
    "time": "15:04",
@@ -79,15 +101,6 @@
    "title": "Lamell 1.21",
    "text": "Describe the mushroom: a key that ranks species from a description, combined with image recognition (v1.7); Key: sections, colour chips, one row per species,…",
    "url": "https://github.com/jonsolberg/lamell/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "11:37",
-   "repo": "strymoniridiumcontrol",
-   "title": "Iridium Control 1.2.2",
-   "text": "Refresh contributors; New app icon; App icon of the pedal itself; App icon: square pedal, like the real Iridium",
-   "url": "https://github.com/jonsolberg/strymoniridiumcontrol/releases",
    "kind": "update"
   },
   {
@@ -173,6 +186,24 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-07",
+   "time": "15:52",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.2.0",
+   "text": "Hear each instrument in any song on your PC; Store batch files with Windows line endings; Windows app with installer and new mixer interface; Build the insta…",
+   "url": "https://github.com/jonsolberg/stamma/releases"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "11:47",
+   "repo": "strymoniridiumcontrol",
+   "app": "Iridium Control",
+   "version": "1.3.0",
+   "text": "Import and export Nixie 2 .syx presets (app and web)",
+   "url": "https://github.com/jonsolberg/strymoniridiumcontrol/releases"
+  },
   {
    "date": "2026-12-06",
    "time": "15:04",
