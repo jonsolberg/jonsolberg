@@ -28,7 +28,7 @@ An eight-track portastudio in your phone for catching ideas.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/stamma"><img src="assets/stamma.webp" alt="Stämma" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/stamma">Stämma</a></h3>
-<sub>Windows · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.8.3">v1.8.3</a></sub><br>
+<sub>Windows · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.8.4">v1.8.4</a></sub><br>
 Hear each instrument in any song playing on your PC.<br>
 <sub><a href="https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe">Windows app</a> · <a href="https://github.com/jonsolberg/stamma#installation">Setup guide</a> · <a href="https://github.com/jonsolberg/stamma">Source</a></sub>
 </td>
