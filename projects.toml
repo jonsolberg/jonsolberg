@@ -15,7 +15,7 @@ kofi = "https://ko-fi.com/jonsolberg"
 email = "github@jonsolberg.se"
 
 intro = """I make free apps for musicians – pedal editors, an eight-track portastudio, \
-a chord and scale toolbox, a metronome for your watch – plus a few everyday helpers and some games you can play \
+an app that takes songs apart into their instruments, a chord and scale toolbox, a metronome for your watch – plus a few everyday helpers and some games you can play \
 in the browser. The apps are open source under GPL v3."""
 
 # A line about my work, shown under the intro. {portfolio} becomes a link to the website.
@@ -57,6 +57,16 @@ section = "music"
 blurb = "Record from your pedalboard over USB-C or with the phone's microphone, overdub with count-in and metronome, punch in and loop, cut, copy, move, stretch and quantize sound right on the tape, and mix with EQ, reverb and delay. Bounce tracks and export the mix or separate tracks as WAV or M4A."
 platform = "Android"
 links = [ ["Android app", "https://github.com/jonsolberg/Side-B/releases/latest/download/SideB.apk"] ]
+
+[[project]]
+repo = "stamma"
+name = "Stämma"
+image = "assets/stamma.webp"
+tagline = "Hear each instrument in any song playing on your PC."
+section = "music"
+blurb = "Splits the music from Spotify, YouTube or any other app into vocals, bass, keys, guitar, drums and other with AI, in near real time, and lets you choose what you hear – learn a bass line, play drums without the drums or sing without the singer. The guitar can also be split into left, centre and right to tell the lead from the rhythm guitars."
+platform = "Windows"
+links = [ ["Windows app", "https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe"], ["Setup guide", "https://github.com/jonsolberg/stamma#installation"] ]
 
 [[project]]
 repo = "tactus"
