@@ -196,6 +196,24 @@
    "url": "https://github.com/jonsolberg/stamma/releases"
   },
   {
+   "date": "2026-12-08",
+   "time": "00:28",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.8.4",
+   "url": "https://github.com/jonsolberg/stamma/releases",
+   "text": "Click waits until Auto tempo has locked; Recordings button in the Record row"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "21:25",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.8.3",
+   "url": "https://github.com/jonsolberg/stamma/releases",
+   "text": "Split vocals into lead and backing; Record the mix or each part as WAV, FLAC or MP3; Save recordings as an Ableton Live set; Auto record; Click track that finds the tempo from the drums, with tap tempo and a beat light"
+  },
+  {
    "date": "2026-12-07",
    "time": "16:21",
    "repo": "stamma",
