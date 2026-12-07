@@ -1,11 +1,14 @@
-# Every hour: the latest app versions and the merged per-day updates for jonsolberg.se (site/updates.json).
+# Every 15 minutes (GitHub skips many of these) and after each profile update: the latest app versions and the merged per-day updates for jonsolberg.se (site/updates.json).
 # Copyright (C) 2026 Jon Solberg - GPL v3 or later, see LICENSE.
 
 name: Website data
 
 on:
-  schedule:
-    - cron: "41 * * * *"
+  schedule:  # GitHub often skips scheduled runs, so ask often
+    - cron: "*/15 * * * *"
+  workflow_run:
+    workflows: ["Update profile"]
+    types: [completed]
   push:
     branches: [main]
     paths: [tools/site_updates.py, .github/workflows/site-data.yml]

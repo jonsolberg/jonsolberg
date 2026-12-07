@@ -3,7 +3,7 @@
 # per app and day – the highest version released that day, with the changes of all that day's
 # versions merged – plus "history", every version ever published with its number and changes, for the
 # full list of changes on jonsolberg.se/changes.html. The website reads the file straight from GitHub (its own server can't reach the
-# GitHub API). Run by .github/workflows/site-data.yml every hour.
+# GitHub API). Run by .github/workflows/site-data.yml every 15 minutes.
 # Copyright (C) 2026 Jon Solberg - GPL v3 or later, see LICENSE.
 import json, os, re, sys, urllib.request
 from datetime import datetime, timedelta, timezone
