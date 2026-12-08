@@ -64,9 +64,9 @@ name = "Stämma"
 image = "assets/stamma.webp"
 tagline = "Hear each instrument in any song playing on your PC."
 section = "music"
-blurb = "Splits the music from Spotify, YouTube or any other app into vocals, bass, keys, guitar, drums and other with AI, in near real time, and lets you choose what you hear – learn a bass line, play drums without the drums or sing without the singer. The vocals can be split into lead and backing vocals, and the guitar into left, centre and right to tell the lead from the rhythm guitars."
-platform = "Windows"
-links = [ ["Windows app", "https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe"], ["Setup guide", "https://github.com/jonsolberg/stamma#installation"] ]
+blurb = "Splits the music from Spotify, YouTube or any other app into vocals, bass, keys, guitar, drums and other with AI, in near real time, and lets you choose what you hear – learn a bass line, play drums without the drums or sing without the singer. Also splits music files into parts, records them with a project for your DAW, and plays them on the phone in Stämma Player for Android – mute, solo, loop and slow down each part to practise."
+platform = "Windows, Android"
+links = [ ["Windows app", "https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe"], ["Android player", "https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk"], ["Setup guide", "https://github.com/jonsolberg/stamma#installation"] ]
 
 [[project]]
 repo = "tactus"
