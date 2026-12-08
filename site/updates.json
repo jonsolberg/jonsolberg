@@ -53,16 +53,16 @@
    "date": "2026-11-30"
   },
   "stamma": {
-   "version": "1.9.8",
+   "version": "1.9.9",
    "date": "2026-12-08"
   }
  },
  "updates": [
   {
    "date": "2026-12-08",
-   "time": "12:22",
+   "time": "12:38",
    "repo": "stamma",
-   "title": "Stämma 1.9.8",
+   "title": "Stämma 1.9.9",
    "text": "Click stops with the music and starts over on a new song; Fix Stämma stopping after a break in the drums (1.8.5); Click keeps going through breaks in the dru…",
    "url": "https://github.com/jonsolberg/stamma/releases",
    "kind": "update"
@@ -186,6 +186,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-08",
+   "time": "12:38",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.9.9",
+   "text": "Click stops with the music and starts over on a new song; Fix Stämma stopping after a break in the drums (1.8.5); Click keeps going through breaks in the dru…",
+   "url": "https://github.com/jonsolberg/stamma/releases"
+  },
   {
    "date": "2026-12-08",
    "time": "12:22",
