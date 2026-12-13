@@ -53,8 +53,8 @@
    "date": "2026-12-13"
   },
   "stamma": {
-   "version": "1.13.0",
-   "date": "2026-12-13"
+   "version": "1.13.1",
+   "date": "2026-12-14"
   },
   "trampa": {
    "version": "1.1.0",
@@ -62,6 +62,15 @@
   }
  },
  "updates": [
+  {
+   "date": "2026-12-14",
+   "time": "00:15",
+   "repo": "stamma",
+   "title": "Stämma 1.13.1",
+   "text": "Stämma Player: the chord name clear of the now line",
+   "url": "https://github.com/jonsolberg/stamma/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-12-13",
    "time": "23:07",
@@ -199,6 +208,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-14",
+   "time": "00:15",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.13.1",
+   "text": "Stämma Player: the chord name clear of the now line",
+   "url": "https://github.com/jonsolberg/stamma/releases"
+  },
   {
    "date": "2026-12-13",
    "time": "23:07",
