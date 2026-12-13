@@ -33,12 +33,12 @@
    "date": "2026-12-13"
   },
   "lamell": {
-   "version": "1.21",
-   "date": "2026-12-06"
+   "version": "1.22",
+   "date": "2026-12-13"
   },
   "tea-timer": {
-   "version": "1.6",
-   "date": "2026-12-06"
+   "version": "1.7",
+   "date": "2026-12-13"
   },
   "wallpaper": {
    "version": "Android 1.5 · Linux 1.6 · Windows 1.12",
@@ -53,11 +53,42 @@
    "date": "2026-12-09"
   },
   "stamma": {
-   "version": "1.11.6",
-   "date": "2026-12-08"
+   "version": "1.11.7",
+   "date": "2026-12-13"
+  },
+  "trampa": {
+   "version": "1.1.0",
+   "date": "2026-11-30"
   }
  },
  "updates": [
+  {
+   "date": "2026-12-13",
+   "time": "12:42",
+   "repo": "lamell",
+   "title": "Lamell 1.22",
+   "text": "Lamell for Garmin: watch app (mark finds, spots, back to start, in season, map) and sync with the phone app (v1.22)",
+   "url": "https://github.com/jonsolberg/lamell/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "12:15",
+   "repo": "tea-timer",
+   "title": "Tea Timer 1.7",
+   "text": "Native-style app bar with theme and menu, themed dialogs, everything on one screen; Timer card: even margins so the −30 s button isn't clipped",
+   "url": "https://github.com/jonsolberg/tea-timer/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "10:42",
+   "repo": "stamma",
+   "title": "Stämma 1.11.7",
+   "text": "About buttons fit; Theme only on its button; Version 1.11.7",
+   "url": "https://github.com/jonsolberg/stamma/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-12-13",
    "time": "07:05",
@@ -77,48 +108,12 @@
    "kind": "update"
   },
   {
-   "date": "2026-12-08",
-   "time": "17:58",
-   "repo": "stamma",
-   "title": "Stämma 1.11.6",
-   "text": "Click stops with the music and starts over on a new song; Fix Stämma stopping after a break in the drums (1.8.5); Click keeps going through breaks in the dru…",
-   "url": "https://github.com/jonsolberg/stamma/releases",
-   "kind": "update"
-  },
-  {
    "date": "2026-12-07",
    "time": "11:47",
    "repo": "strymoniridiumcontrol",
    "title": "Iridium Control 1.3.0",
    "text": "Import and export Nixie 2 .syx presets (app and web)",
    "url": "https://github.com/jonsolberg/strymoniridiumcontrol/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "15:04",
-   "repo": "tea-timer",
-   "title": "Tea Timer 1.6",
-   "text": "New app icon with shading and detail, plus a themed icon (1.5.1); Auto, light or dark theme, and the support links no longer wrap",
-   "url": "https://github.com/jonsolberg/tea-timer/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "14:57",
-   "repo": "levain",
-   "title": "Levain 1.8",
-   "text": "Keep the tab bar visible while typing; New app icon with shading and detail, plus a themed icon (1.7.2); Feels like an app – fixed tab bar that follows the k…",
-   "url": "https://github.com/jonsolberg/levain/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "12:58",
-   "repo": "lamell",
-   "title": "Lamell 1.21",
-   "text": "Describe the mushroom: a key that ranks species from a description, combined with image recognition (v1.7); Key: sections, colour chips, one row per species,…",
-   "url": "https://github.com/jonsolberg/lamell/releases",
    "kind": "update"
   },
   {
@@ -141,11 +136,11 @@
   },
   {
    "date": "2026-11-30",
-   "time": "16:14",
-   "repo": "Side-B",
-   "title": "Side B 3.3",
-   "text": "Foot switch/MIDI, MIDI clock, takes, range editing, background recording; Demo shots for round 2; Foot switch control (MIDI and Bluetooth keys, learnable), M…",
-   "url": "https://github.com/jonsolberg/Side-B/releases",
+   "time": "16:09",
+   "repo": "trampa",
+   "title": "Trampa 1.1.0",
+   "text": "ESP32 Bluetooth foot switch (BLE keyboard / BLE MIDI) with web editor; Editor help: match the Switch off action name; Parts list: LED resistors belong to the…",
+   "url": "https://github.com/jonsolberg/trampa/releases",
    "kind": "update"
   },
   {
@@ -204,6 +199,33 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-13",
+   "time": "12:42",
+   "repo": "lamell",
+   "app": "Lamell",
+   "version": "1.22",
+   "text": "Lamell for Garmin: watch app (mark finds, spots, back to start, in season, map) and sync with the phone app (v1.22)",
+   "url": "https://github.com/jonsolberg/lamell/releases"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "12:15",
+   "repo": "tea-timer",
+   "app": "Tea Timer",
+   "version": "1.7",
+   "text": "Native-style app bar with theme and menu, themed dialogs, everything on one screen; Timer card: even margins so the −30 s button isn't clipped",
+   "url": "https://github.com/jonsolberg/tea-timer/releases"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "10:42",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.11.7",
+   "text": "About buttons fit; Theme only on its button; Version 1.11.7",
+   "url": "https://github.com/jonsolberg/stamma/releases"
+  },
   {
    "date": "2026-12-13",
    "time": "07:05",
@@ -455,6 +477,15 @@
    "version": "3.3",
    "text": "Foot switch/MIDI, MIDI clock, takes, range editing, background recording; Demo shots for round 2; Foot switch control (MIDI and Bluetooth keys, learnable), M…",
    "url": "https://github.com/jonsolberg/Side-B/releases"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "16:09",
+   "repo": "trampa",
+   "app": "Trampa",
+   "version": "1.1.0",
+   "text": "ESP32 Bluetooth foot switch (BLE keyboard / BLE MIDI) with web editor; Editor help: match the Switch off action name; Parts list: LED resistors belong to the…",
+   "url": "https://github.com/jonsolberg/trampa/releases"
   },
   {
    "date": "2026-11-30",
