@@ -1,8 +1,8 @@
 {
  "versions": {
   "plektrum": {
-   "version": "1.39",
-   "date": "2026-12-06"
+   "version": "1.40",
+   "date": "2026-12-13"
   },
   "strymoniridiumcontrol": {
    "version": "1.3.0",
@@ -29,7 +29,7 @@
    "date": "2026-11-16"
   },
   "levain": {
-   "version": "1.9",
+   "version": "1.10",
    "date": "2026-12-13"
   },
   "lamell": {
@@ -49,8 +49,8 @@
    "date": "2026-11-22"
   },
   "Side-B": {
-   "version": "3.4",
-   "date": "2026-12-09"
+   "version": "3.5",
+   "date": "2026-12-13"
   },
   "stamma": {
    "version": "1.11.7",
@@ -62,6 +62,33 @@
   }
  },
  "updates": [
+  {
+   "date": "2026-12-13",
+   "time": "16:10",
+   "repo": "plektrum",
+   "title": "Plektrum 1.40",
+   "text": "Tempo and start/stop to Tactus on a Garmin watch (v1.40)",
+   "url": "https://github.com/jonsolberg/plektrum/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:09",
+   "repo": "Side-B",
+   "title": "Side B 3.5",
+   "text": "Tempo and play/stop to Tactus on a Garmin watch (v3.5)",
+   "url": "https://github.com/jonsolberg/Side-B/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:06",
+   "repo": "levain",
+   "title": "Levain 1.10",
+   "text": "Cleaner typography; Fix alarm screen layout; Levain for Garmin: the step timers on the watch, synced with the phone (v1.10); Levain for Garmin: rename a help…",
+   "url": "https://github.com/jonsolberg/levain/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-12-13",
    "time": "12:42",
@@ -76,7 +103,7 @@
    "time": "12:15",
    "repo": "tea-timer",
    "title": "Tea Timer 1.7",
-   "text": "Native-style app bar with theme and menu, themed dialogs, everything on one screen; Timer card: even margins so the −30 s button isn't clipped",
+   "text": "Native-style app bar with theme and menu, themed dialogs, everything on one screen; Timer card: even margins so the −30 s button isn't clipped; Tea Timer for…",
    "url": "https://github.com/jonsolberg/tea-timer/releases",
    "kind": "update"
   },
@@ -85,17 +112,8 @@
    "time": "10:42",
    "repo": "stamma",
    "title": "Stämma 1.11.7",
-   "text": "About buttons fit; Theme only on its button; Version 1.11.7",
+   "text": "About buttons fit; Theme only on its button; Version 1.11.7; Stämma Player: tempo and play/stop to Tactus on a Garmin watch (1.3.4)",
    "url": "https://github.com/jonsolberg/stamma/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "07:05",
-   "repo": "levain",
-   "title": "Levain 1.9",
-   "text": "Cleaner typography; Fix alarm screen layout",
-   "url": "https://github.com/jonsolberg/levain/releases",
    "kind": "update"
   },
   {
@@ -201,6 +219,33 @@
  "history": [
   {
    "date": "2026-12-13",
+   "time": "16:10",
+   "repo": "plektrum",
+   "app": "Plektrum",
+   "version": "1.40",
+   "text": "Tempo and start/stop to Tactus on a Garmin watch (v1.40)",
+   "url": "https://github.com/jonsolberg/plektrum/releases"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:09",
+   "repo": "Side-B",
+   "app": "Side B",
+   "version": "3.5",
+   "text": "Tempo and play/stop to Tactus on a Garmin watch (v3.5)",
+   "url": "https://github.com/jonsolberg/Side-B/releases"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "16:06",
+   "repo": "levain",
+   "app": "Levain",
+   "version": "1.10",
+   "text": "Cleaner typography; Fix alarm screen layout; Levain for Garmin: the step timers on the watch, synced with the phone (v1.10); Levain for Garmin: rename a help…",
+   "url": "https://github.com/jonsolberg/levain/releases"
+  },
+  {
+   "date": "2026-12-13",
    "time": "12:42",
    "repo": "lamell",
    "app": "Lamell",
@@ -214,7 +259,7 @@
    "repo": "tea-timer",
    "app": "Tea Timer",
    "version": "1.7",
-   "text": "Native-style app bar with theme and menu, themed dialogs, everything on one screen; Timer card: even margins so the −30 s button isn't clipped",
+   "text": "Native-style app bar with theme and menu, themed dialogs, everything on one screen; Timer card: even margins so the −30 s button isn't clipped; Tea Timer for…",
    "url": "https://github.com/jonsolberg/tea-timer/releases"
   },
   {
@@ -223,7 +268,7 @@
    "repo": "stamma",
    "app": "Stämma",
    "version": "1.11.7",
-   "text": "About buttons fit; Theme only on its button; Version 1.11.7",
+   "text": "About buttons fit; Theme only on its button; Version 1.11.7; Stämma Player: tempo and play/stop to Tactus on a Garmin watch (1.3.4)",
    "url": "https://github.com/jonsolberg/stamma/releases"
   },
   {
