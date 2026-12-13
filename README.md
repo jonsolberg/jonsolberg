@@ -28,14 +28,14 @@ An eight-track portastudio in your phone for catching ideas.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/stamma"><img src="assets/stamma.webp" alt="Stämma" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/stamma">Stämma</a></h3>
-<sub>Windows, Android · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.11.7">v1.11.7</a></sub><br>
+<sub>Windows, Ubuntu, Android · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.13.0">v1.13.0</a></sub><br>
 Hear each instrument in any song playing on your PC.<br>
-<sub><a href="https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe">Windows app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk">Android player</a> · <a href="https://github.com/jonsolberg/stamma#installation">Setup guide</a> · <a href="https://github.com/jonsolberg/stamma">Source</a></sub>
+<sub><a href="https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe">Windows app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/stamma_amd64.deb">Ubuntu app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk">Android player</a> · <a href="https://github.com/jonsolberg/stamma#installation">Setup guide</a> · <a href="https://github.com/jonsolberg/stamma">Source</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/tactus"><img src="assets/tactus.webp" alt="Tactus" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/tactus">Tactus</a></h3>
-<sub>Garmin Connect IQ · <a href="https://github.com/jonsolberg/tactus/releases/tag/v1.0.0">v1.0.0</a></sub><br>
+<sub>Garmin Connect IQ · <a href="https://github.com/jonsolberg/tactus/releases/tag/v1.1.0">v1.1.0</a></sub><br>
 A metronome you feel: it buzzes the beat on your Garmin watch.<br>
 <sub><a href="https://apps.garmin.com/apps/4fb22149-d95c-454f-a482-f644301c5345">Connect IQ Store</a> · <a href="https://github.com/jonsolberg/tactus">Source</a></sub>
 </td>
