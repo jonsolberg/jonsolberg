@@ -107,7 +107,7 @@ DIY ESP32 Bluetooth foot switch: page turner, keyboard or MIDI controller, set u
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/levain"><img src="assets/levain.webp" alt="Levain" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/levain">Levain</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.8">v1.8</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.9">v1.9</a></sub><br>
 Bread calculator with baker's percentages and step timers.<br>
 <sub><a href="https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk">Android app</a> · <a href="https://github.com/jonsolberg/levain">Source</a></sub>
 </td>
