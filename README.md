@@ -12,14 +12,14 @@
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/plektrum"><img src="assets/plektrum.webp" alt="Plektrum" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/plektrum">Plektrum</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/plektrum/releases/tag/v1.39">v1.39</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/plektrum/releases/tag/v1.40">v1.40</a></sub><br>
 Chords, tuner, scales and progressions for every string instrument.<br>
 <sub><a href="https://github.com/jonsolberg/plektrum/releases/latest/download/Plektrum.apk">Android app</a> · <a href="https://github.com/jonsolberg/plektrum">Source</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/Side-B"><img src="assets/sideb.webp" alt="Side B" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/Side-B">Side B</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/Side-B/releases/tag/v3.4">v3.4</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/Side-B/releases/tag/v3.5">v3.5</a></sub><br>
 An eight-track portastudio in your phone for catching ideas.<br>
 <sub><a href="https://github.com/jonsolberg/Side-B/releases/latest/download/SideB.apk">Android app</a> · <a href="https://github.com/jonsolberg/Side-B">Source</a></sub>
 </td>
@@ -107,7 +107,7 @@ DIY ESP32 Bluetooth foot switch: page turner, keyboard or MIDI controller, set u
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/levain"><img src="assets/levain.webp" alt="Levain" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/levain">Levain</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.9">v1.9</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.10">v1.10</a></sub><br>
 Bread calculator with baker's percentages and step timers.<br>
 <sub><a href="https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk">Android app</a> · <a href="https://github.com/jonsolberg/levain">Source</a></sub>
 </td>
