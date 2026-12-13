@@ -25,8 +25,8 @@
    "date": "2026-12-06"
   },
   "tactus": {
-   "version": "1.0.0",
-   "date": "2026-11-16"
+   "version": "1.1.0",
+   "date": "2026-12-13"
   },
   "levain": {
    "version": "1.10",
@@ -62,6 +62,15 @@
   }
  },
  "updates": [
+  {
+   "date": "2026-12-13",
+   "time": "20:09",
+   "repo": "tactus",
+   "title": "Tactus 1.1.0",
+   "text": "Follow the phone: tempo and play/stop from Side B, Stämma and Plektrum; Release from VERSION on main; Screenshots on the current simulator; Simulator screens…",
+   "url": "https://github.com/jonsolberg/tactus/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-12-13",
    "time": "16:10",
@@ -187,18 +196,18 @@
    "text": "Web editor: presets, routing, songs, sets, global settings, SysEx load/save and Direct mode; Remove the maker's brand name from the editor and its screenshot…",
    "url": "https://github.com/jonsolberg/efx-le-loop-swither-editor/releases",
    "kind": "update"
-  },
-  {
-   "date": "2026-11-16",
-   "time": "11:38",
-   "repo": "tactus",
-   "title": "Tactus 1.0.0",
-   "text": "Tactus: vibrating metronome for Garmin watches; Add Windows build script and Connect IQ Store guide; Build on GitHub Actions: fenix 7 / Instinct 2 .prg and s…",
-   "url": "https://github.com/jonsolberg/tactus/releases",
-   "kind": "update"
   }
  ],
  "history": [
+  {
+   "date": "2026-12-13",
+   "time": "20:09",
+   "repo": "tactus",
+   "app": "Tactus",
+   "version": "1.1.0",
+   "text": "Follow the phone: tempo and play/stop from Side B, Stämma and Plektrum; Release from VERSION on main; Screenshots on the current simulator; Simulator screens…",
+   "url": "https://github.com/jonsolberg/tactus/releases"
+  },
   {
    "date": "2026-12-13",
    "time": "16:10",
