@@ -74,7 +74,7 @@ name = "Tactus"
 image = "assets/tactus.webp"
 tagline = "A metronome you feel: it buzzes the beat on your Garmin watch."
 section = "music"
-blurb = "A metronome you feel instead of hear: buzzes the beat on your Garmin watch, harder on beat 1. Odd time signatures, tap tempo, colour or black-and-white screens."
+blurb = "A metronome you feel instead of hear: buzzes the beat on your Garmin watch, harder on beat 1. Odd time signatures, tap tempo, colour or black-and-white screens, and it can follow the tempo of Side B, Stämma and Plektrum on the phone."
 platform = "Garmin Connect IQ"
 links = [ ["Connect IQ Store", "https://apps.garmin.com/apps/4fb22149-d95c-454f-a482-f644301c5345"] ]
 
@@ -155,11 +155,11 @@ links = [ ["Web editor", "https://jonsolberg.github.io/trampa/"], ["Build guide"
 repo = "levain"
 name = "Levain"
 image = "assets/levain.webp"
-tagline = "Bread calculator with baker's percentages and step timers."
+tagline = "Bread calculator with baker's percentages and step timers – also on your Garmin watch."
 section = "everyday"
-blurb = "A bread calculator with baker's percentages for sourdough, focaccia, pizza and enriched dough. Flour blends, saved recipes and step timers. Works offline."
-platform = "Android"
-links = [ ["Android app", "https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk"] ]
+blurb = "A bread calculator with baker's percentages for sourdough, focaccia, pizza and enriched dough. Flour blends, saved recipes and step timers, which also show and buzz on a Garmin watch. Works offline."
+platform = "Android · Garmin Connect IQ"
+links = [ ["Android app", "https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk"], ["Watch app", "https://github.com/jonsolberg/levain/releases/latest/download/Levain-fenix7.prg"] ]
 
 [[project]]
 repo = "lamell"
@@ -175,11 +175,11 @@ links = [ ["Android app", "https://github.com/jonsolberg/lamell/releases/latest/
 repo = "tea-timer"
 name = "Tea Timer"
 image = "assets/teatimer.webp"
-tagline = "Steep times and temperatures for eleven kinds of tea."
+tagline = "Steep times and temperatures for eleven kinds of tea, on phone and watch."
 section = "everyday"
-blurb = "Steep times and water temperatures for eleven kinds of tea. Rings and buzzes when your cup is ready, even with the phone locked."
-platform = "Android"
-links = [ ["Android app", "https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer.apk"] ]
+blurb = "Steep times and water temperatures for eleven kinds of tea. Rings and buzzes when your cup is ready, even with the phone locked – or on your Garmin watch."
+platform = "Android · Garmin Connect IQ"
+links = [ ["Android app", "https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer.apk"], ["Watch app", "https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer-fenix7.prg"] ]
 
 [[project]]
 repo = "wallpaper"
