@@ -107,9 +107,9 @@ DIY ESP32 Bluetooth foot switch: page turner, keyboard or MIDI controller, set u
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/levain"><img src="assets/levain.webp" alt="Levain" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/levain">Levain</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.10">v1.10</a></sub><br>
-Bread calculator with baker's percentages and step timers.<br>
-<sub><a href="https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk">Android app</a> · <a href="https://github.com/jonsolberg/levain">Source</a></sub>
+<sub>Android · Garmin Connect IQ · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.10">v1.10</a></sub><br>
+Bread calculator with baker's percentages and step timers – also on your Garmin watch.<br>
+<sub><a href="https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk">Android app</a> · <a href="https://github.com/jonsolberg/levain/releases/latest/download/Levain-fenix7.prg">Watch app</a> · <a href="https://github.com/jonsolberg/levain">Source</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/lamell"><img src="assets/lamell.webp" alt="Lamell" width="100%"></a>
@@ -123,9 +123,9 @@ Field guide to Swedish mushrooms with image recognition, distribution maps and a
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/tea-timer"><img src="assets/teatimer.webp" alt="Tea Timer" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/tea-timer">Tea Timer</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/tea-timer/releases/tag/v1.7">v1.7</a></sub><br>
-Steep times and temperatures for eleven kinds of tea.<br>
-<sub><a href="https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer.apk">Android app</a> · <a href="https://github.com/jonsolberg/tea-timer">Source</a></sub>
+<sub>Android · Garmin Connect IQ · <a href="https://github.com/jonsolberg/tea-timer/releases/tag/v1.7">v1.7</a></sub><br>
+Steep times and temperatures for eleven kinds of tea, on phone and watch.<br>
+<sub><a href="https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer.apk">Android app</a> · <a href="https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer-fenix7.prg">Watch app</a> · <a href="https://github.com/jonsolberg/tea-timer">Source</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/wallpaper"><img src="assets/wallpapers.webp" alt="Wallpapers" width="100%"></a>
