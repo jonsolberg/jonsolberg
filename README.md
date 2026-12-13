@@ -28,7 +28,7 @@ An eight-track portastudio in your phone for catching ideas.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/stamma"><img src="assets/stamma.webp" alt="Stämma" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/stamma">Stämma</a></h3>
-<sub>Windows, Android · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.11.6">v1.11.6</a></sub><br>
+<sub>Windows, Android · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.11.7">v1.11.7</a></sub><br>
 Hear each instrument in any song playing on your PC.<br>
 <sub><a href="https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe">Windows app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk">Android player</a> · <a href="https://github.com/jonsolberg/stamma#installation">Setup guide</a> · <a href="https://github.com/jonsolberg/stamma">Source</a></sub>
 </td>
@@ -114,16 +114,16 @@ Bread calculator with baker's percentages and step timers.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/lamell"><img src="assets/lamell.webp" alt="Lamell" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/lamell">Lamell</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.21">v1.21</a></sub><br>
-Field guide to Swedish mushrooms with image recognition, distribution maps and a map of your finds.<br>
-<sub><a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk">Android app</a> · <a href="https://github.com/jonsolberg/lamell">Source</a></sub>
+<sub>Android · Garmin Connect IQ · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.22">v1.22</a></sub><br>
+Field guide to Swedish mushrooms with image recognition, distribution maps and a map of your finds – plus a Garmin watch app.<br>
+<sub><a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk">Android app</a> · <a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell-fenix7.prg">Watch app</a> · <a href="https://github.com/jonsolberg/lamell">Source</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/tea-timer"><img src="assets/teatimer.webp" alt="Tea Timer" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/tea-timer">Tea Timer</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/tea-timer/releases/tag/v1.6">v1.6</a></sub><br>
+<sub>Android · <a href="https://github.com/jonsolberg/tea-timer/releases/tag/v1.7">v1.7</a></sub><br>
 Steep times and temperatures for eleven kinds of tea.<br>
 <sub><a href="https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer.apk">Android app</a> · <a href="https://github.com/jonsolberg/tea-timer">Source</a></sub>
 </td>
