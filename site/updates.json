@@ -67,7 +67,7 @@
    "time": "16:10",
    "repo": "plektrum",
    "title": "Plektrum 1.40",
-   "text": "Tempo and start/stop to Tactus on a Garmin watch (v1.40)",
+   "text": "Tempo and start/stop to Tactus on a Garmin watch (v1.40); Workflow to remove old releases; Show the app's real version (was stuck at 1.39)",
    "url": "https://github.com/jonsolberg/plektrum/releases",
    "kind": "update"
   },
@@ -76,7 +76,7 @@
    "time": "16:09",
    "repo": "Side-B",
    "title": "Side B 3.5",
-   "text": "Tempo and play/stop to Tactus on a Garmin watch (v3.5)",
+   "text": "Tempo and play/stop to Tactus on a Garmin watch (v3.5); Workflow to remove old releases",
    "url": "https://github.com/jonsolberg/Side-B/releases",
    "kind": "update"
   },
@@ -117,15 +117,6 @@
    "kind": "update"
   },
   {
-   "date": "2026-12-09",
-   "time": "08:58",
-   "repo": "Side-B",
-   "title": "Side B 3.4",
-   "text": "",
-   "url": "https://github.com/jonsolberg/Side-B/releases",
-   "kind": "update"
-  },
-  {
    "date": "2026-12-07",
    "time": "11:47",
    "repo": "strymoniridiumcontrol",
@@ -141,15 +132,6 @@
    "title": "MIDI Muppet Max 2.4.0",
    "text": "Firmware 7 (2.3.0): MIDI clock and tap tempo; Firmware 8 (2.4.0): pages and up to four commands per press; Update the manual for firmware 8 and editor 2.4",
    "url": "https://github.com/jonsolberg/midi_muppet_max/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "02:07",
-   "repo": "plektrum",
-   "title": "Plektrum 1.39",
-   "text": "Other names for each chord; Swedish course books",
-   "url": "https://github.com/jonsolberg/plektrum/releases",
    "kind": "update"
   },
   {
@@ -223,7 +205,7 @@
    "repo": "plektrum",
    "app": "Plektrum",
    "version": "1.40",
-   "text": "Tempo and start/stop to Tactus on a Garmin watch (v1.40)",
+   "text": "Tempo and start/stop to Tactus on a Garmin watch (v1.40); Workflow to remove old releases; Show the app's real version (was stuck at 1.39)",
    "url": "https://github.com/jonsolberg/plektrum/releases"
   },
   {
@@ -232,7 +214,7 @@
    "repo": "Side-B",
    "app": "Side B",
    "version": "3.5",
-   "text": "Tempo and play/stop to Tactus on a Garmin watch (v3.5)",
+   "text": "Tempo and play/stop to Tactus on a Garmin watch (v3.5); Workflow to remove old releases",
    "url": "https://github.com/jonsolberg/Side-B/releases"
   },
   {
