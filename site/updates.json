@@ -67,7 +67,7 @@
    "time": "12:42",
    "repo": "lamell",
    "title": "Lamell 1.22",
-   "text": "Lamell for Garmin: watch app (mark finds, spots, back to start, in season, map) and sync with the phone app (v1.22)",
+   "text": "Lamell for Garmin: watch app (mark finds, spots, back to start, in season, map) and sync with the phone app (v1.22); Garmin: type callbacks for the compiler;…",
    "url": "https://github.com/jonsolberg/lamell/releases",
    "kind": "update"
   },
@@ -205,7 +205,7 @@
    "repo": "lamell",
    "app": "Lamell",
    "version": "1.22",
-   "text": "Lamell for Garmin: watch app (mark finds, spots, back to start, in season, map) and sync with the phone app (v1.22)",
+   "text": "Lamell for Garmin: watch app (mark finds, spots, back to start, in season, map) and sync with the phone app (v1.22); Garmin: type callbacks for the compiler;…",
    "url": "https://github.com/jonsolberg/lamell/releases"
   },
   {
