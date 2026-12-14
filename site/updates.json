@@ -53,7 +53,7 @@
    "date": "2026-12-13"
   },
   "stamma": {
-   "version": "1.13.1",
+   "version": "1.14.0",
    "date": "2026-12-14"
   },
   "trampa": {
@@ -64,19 +64,10 @@
  "updates": [
   {
    "date": "2026-12-14",
-   "time": "00:15",
+   "time": "10:38",
    "repo": "stamma",
-   "title": "Stämma 1.13.1",
-   "text": "Stämma Player: the chord name clear of the now line",
-   "url": "https://github.com/jonsolberg/stamma/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "23:07",
-   "repo": "stamma",
-   "title": "Stämma 1.13.0",
-   "text": "About buttons fit; Theme only on its button; Version 1.11.7; Stämma Player: tempo and play/stop to Tactus on a Garmin watch (1.3.4); Linux: listen to any app…",
+   "title": "Stämma 1.14.0",
+   "text": "Stämma Player: the chord name clear of the now line; Chords: the guitar shape under the chord heard now; Stämma Player: the guitar shape under the chord hear…",
    "url": "https://github.com/jonsolberg/stamma/releases",
    "kind": "update"
   },
@@ -208,6 +199,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-14",
+   "time": "10:38",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.14.0",
+   "text": "Stämma Player: the chord name clear of the now line; Chords: the guitar shape under the chord heard now; Stämma Player: the guitar shape under the chord hear…",
+   "url": "https://github.com/jonsolberg/stamma/releases"
+  },
   {
    "date": "2026-12-14",
    "time": "00:15",
