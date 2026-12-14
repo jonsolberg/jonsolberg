@@ -109,14 +109,14 @@ DIY ESP32 Bluetooth foot switch: page turner, keyboard or MIDI controller, set u
 <h3><a href="https://github.com/jonsolberg/levain">Levain</a></h3>
 <sub>Android · Garmin Connect IQ · <a href="https://github.com/jonsolberg/levain/releases/tag/v1.10">v1.10</a></sub><br>
 Bread calculator with baker's percentages and step timers – also on your Garmin watch.<br>
-<sub><a href="https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk">Android app</a> · <a href="https://github.com/jonsolberg/levain/releases/latest/download/Levain-fenix7.prg">Watch app</a> · <a href="https://github.com/jonsolberg/levain">Source</a></sub>
+<sub><a href="https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk">Android app</a> · <a href="https://apps.garmin.com/apps/fb896c5e-b6da-4b38-b473-9cf4e1e2f362">Connect IQ Store</a> · <a href="https://github.com/jonsolberg/levain">Source</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/lamell"><img src="assets/lamell.webp" alt="Lamell" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/lamell">Lamell</a></h3>
 <sub>Android · Garmin Connect IQ · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.22">v1.22</a></sub><br>
 Field guide to Swedish mushrooms with image recognition, distribution maps and a map of your finds – plus a Garmin watch app.<br>
-<sub><a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk">Android app</a> · <a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell-fenix7.prg">Watch app</a> · <a href="https://github.com/jonsolberg/lamell">Source</a></sub>
+<sub><a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk">Android app</a> · <a href="https://apps.garmin.com/apps/a2a65977-61ce-4b84-b74c-97d8dbea0b26">Connect IQ Store</a> · <a href="https://github.com/jonsolberg/lamell">Source</a></sub>
 </td>
 </tr>
 <tr>
@@ -125,7 +125,7 @@ Field guide to Swedish mushrooms with image recognition, distribution maps and a
 <h3><a href="https://github.com/jonsolberg/tea-timer">Tea Timer</a></h3>
 <sub>Android · Garmin Connect IQ · <a href="https://github.com/jonsolberg/tea-timer/releases/tag/v1.7">v1.7</a></sub><br>
 Steep times and temperatures for eleven kinds of tea, on phone and watch.<br>
-<sub><a href="https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer.apk">Android app</a> · <a href="https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer-fenix7.prg">Watch app</a> · <a href="https://github.com/jonsolberg/tea-timer">Source</a></sub>
+<sub><a href="https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer.apk">Android app</a> · <a href="https://apps.garmin.com/apps/cb12cd83-ab33-411e-a788-3ac206edbfc3">Connect IQ Store</a> · <a href="https://github.com/jonsolberg/tea-timer">Source</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/wallpaper"><img src="assets/wallpapers.webp" alt="Wallpapers" width="100%"></a>
