@@ -53,7 +53,7 @@
    "date": "2026-12-13"
   },
   "stamma": {
-   "version": "1.14.0",
+   "version": "1.14.1",
    "date": "2026-12-14"
   },
   "trampa": {
@@ -64,9 +64,9 @@
  "updates": [
   {
    "date": "2026-12-14",
-   "time": "10:38",
+   "time": "13:20",
    "repo": "stamma",
-   "title": "Stämma 1.14.0",
+   "title": "Stämma 1.14.1",
    "text": "Stämma Player: the chord name clear of the now line; Chords: the guitar shape under the chord heard now; Stämma Player: the guitar shape under the chord hear…",
    "url": "https://github.com/jonsolberg/stamma/releases",
    "kind": "update"
@@ -199,6 +199,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-14",
+   "time": "13:20",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.14.1",
+   "text": "Stämma Player: the chord name clear of the now line; Chords: the guitar shape under the chord heard now; Stämma Player: the guitar shape under the chord hear…",
+   "url": "https://github.com/jonsolberg/stamma/releases"
+  },
   {
    "date": "2026-12-14",
    "time": "10:38",
