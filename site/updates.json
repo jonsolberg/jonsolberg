@@ -21,8 +21,8 @@
    "date": "2026-11-22"
   },
   "midi_muppet_max": {
-   "version": "2.4.0",
-   "date": "2026-12-06"
+   "version": "2.4.1",
+   "date": "2026-12-15"
   },
   "tactus": {
    "version": "1.1.0",
@@ -53,7 +53,7 @@
    "date": "2026-12-13"
   },
   "stamma": {
-   "version": "1.18.2",
+   "version": "1.18.3",
    "date": "2026-12-15"
   },
   "trampa": {
@@ -64,20 +64,29 @@
  "updates": [
   {
    "date": "2026-12-15",
+   "time": "14:44",
+   "repo": "stamma",
+   "title": "Stämma 1.18.3",
+   "text": "Smaller downloads: without PyTorch's tests and programs, GTK and an unused downloader; Beat model at half precision (checked in the self-test); Smaller downl…",
+   "url": "https://github.com/jonsolberg/stamma/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "14:42",
+   "repo": "midi_muppet_max",
+   "title": "MIDI Muppet Max 2.4.1",
+   "text": "A pedal that looks like the real one; Manual: editor screenshot with the new pedal",
+   "url": "https://github.com/jonsolberg/midi_muppet_max/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-15",
    "time": "13:30",
    "repo": "lamell",
    "title": "Lamell 1.26",
    "text": "Maps: aerial photo, terrain and other base maps, show my position; Hitta hem; Hitta hem gets its own tab; Maps: clear map type button that closes after a cho…",
    "url": "https://github.com/jonsolberg/lamell/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "13:22",
-   "repo": "stamma",
-   "title": "Stämma 1.18.2",
-   "text": "Smaller downloads: without PyTorch's tests and programs, GTK and an unused downloader; Beat model at half precision (checked in the self-test); Smaller downl…",
-   "url": "https://github.com/jonsolberg/stamma/releases",
    "kind": "update"
   },
   {
@@ -199,6 +208,24 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-15",
+   "time": "14:44",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.18.3",
+   "text": "Smaller downloads: without PyTorch's tests and programs, GTK and an unused downloader; Beat model at half precision (checked in the self-test); Smaller downl…",
+   "url": "https://github.com/jonsolberg/stamma/releases"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "14:42",
+   "repo": "midi_muppet_max",
+   "app": "MIDI Muppet Max",
+   "version": "2.4.1",
+   "text": "A pedal that looks like the real one; Manual: editor screenshot with the new pedal",
+   "url": "https://github.com/jonsolberg/midi_muppet_max/releases"
+  },
   {
    "date": "2026-12-15",
    "time": "13:30",
