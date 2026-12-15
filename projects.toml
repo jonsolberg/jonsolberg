@@ -169,7 +169,7 @@ tagline = "Identify Swedish mushrooms and find your way back to your spots."
 section = "everyday"
 blurb = "A field guide to 250 Swedish mushrooms that works offline: photos, edibility, look-alikes, season and GBIF distribution maps, on-device image recognition and your own finds with GPS on an OpenStreetMap map. The Garmin watch app marks finds and points you back to your spots. An aid, not a guarantee."
 platform = "Android · Garmin Connect IQ"
-links = [ ["Android app", "https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk"], ["Watch app", "https://github.com/jonsolberg/lamell/releases/latest/download/Lamell-fenix7.prg"] ]
+links = [ ["Android app", "https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk"], ["Connect IQ Store", "https://apps.garmin.com/apps/a2a65977-61ce-4b84-b74c-97d8dbea0b26"] ]
 
 [[project]]
 repo = "tea-timer"
