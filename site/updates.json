@@ -53,7 +53,7 @@
    "date": "2026-12-13"
   },
   "stamma": {
-   "version": "1.18.3",
+   "version": "1.18.4",
    "date": "2026-12-15"
   },
   "trampa": {
@@ -64,9 +64,9 @@
  "updates": [
   {
    "date": "2026-12-15",
-   "time": "14:44",
+   "time": "14:57",
    "repo": "stamma",
-   "title": "Stämma 1.18.3",
+   "title": "Stämma 1.18.4",
    "text": "Smaller downloads: without PyTorch's tests and programs, GTK and an unused downloader; Beat model at half precision (checked in the self-test); Smaller downl…",
    "url": "https://github.com/jonsolberg/stamma/releases",
    "kind": "update"
@@ -208,6 +208,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-15",
+   "time": "14:57",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.18.4",
+   "text": "Smaller downloads: without PyTorch's tests and programs, GTK and an unused downloader; Beat model at half precision (checked in the self-test); Smaller downl…",
+   "url": "https://github.com/jonsolberg/stamma/releases"
+  },
   {
    "date": "2026-12-15",
    "time": "14:44",
