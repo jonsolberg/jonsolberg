@@ -191,6 +191,16 @@ blurb = "A fresh phone or desktop wallpaper from jonsolberg.se every day, every 
 platform = "Android · Windows · Linux"
 links = [ ["Android", "https://github.com/jonsolberg/wallpaper/releases/latest/download/Wallpapers.apk"], ["Windows", "https://github.com/jonsolberg/wallpaper/releases/latest/download/Wallpapers-Windows.exe"], ["Linux", "https://github.com/jonsolberg/wallpaper/releases/latest/download/jonsolberg-wallpapers_all.deb"], ["Browse wallpapers", "/Wallpapers/"] ]
 
+[[project]]
+repo = "Encore"
+name = "Encore"
+image = "assets/encore.webp"
+tagline = "A small overlay that shows what's playing, with play/pause, skip and stop."
+section = "everyday"
+blurb = "Shows the song, artist and album art from Spotify, browsers and other media apps in a corner of the screen, with buttons to play/pause, stop and skip. Translucent or text only, click-through, dark or light theme, English or Swedish."
+platform = "Windows"
+links = [ ["Windows app", "https://github.com/jonsolberg/Encore/releases/latest/download/Encore.exe"] ]
+
 # --- Games (source not public) -------------------------------------------
 
 [[project]]
