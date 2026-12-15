@@ -33,7 +33,7 @@
    "date": "2026-12-13"
   },
   "lamell": {
-   "version": "1.25",
+   "version": "1.26",
    "date": "2026-12-15"
   },
   "tea-timer": {
@@ -64,20 +64,20 @@
  "updates": [
   {
    "date": "2026-12-15",
+   "time": "13:30",
+   "repo": "lamell",
+   "title": "Lamell 1.26",
+   "text": "Maps: aerial photo, terrain and other base maps, show my position; Hitta hem; Hitta hem gets its own tab; Maps: clear map type button that closes after a cho…",
+   "url": "https://github.com/jonsolberg/lamell/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-15",
    "time": "13:22",
    "repo": "stamma",
    "title": "Stämma 1.18.2",
    "text": "Smaller downloads: without PyTorch's tests and programs, GTK and an unused downloader; Beat model at half precision (checked in the self-test); Smaller downl…",
    "url": "https://github.com/jonsolberg/stamma/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "13:14",
-   "repo": "lamell",
-   "title": "Lamell 1.25",
-   "text": "Maps: aerial photo, terrain and other base maps, show my position; Hitta hem; Hitta hem gets its own tab; Maps: clear map type button that closes after a cho…",
-   "url": "https://github.com/jonsolberg/lamell/releases",
    "kind": "update"
   },
   {
@@ -199,6 +199,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-15",
+   "time": "13:30",
+   "repo": "lamell",
+   "app": "Lamell",
+   "version": "1.26",
+   "text": "Maps: aerial photo, terrain and other base maps, show my position; Hitta hem; Hitta hem gets its own tab; Maps: clear map type button that closes after a cho…",
+   "url": "https://github.com/jonsolberg/lamell/releases"
+  },
   {
    "date": "2026-12-15",
    "time": "13:22",
