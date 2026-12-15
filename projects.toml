@@ -66,7 +66,7 @@ tagline = "Hear each instrument in any song playing on your PC."
 section = "music"
 blurb = "AI splits the music from Spotify, YouTube or any app into vocals, bass, keys, guitar, drums and other as it plays, and you choose what you hear. Shows the chords bar by bar with scales to solo with, records the parts for your DAW, and Stämma Player on Android lets you practise with them."
 platform = "Windows, Ubuntu, Android"
-links = [ ["Windows app", "https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe"], ["Ubuntu app", "https://github.com/jonsolberg/stamma/releases/latest/download/stamma_amd64.deb"], ["Android player", "https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk"], ["Setup guide", "https://github.com/jonsolberg/stamma#installation"] ]
+links = [ ["Windows app", "https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe"], ["Ubuntu app", "https://github.com/jonsolberg/stamma/releases/latest/download/stamma_amd64.deb"], ["Android player", "https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk"] ]
 
 [[project]]
 repo = "tactus"
