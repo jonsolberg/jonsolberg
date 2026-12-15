@@ -28,7 +28,7 @@ An eight-track portastudio in your phone for catching ideas.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/stamma"><img src="assets/stamma.webp" alt="Stämma" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/stamma">Stämma</a></h3>
-<sub>Windows, Ubuntu, Android · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.18.3">v1.18.3</a></sub><br>
+<sub>Windows, Ubuntu, Android · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.18.4">v1.18.4</a></sub><br>
 Hear each instrument in any song playing on your PC.<br>
 <sub><a href="https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe">Windows app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/stamma_amd64.deb">Ubuntu app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk">Android player</a> · <a href="https://github.com/jonsolberg/stamma">Source</a></sub>
 </td>
@@ -134,6 +134,16 @@ Steep times and temperatures for eleven kinds of tea, on phone and watch.<br>
 A fresh wallpaper from jonsolberg.se, every day.<br>
 <sub><a href="https://github.com/jonsolberg/wallpaper/releases/latest/download/Wallpapers.apk">Android</a> · <a href="https://github.com/jonsolberg/wallpaper/releases/latest/download/Wallpapers-Windows.exe">Windows</a> · <a href="https://github.com/jonsolberg/wallpaper/releases/latest/download/jonsolberg-wallpapers_all.deb">Linux</a> · <a href="https://jonsolberg.se:8080/Wallpapers/">Browse wallpapers</a> · <a href="https://github.com/jonsolberg/wallpaper">Source</a></sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/jonsolberg/Encore"><img src="assets/encore.webp" alt="Encore" width="100%"></a>
+<h3><a href="https://github.com/jonsolberg/Encore">Encore</a></h3>
+<sub>Windows · <a href="https://github.com/jonsolberg/Encore/releases/tag/v1.0.0">v1.0.0</a></sub><br>
+A small overlay that shows what's playing, with play/pause, skip and stop.<br>
+<sub><a href="https://github.com/jonsolberg/Encore/releases/latest/download/Encore.exe">Windows app</a> · <a href="https://github.com/jonsolberg/Encore">Source</a></sub>
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 
