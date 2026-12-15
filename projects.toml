@@ -159,7 +159,7 @@ tagline = "Bread calculator with baker's percentages and step timers – also on
 section = "everyday"
 blurb = "A bread calculator with baker's percentages for sourdough, focaccia, pizza and enriched dough. Flour blends, saved recipes and step timers, which also show and buzz on a Garmin watch. Works offline."
 platform = "Android · Garmin Connect IQ"
-links = [ ["Android app", "https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk"], ["Watch app", "https://github.com/jonsolberg/levain/releases/latest/download/Levain-fenix7.prg"] ]
+links = [ ["Android app", "https://github.com/jonsolberg/levain/releases/latest/download/Levain.apk"], ["Connect IQ Store", "https://apps.garmin.com/apps/fb896c5e-b6da-4b38-b473-9cf4e1e2f362"] ]
 
 [[project]]
 repo = "lamell"
@@ -179,7 +179,7 @@ tagline = "Steep times and temperatures for eleven kinds of tea, on phone and wa
 section = "everyday"
 blurb = "Steep times and water temperatures for eleven kinds of tea. Rings and buzzes when your cup is ready, even with the phone locked – or on your Garmin watch."
 platform = "Android · Garmin Connect IQ"
-links = [ ["Android app", "https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer.apk"], ["Watch app", "https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer-fenix7.prg"] ]
+links = [ ["Android app", "https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer.apk"], ["Connect IQ Store", "https://apps.garmin.com/apps/cb12cd83-ab33-411e-a788-3ac206edbfc3"] ]
 
 [[project]]
 repo = "wallpaper"
