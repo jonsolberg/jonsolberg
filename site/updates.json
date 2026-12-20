@@ -33,8 +33,8 @@
    "date": "2026-12-13"
   },
   "lamell": {
-   "version": "1.26",
-   "date": "2026-12-15"
+   "version": "1.27",
+   "date": "2026-12-20"
   },
   "tea-timer": {
    "version": "1.7",
@@ -64,6 +64,15 @@
  "updates": [
   {
    "date": "2026-12-20",
+   "time": "02:28",
+   "repo": "lamell",
+   "title": "Lamell 1.27",
+   "text": "New image model (FungiTastic), 17 more edible species, cleaner layout, taller maps with full screen; Photos for new species; Garmin: species list with the ne…",
+   "url": "https://github.com/jonsolberg/lamell/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-20",
    "time": "02:05",
    "repo": "midi_muppet_max",
    "title": "MIDI Muppet Max 2.4.2",
@@ -78,15 +87,6 @@
    "title": "Stämma 1.18.4",
    "text": "Smaller downloads: without PyTorch's tests and programs, GTK and an unused downloader; Beat model at half precision (checked in the self-test); Smaller downl…",
    "url": "https://github.com/jonsolberg/stamma/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "13:30",
-   "repo": "lamell",
-   "title": "Lamell 1.26",
-   "text": "Maps: aerial photo, terrain and other base maps, show my position; Hitta hem; Hitta hem gets its own tab; Maps: clear map type button that closes after a cho…",
-   "url": "https://github.com/jonsolberg/lamell/releases",
    "kind": "update"
   },
   {
@@ -199,6 +199,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-20",
+   "time": "02:28",
+   "repo": "lamell",
+   "app": "Lamell",
+   "version": "1.27",
+   "text": "New image model (FungiTastic), 17 more edible species, cleaner layout, taller maps with full screen; Photos for new species; Garmin: species list with the ne…",
+   "url": "https://github.com/jonsolberg/lamell/releases"
+  },
   {
    "date": "2026-12-20",
    "time": "02:05",
