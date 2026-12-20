@@ -90,15 +90,6 @@
    "kind": "update"
   },
   {
-   "date": "2026-12-15",
-   "time": "14:57",
-   "repo": "stamma",
-   "title": "Stämma 1.18.4",
-   "text": "Smaller downloads: without PyTorch's tests and programs, GTK and an unused downloader; Beat model at half precision (checked in the self-test); Smaller downl…",
-   "url": "https://github.com/jonsolberg/stamma/releases",
-   "kind": "update"
-  },
-  {
    "date": "2026-12-13",
    "time": "20:09",
    "repo": "tactus",
