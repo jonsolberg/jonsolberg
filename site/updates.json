@@ -21,8 +21,8 @@
    "date": "2026-11-22"
   },
   "midi_muppet_max": {
-   "version": "2.4.1",
-   "date": "2026-12-15"
+   "version": "2.4.2",
+   "date": "2026-12-20"
   },
   "tactus": {
    "version": "1.1.0",
@@ -62,6 +62,15 @@
   }
  },
  "updates": [
+  {
+   "date": "2026-12-20",
+   "time": "02:05",
+   "repo": "midi_muppet_max",
+   "title": "MIDI Muppet Max 2.4.2",
+   "text": "DC and MIDI sockets drawn like the real ones",
+   "url": "https://github.com/jonsolberg/midi_muppet_max/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-12-15",
    "time": "14:57",
@@ -208,6 +217,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-20",
+   "time": "02:05",
+   "repo": "midi_muppet_max",
+   "app": "MIDI Muppet Max",
+   "version": "2.4.2",
+   "text": "DC and MIDI sockets drawn like the real ones",
+   "url": "https://github.com/jonsolberg/midi_muppet_max/releases"
+  },
   {
    "date": "2026-12-15",
    "time": "14:57",
