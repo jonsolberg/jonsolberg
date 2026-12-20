@@ -53,7 +53,7 @@
    "date": "2026-12-13"
   },
   "stamma": {
-   "version": "1.19.2",
+   "version": "1.19.3",
    "date": "2026-12-20"
   },
   "trampa": {
@@ -64,9 +64,9 @@
  "updates": [
   {
    "date": "2026-12-20",
-   "time": "15:28",
+   "time": "16:02",
    "repo": "stamma",
-   "title": "Stämma 1.19.2",
+   "title": "Stämma 1.19.3",
    "text": "Chord sheet: follows the music while it is open, Chords panel or not; Repaints only the bar heard now, so the main window keeps scrolling smoothly; Help in a…",
    "url": "https://github.com/jonsolberg/stamma/releases",
    "kind": "update"
@@ -199,6 +199,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-20",
+   "time": "16:02",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.19.3",
+   "text": "Chord sheet: follows the music while it is open, Chords panel or not; Repaints only the bar heard now, so the main window keeps scrolling smoothly; Help in a…",
+   "url": "https://github.com/jonsolberg/stamma/releases"
+  },
   {
    "date": "2026-12-20",
    "time": "15:28",
