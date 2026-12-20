@@ -82,15 +82,6 @@
   },
   {
    "date": "2026-12-15",
-   "time": "14:42",
-   "repo": "midi_muppet_max",
-   "title": "MIDI Muppet Max 2.4.1",
-   "text": "A pedal that looks like the real one; Manual: editor screenshot with the new pedal",
-   "url": "https://github.com/jonsolberg/midi_muppet_max/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-15",
    "time": "13:30",
    "repo": "lamell",
    "title": "Lamell 1.26",
@@ -150,15 +141,6 @@
    "title": "Iridium Control 1.3.0",
    "text": "Import and export Nixie 2 .syx presets (app and web)",
    "url": "https://github.com/jonsolberg/strymoniridiumcontrol/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "03:03",
-   "repo": "midi_muppet_max",
-   "title": "MIDI Muppet Max 2.4.0",
-   "text": "Firmware 7 (2.3.0): MIDI clock and tap tempo; Firmware 8 (2.4.0): pages and up to four commands per press; Update the manual for firmware 8 and editor 2.4",
-   "url": "https://github.com/jonsolberg/midi_muppet_max/releases",
    "kind": "update"
   },
   {
