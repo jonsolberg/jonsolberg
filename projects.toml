@@ -69,6 +69,16 @@ platform = "Windows, Ubuntu, Android"
 links = [ ["Windows app", "https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe"], ["Ubuntu app", "https://github.com/jonsolberg/stamma/releases/latest/download/stamma_amd64.deb"], ["Android player", "https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk"] ]
 
 [[project]]
+repo = "Flygel"
+name = "Flygel"
+image = "assets/flygel.webp"
+tagline = "A small piano for your MIDI keyboard, no DAW needed."
+section = "music"
+blurb = "Plays a grand piano SoundFont with reverb from any MIDI keyboard, with low latency alongside other programs. Volume, touch and transpose, and an on-screen keyboard that shows the notes you hold."
+platform = "Windows"
+links = [ ["Windows app", "https://github.com/jonsolberg/Flygel/releases/latest/download/Flygel.exe"] ]
+
+[[project]]
 repo = "tactus"
 name = "Tactus"
 image = "assets/tactus.webp"
