@@ -139,7 +139,7 @@ A fresh wallpaper from jonsolberg.se, every day.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/Encore"><img src="assets/encore.webp" alt="Encore" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/Encore">Encore</a></h3>
-<sub>Windows · <a href="https://github.com/jonsolberg/Encore/releases/tag/v1.1.1">v1.1.1</a></sub><br>
+<sub>Windows · <a href="https://github.com/jonsolberg/Encore/releases/tag/v1.2.0">v1.2.0</a></sub><br>
 A small overlay that shows what's playing, with play/pause, skip and stop.<br>
 <sub><a href="https://github.com/jonsolberg/Encore/releases/latest/download/Encore.exe">Windows app</a> · <a href="https://github.com/jonsolberg/Encore">Source</a></sub>
 </td>
