@@ -28,7 +28,7 @@ An eight-track portastudio in your phone for catching ideas.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/stamma"><img src="assets/stamma.webp" alt="Stämma" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/stamma">Stämma</a></h3>
-<sub>Windows, Ubuntu, Android · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.19.0">v1.19.0</a></sub><br>
+<sub>Windows, Ubuntu, Android · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.19.1">v1.19.1</a></sub><br>
 Hear each instrument in any song playing on your PC.<br>
 <sub><a href="https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe">Windows app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/stamma_amd64.deb">Ubuntu app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk">Android player</a> · <a href="https://github.com/jonsolberg/stamma">Source</a></sub>
 </td>
@@ -114,7 +114,7 @@ Bread calculator with baker's percentages and step timers – also on your Garmi
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/lamell"><img src="assets/lamell.webp" alt="Lamell" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/lamell">Lamell</a></h3>
-<sub>Android · Garmin Connect IQ · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.28">v1.28</a></sub><br>
+<sub>Android · Garmin Connect IQ · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.45">v1.45</a></sub><br>
 Identify Swedish mushrooms and find your way back to your spots.<br>
 <sub><a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk">Android app</a> · <a href="https://apps.garmin.com/apps/a2a65977-61ce-4b84-b74c-97d8dbea0b26">Connect IQ Store</a> · <a href="https://github.com/jonsolberg/lamell">Source</a></sub>
 </td>
