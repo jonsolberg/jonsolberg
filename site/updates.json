@@ -33,7 +33,7 @@
    "date": "2026-12-13"
   },
   "lamell": {
-   "version": "1.29",
+   "version": "1.45",
    "date": "2026-12-20"
   },
   "tea-timer": {
@@ -64,20 +64,20 @@
  "updates": [
   {
    "date": "2026-12-20",
+   "time": "12:43",
+   "repo": "lamell",
+   "title": "Lamell 1.45",
+   "text": "New image model (FungiTastic), 17 more edible species, cleaner layout, taller maps with full screen; Photos for new species; Garmin: species list with the ne…",
+   "url": "https://github.com/jonsolberg/lamell/releases",
+   "kind": "update"
+  },
+  {
+   "date": "2026-12-20",
    "time": "11:12",
    "repo": "stamma",
    "title": "Stämma 1.19.1",
    "text": "Chord sheet: follows the music while it is open, Chords panel or not; Repaints only the bar heard now, so the main window keeps scrolling smoothly; Help in a…",
    "url": "https://github.com/jonsolberg/stamma/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "10:22",
-   "repo": "lamell",
-   "title": "Lamell 1.29",
-   "text": "New image model (FungiTastic), 17 more edible species, cleaner layout, taller maps with full screen; Photos for new species; Garmin: species list with the ne…",
-   "url": "https://github.com/jonsolberg/lamell/releases",
    "kind": "update"
   },
   {
@@ -199,6 +199,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-20",
+   "time": "12:43",
+   "repo": "lamell",
+   "app": "Lamell",
+   "version": "1.45",
+   "text": "New image model (FungiTastic), 17 more edible species, cleaner layout, taller maps with full screen; Photos for new species; Garmin: species list with the ne…",
+   "url": "https://github.com/jonsolberg/lamell/releases"
+  },
   {
    "date": "2026-12-20",
    "time": "11:12",
