@@ -28,10 +28,19 @@ An eight-track portastudio in your phone for catching ideas.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/stamma"><img src="assets/stamma.webp" alt="Stämma" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/stamma">Stämma</a></h3>
-<sub>Windows, Ubuntu, Android · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.19.1">v1.19.1</a></sub><br>
+<sub>Windows, Ubuntu, Android · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.19.3">v1.19.3</a></sub><br>
 Hear each instrument in any song playing on your PC.<br>
 <sub><a href="https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe">Windows app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/stamma_amd64.deb">Ubuntu app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk">Android player</a> · <a href="https://github.com/jonsolberg/stamma">Source</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/jonsolberg/Flygel"><img src="assets/flygel.webp" alt="Flygel" width="100%"></a>
+<h3><a href="https://github.com/jonsolberg/Flygel">Flygel</a></h3>
+<sub>Windows · <a href="https://github.com/jonsolberg/Flygel/releases/tag/v1.0.2">v1.0.2</a></sub><br>
+A small piano for your MIDI keyboard, no DAW needed.<br>
+<sub><a href="https://github.com/jonsolberg/Flygel/releases/latest/download/Flygel.exe">Windows app</a> · <a href="https://github.com/jonsolberg/Flygel">Source</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/tactus"><img src="assets/tactus.webp" alt="Tactus" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/tactus">Tactus</a></h3>
@@ -39,8 +48,6 @@ Hear each instrument in any song playing on your PC.<br>
 A metronome you feel: it buzzes the beat on your Garmin watch.<br>
 <sub><a href="https://apps.garmin.com/apps/4fb22149-d95c-454f-a482-f644301c5345">Connect IQ Store</a> · <a href="https://github.com/jonsolberg/tactus">Source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/strymoniridiumcontrol"><img src="assets/iridium.webp" alt="Iridium Control" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/strymoniridiumcontrol">Iridium Control</a></h3>
@@ -48,6 +55,8 @@ A metronome you feel: it buzzes the beat on your Garmin watch.<br>
 Editor and 300-preset library for the Strymon Iridium.<br>
 <sub><a href="https://jonsolberg.github.io/strymoniridiumcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/latest/download/IridiumControl.apk">Android app</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol">Source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/wamplerterraformcontrol"><img src="assets/terraform.webp" alt="Terraform Control" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/wamplerterraformcontrol">Terraform Control</a></h3>
@@ -55,8 +64,6 @@ Editor and 300-preset library for the Strymon Iridium.<br>
 Editor and presets for the Wampler Terraform pedal.<br>
 <sub><a href="https://jonsolberg.github.io/wamplerterraformcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/wamplerterraformcontrol/releases/latest/download/TerraformControl.apk">Android app</a> · <a href="https://github.com/jonsolberg/wamplerterraformcontrol">Source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/hxstompcontrol"><img src="assets/hxstomp-v6.webp" alt="HX Stomp Control" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/hxstompcontrol">HX Stomp Control</a></h3>
@@ -64,6 +71,8 @@ Editor and presets for the Wampler Terraform pedal.<br>
 Play and edit the Line 6 HX Stomp from your phone or browser.<br>
 <sub><a href="https://jonsolberg.github.io/hxstompcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/hxstompcontrol/releases/latest/download/HXStompControl.apk">Android app (test)</a> · <a href="https://github.com/jonsolberg/hxstompcontrol">Source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/rc500editor"><img src="assets/rc500.webp" alt="RC-500 Editor" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/rc500editor">RC-500 Editor</a></h3>
@@ -71,8 +80,6 @@ Play and edit the Line 6 HX Stomp from your phone or browser.<br>
 Editor and live control for the BOSS RC-500 looper over its USB port.<br>
 <sub><a href="https://jonsolberg.github.io/rc500editor/">Web editor</a> · <a href="https://github.com/jonsolberg/rc500editor/releases/latest/download/RC500Editor.apk">Android app</a> · <a href="https://github.com/jonsolberg/rc500editor">Source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/efx-le-loop-swither-editor"><img src="assets/efx-le.webp" alt="EFX-LE Editor" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/efx-le-loop-swither-editor">EFX-LE Editor</a></h3>
@@ -80,6 +87,8 @@ Editor and live control for the BOSS RC-500 looper over its USB port.<br>
 Editor and live control for the Musicom Lab EFX-LE loop switcher.<br>
 <sub><a href="https://jonsolberg.github.io/efx-le-loop-swither-editor/">Web editor</a> · <a href="https://github.com/jonsolberg/efx-le-loop-swither-editor">Source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/midi_muppet_max"><img src="assets/midimuppet-editor.webp" alt="MIDI Muppet Max" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/midi_muppet_max">MIDI Muppet Max</a></h3>
@@ -87,8 +96,6 @@ Editor and live control for the Musicom Lab EFX-LE loop switcher.<br>
 DIY MIDI foot switch you set up in the browser: pick your pedal, pick a command for every switch.<br>
 <sub><a href="https://jonsolberg.github.io/midi_muppet_max/">Web editor</a> · <a href="https://github.com/jonsolberg/midi_muppet_max/releases/latest/download/MidiMuppetMax.apk">Android app</a> · <a href="https://github.com/jonsolberg/midi_muppet_max#hardware">Build guide</a> · <a href="https://github.com/jonsolberg/midi_muppet_max">Source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/Trampa"><img src="assets/trampa.webp" alt="Trampa" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/Trampa">Trampa</a></h3>
@@ -96,7 +103,6 @@ DIY MIDI foot switch you set up in the browser: pick your pedal, pick a command 
 DIY ESP32 Bluetooth foot switch: page turner, keyboard or MIDI controller, set up in the browser.<br>
 <sub><a href="https://jonsolberg.github.io/trampa/">Web editor</a> · <a href="https://github.com/jonsolberg/trampa/tree/main/hardware">Build guide</a> · <a href="https://github.com/jonsolberg/Trampa">Source</a></sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -114,7 +120,7 @@ Bread calculator with baker's percentages and step timers – also on your Garmi
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/lamell"><img src="assets/lamell.webp" alt="Lamell" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/lamell">Lamell</a></h3>
-<sub>Android · Garmin Connect IQ · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.45">v1.45</a></sub><br>
+<sub>Android · Garmin Connect IQ · <a href="https://github.com/jonsolberg/lamell/releases/tag/v1.48">v1.48</a></sub><br>
 Identify Swedish mushrooms and find your way back to your spots.<br>
 <sub><a href="https://github.com/jonsolberg/lamell/releases/latest/download/Lamell.apk">Android app</a> · <a href="https://apps.garmin.com/apps/a2a65977-61ce-4b84-b74c-97d8dbea0b26">Connect IQ Store</a> · <a href="https://github.com/jonsolberg/lamell">Source</a></sub>
 </td>
