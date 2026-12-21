@@ -53,7 +53,7 @@
    "date": "2026-12-13"
   },
   "stamma": {
-   "version": "1.22.2",
+   "version": "1.22.3",
    "date": "2026-12-21"
   },
   "trampa": {
@@ -64,9 +64,9 @@
  "updates": [
   {
    "date": "2026-12-21",
-   "time": "22:31",
+   "time": "23:11",
    "repo": "stamma",
-   "title": "Stämma 1.22.2",
+   "title": "Stämma 1.22.3",
    "text": "Tests with real songs for the AI parts, lyrics and lead sheet; Lyric placement prefers the smallest move among near-best fits; Remove the old parts path and…",
    "url": "https://github.com/jonsolberg/stamma/releases",
    "kind": "update"
@@ -199,6 +199,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-21",
+   "time": "23:11",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.22.3",
+   "text": "Tests with real songs for the AI parts, lyrics and lead sheet; Lyric placement prefers the smallest move among near-best fits; Remove the old parts path and…",
+   "url": "https://github.com/jonsolberg/stamma/releases"
+  },
   {
    "date": "2026-12-21",
    "time": "22:31",
