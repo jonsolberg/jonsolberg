@@ -33,8 +33,8 @@
    "date": "2026-12-13"
   },
   "lamell": {
-   "version": "1.48",
-   "date": "2026-12-20"
+   "version": "1.49",
+   "date": "2026-12-21"
   },
   "tea-timer": {
    "version": "1.7",
@@ -53,7 +53,7 @@
    "date": "2026-12-13"
   },
   "stamma": {
-   "version": "1.22.1",
+   "version": "1.22.2",
    "date": "2026-12-21"
   },
   "trampa": {
@@ -64,19 +64,19 @@
  "updates": [
   {
    "date": "2026-12-21",
-   "time": "19:53",
+   "time": "22:31",
    "repo": "stamma",
-   "title": "Stämma 1.22.1",
+   "title": "Stämma 1.22.2",
    "text": "Tests with real songs for the AI parts, lyrics and lead sheet; Lyric placement prefers the smallest move among near-best fits; Remove the old parts path and…",
    "url": "https://github.com/jonsolberg/stamma/releases",
    "kind": "update"
   },
   {
-   "date": "2026-12-20",
-   "time": "14:22",
+   "date": "2026-12-21",
+   "time": "21:54",
    "repo": "lamell",
-   "title": "Lamell 1.48",
-   "text": "New image model (FungiTastic), 17 more edible species, cleaner layout, taller maps with full screen; Photos for new species; Garmin: species list with the ne…",
+   "title": "Lamell 1.49",
+   "text": "Pick several photos at once; Drop OpenStreetMap link",
    "url": "https://github.com/jonsolberg/lamell/releases",
    "kind": "update"
   },
@@ -199,6 +199,24 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-21",
+   "time": "22:31",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.22.2",
+   "text": "Tests with real songs for the AI parts, lyrics and lead sheet; Lyric placement prefers the smallest move among near-best fits; Remove the old parts path and…",
+   "url": "https://github.com/jonsolberg/stamma/releases"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "21:54",
+   "repo": "lamell",
+   "app": "Lamell",
+   "version": "1.49",
+   "text": "Pick several photos at once; Drop OpenStreetMap link",
+   "url": "https://github.com/jonsolberg/lamell/releases"
+  },
   {
    "date": "2026-12-21",
    "time": "19:53",
