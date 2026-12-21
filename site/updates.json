@@ -73,15 +73,6 @@
   },
   {
    "date": "2026-12-20",
-   "time": "22:36",
-   "repo": "stamma",
-   "title": "Stämma 1.21.0",
-   "text": "Chord sheet: follows the music while it is open, Chords panel or not; Repaints only the bar heard now, so the main window keeps scrolling smoothly; Help in a…",
-   "url": "https://github.com/jonsolberg/stamma/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-20",
    "time": "14:22",
    "repo": "lamell",
    "title": "Lamell 1.48",
