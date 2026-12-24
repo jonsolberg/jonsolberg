@@ -65,9 +65,9 @@ Editor and presets for the Wampler Terraform pedal.<br>
 <sub><a href="https://jonsolberg.github.io/wamplerterraformcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/wamplerterraformcontrol/releases/latest/download/TerraformControl.apk">Android app</a> · <a href="https://github.com/jonsolberg/wamplerterraformcontrol">Source</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/jonsolberg/hxstompcontrol"><img src="assets/hxstomp-v6.webp" alt="HX Stomp Control" width="100%"></a>
+<a href="https://github.com/jonsolberg/hxstompcontrol"><img src="assets/hxstomp-v7.webp" alt="HX Stomp Control" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/hxstompcontrol">HX Stomp Control</a></h3>
-<sub>Web · Android · experimental · <a href="https://github.com/jonsolberg/hxstompcontrol/releases/tag/v0.5.1">v0.5.1</a></sub><br>
+<sub>Web · Android · experimental · <a href="https://github.com/jonsolberg/hxstompcontrol/releases/tag/v0.5.5">v0.5.5</a></sub><br>
 Play and edit the Line 6 HX Stomp from your phone or browser.<br>
 <sub><a href="https://jonsolberg.github.io/hxstompcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/hxstompcontrol/releases/latest/download/HXStompControl.apk">Android app (test)</a> · <a href="https://github.com/jonsolberg/hxstompcontrol">Source</a></sub>
 </td>
