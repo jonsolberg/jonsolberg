@@ -17,8 +17,8 @@
    "date": "2026-11-22"
   },
   "hxstompcontrol": {
-   "version": "0.2.5",
-   "date": "2026-11-22"
+   "version": "0.4.7",
+   "date": "2026-12-24"
   },
   "midi_muppet_max": {
    "version": "2.4.2",
@@ -62,6 +62,15 @@
   }
  },
  "updates": [
+  {
+   "date": "2026-12-24",
+   "time": "01:40",
+   "repo": "hxstompcontrol",
+   "title": "HX Stomp Control 0.4.7",
+   "text": "Fix Direct mode: the editor's new knob had taken the name of Direct mode's knob, so the Direct page stopped drawing (version 0.3.5); Editor: parallel paths (…",
+   "url": "https://github.com/jonsolberg/hxstompcontrol/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-12-21",
    "time": "23:11",
@@ -172,15 +181,6 @@
   },
   {
    "date": "2026-11-22",
-   "time": "14:40",
-   "repo": "hxstompcontrol",
-   "title": "HX Stomp Control 0.2.5",
-   "text": "About in Help (copyright, GitHub, jonsolberg.se, Support me); Keep the app clear of the status and navigation bars; Direct mode shows the pedal as a panel wi…",
-   "url": "https://github.com/jonsolberg/hxstompcontrol/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-11-22",
    "time": "14:39",
    "repo": "rc500editor",
    "title": "RC-500 Editor 2.50",
@@ -199,6 +199,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-24",
+   "time": "01:40",
+   "repo": "hxstompcontrol",
+   "app": "HX Stomp Control",
+   "version": "0.4.7",
+   "text": "Fix Direct mode: the editor's new knob had taken the name of Direct mode's knob, so the Direct page stopped drawing (version 0.3.5); Editor: parallel paths (…",
+   "url": "https://github.com/jonsolberg/hxstompcontrol/releases"
+  },
   {
    "date": "2026-12-21",
    "time": "23:11",
