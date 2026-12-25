@@ -175,4 +175,16 @@ Point-and-click: get Barnaby off Santa's Naughty List.<br>
 </tr>
 </table>
 
+<h2 align="center">New & other</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/jonsolberg/Dager">Dager</a></h3>
+<sub><a href="https://github.com/jonsolberg/Dager">Source</a></sub>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
 <p align="center"><sub>This page updates itself every day from <a href="https://github.com/jonsolberg/jonsolberg/blob/main/projects.toml">projects.toml</a> and my public repositories · All my code is licensed under GPL v3</sub></p>
