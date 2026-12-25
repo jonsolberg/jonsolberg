@@ -180,10 +180,13 @@ Point-and-click: get Barnaby off Santa's Naughty List.<br>
 <table>
 <tr>
 <td width="50%" valign="top">
+<h3><a href="https://github.com/jonsolberg/klang">klang</a></h3>
+<sub><a href="https://github.com/jonsolberg/klang">Source</a></sub>
+</td>
+<td width="50%" valign="top">
 <h3><a href="https://github.com/jonsolberg/Dager">Dager</a></h3>
 <sub><a href="https://github.com/jonsolberg/Dager">Source</a></sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
