@@ -17,7 +17,7 @@
    "date": "2026-11-22"
   },
   "hxstompcontrol": {
-   "version": "0.6.43",
+   "version": "0.6.44",
    "date": "2026-12-25"
   },
   "midi_muppet_max": {
@@ -64,10 +64,10 @@
  "updates": [
   {
    "date": "2026-12-25",
-   "time": "00:13",
+   "time": "00:31",
    "repo": "hxstompcontrol",
-   "title": "HX Stomp Control 0.6.43",
-   "text": "Pedal drawing: 1/4\" jacks from above measured on a sharp photo (version 0.6.42); New screenshots",
+   "title": "HX Stomp Control 0.6.44",
+   "text": "Pedal drawing: 1/4\" jacks from above measured on a sharp photo (version 0.6.42); New screenshots; Model names helper puts the zip on a USB-connected phone; F…",
    "url": "https://github.com/jonsolberg/hxstompcontrol/releases",
    "kind": "update"
   },
@@ -199,6 +199,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-25",
+   "time": "00:31",
+   "repo": "hxstompcontrol",
+   "app": "HX Stomp Control",
+   "version": "0.6.44",
+   "text": "Pedal drawing: 1/4\" jacks from above measured on a sharp photo (version 0.6.42); New screenshots; Model names helper puts the zip on a USB-connected phone; F…",
+   "url": "https://github.com/jonsolberg/hxstompcontrol/releases"
+  },
   {
    "date": "2026-12-25",
    "time": "00:13",
