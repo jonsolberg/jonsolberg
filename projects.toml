@@ -225,9 +225,9 @@ links = [ ["Windows app", "https://github.com/jonsolberg/Encore/releases/latest/
 repo = "Dager"
 name = "Dager"
 image = "assets/dager.webp"
-tagline = "A living wallpaper: a lake that goes from Stone Age forest to today, under the real sun and weather."
+tagline = "A living wallpaper: a lake that goes from melting ice to today, under the real sun and weather."
 section = "everyday"
-blurb = "A living picture for your screen: people settle by a lake, from the Stone Age to today, under the real sun, moon and weather. It listens to music, and the water, lights and colours answer."
+blurb = "A living picture for your screen: people settle by a lake, from the Ice Age to today, under the real sun, moon and weather. It listens to music, and the water, lights and colours answer."
 platform = "Web · Windows · Ubuntu"
 links = [ ["Open Dager", "https://jonsolberg.github.io/Dager/"], ["Windows wallpaper", "https://jonsolberg.github.io/Dager/Dager-Lively.zip"] ]
 
