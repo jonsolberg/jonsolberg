@@ -41,8 +41,8 @@
    "date": "2026-12-13"
   },
   "wallpaper": {
-   "version": "Android 1.5 · Linux 1.6 · Windows 1.12",
-   "date": "2026-11-29"
+   "version": "Android 1.5 · Linux 1.6 · Windows 1.13",
+   "date": "2026-12-26"
   },
   "efx-le-loop-swither-editor": {
    "version": "1.0",
@@ -62,6 +62,15 @@
   }
  },
  "updates": [
+  {
+   "date": "2026-12-26",
+   "time": "23:11",
+   "repo": "wallpaper",
+   "title": "Wallpapers Android 1.5 · Linux 1.6 · Windows 1.13",
+   "text": "Gallery window like the Linux app's",
+   "url": "https://github.com/jonsolberg/wallpaper/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-12-25",
    "time": "00:31",
@@ -199,6 +208,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-26",
+   "time": "23:11",
+   "repo": "wallpaper",
+   "app": "Wallpapers",
+   "version": "Android 1.5 · Linux 1.6 · Windows 1.13",
+   "text": "Gallery window like the Linux app's",
+   "url": "https://github.com/jonsolberg/wallpaper/releases"
+  },
   {
    "date": "2026-12-25",
    "time": "00:31",
