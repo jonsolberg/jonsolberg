@@ -212,6 +212,16 @@ platform = "Android · Windows · Linux"
 links = [ ["Android", "https://github.com/jonsolberg/wallpaper/releases/latest/download/Wallpapers.apk"], ["Windows", "https://github.com/jonsolberg/wallpaper/releases/latest/download/Wallpapers-Windows.exe"], ["Linux", "https://github.com/jonsolberg/wallpaper/releases/latest/download/jonsolberg-wallpapers_all.deb"], ["Browse wallpapers", "/Wallpapers/"] ]
 
 [[project]]
+repo = "vladstudio-wallpapers"
+name = "Vladstudio Wallpapers"
+image = "assets/vladstudio.webp"
+tagline = "Vlad Gerasimov's artwork as your wallpaper, with your own vlad.studio account."
+section = "everyday"
+blurb = "Unofficial apps that change your phone or desktop wallpaper to Vlad Gerasimov's artwork from vlad.studio. You sign in with your own account; premium gets all of them, a free account the free ones."
+platform = "Android · Windows"
+links = [ ["Android", "https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio.apk"], ["Windows", "https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio-Windows.exe"] ]
+
+[[project]]
 repo = "Encore"
 name = "Encore"
 image = "assets/encore.webp"
