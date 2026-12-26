@@ -6,8 +6,7 @@
 # The README is rebuilt from this file plus live data from GitHub
 # (descriptions, latest releases, last update) by .github/workflows/update.yml.
 #
-# New public repos show up by themselves under "New & other". To give one
-# a nicer entry, add a [[project]] block for it with the right section.
+# Only projects with a [[project]] block here are shown.
 # Add hidden = true to a block to keep it off the page.
 
 site = "https://jonsolberg.se:8080"

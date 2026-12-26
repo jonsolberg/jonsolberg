@@ -97,18 +97,8 @@ def main():
 
     # hidden = true keeps a project in the config but off the page
     projects = [p for p in cfg.get("project", []) if not p.get("hidden")]
-    known = {p["repo"].lower() for p in cfg.get("project", []) if p.get("repo")}
-    for name, r in sorted(repos.items(), key=lambda kv: kv[1]["pushed_at"] or "", reverse=True):
-        if name not in known:
-            projects.append({
-                "repo": r["name"],
-                "name": r["name"],
-                "section": "new",
-                "blurb": r.get("description") or "",
-                "links": [["Website", r["homepage"]]] if r.get("homepage") else [],
-            })
 
-    sections = cfg["section"] + [{"id": "new", "title": "New & other"}]
+    sections = cfg["section"]
 
     def esc(t):
         return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
