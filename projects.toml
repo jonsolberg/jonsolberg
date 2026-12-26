@@ -205,6 +205,7 @@ links = [ ["Android app", "https://github.com/jonsolberg/lamell/releases/latest/
 [[project]]
 repo = "tea-timer"
 name = "Tea Timer"
+hidden = true
 image = "assets/teatimer.webp"
 tagline = "Steep times and temperatures for eleven kinds of tea, on phone and watch."
 section = "everyday"
