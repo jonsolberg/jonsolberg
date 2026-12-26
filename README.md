@@ -155,9 +155,9 @@ A fresh wallpaper from jonsolberg.se, every day.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/vladstudio-wallpapers"><img src="assets/vladstudio.webp" alt="Vladstudio Wallpapers" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/vladstudio-wallpapers">Vladstudio Wallpapers</a></h3>
-<sub><a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/tag/android-1.0-windows-1.1">Android 1.0 · Windows 1.1</a></sub><br>
+<sub><a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/tag/android-1.3-linux-1.0-windows-1.2">Android 1.3 · Linux 1.0 · Windows 1.2</a></sub><br>
 Vlad Gerasimov's artwork as your wallpaper, with your own vlad.studio account.<br>
-<sub><a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio.apk">Android</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio-Windows.exe">Windows</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers">Source</a></sub>
+<sub><a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio.apk">Android</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio-Windows.exe">Windows</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/vladstudio-wallpapers_all.deb">Linux</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers">Source</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/Encore"><img src="assets/encore.webp" alt="Encore" width="100%"></a>
