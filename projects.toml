@@ -39,14 +39,14 @@ note = "Play them in the browser on jonsolberg.se, or install the Android versio
 # --- For musicians -------------------------------------------------------
 
 [[project]]
-repo = "plektrum"
-name = "Plektrum"
-image = "assets/plektrum.webp"
-tagline = "Chords, tuner, scales and progressions for every string instrument."
+repo = "stamma"
+name = "Stämma"
+image = "assets/stamma.webp"
+tagline = "Hear each instrument in any song playing on your PC."
 section = "music"
-blurb = "A toolbox for string players: chords for guitar, ukulele, mandolin, banjo and bass, a tuner for fifteen instruments, progressions with backing, the circle of fifths, scales and a metronome."
-platform = "Android"
-links = [ ["Android app", "https://github.com/jonsolberg/plektrum/releases/latest/download/Plektrum.apk"] ]
+blurb = "AI splits the music from Spotify, YouTube or any app into vocals, bass, keys, guitar, drums and other as it plays, and you choose what you hear. Shows the chords bar by bar with scales to solo with, records the parts for your DAW, and Stämma Player on Android lets you practise with them."
+platform = "Windows, Ubuntu, Android"
+links = [ ["Windows app", "https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe"], ["Ubuntu app", "https://github.com/jonsolberg/stamma/releases/latest/download/stamma_amd64.deb"], ["Android player", "https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk"] ]
 
 [[project]]
 repo = "Side-B"
@@ -59,14 +59,24 @@ platform = "Android"
 links = [ ["Android app", "https://github.com/jonsolberg/Side-B/releases/latest/download/SideB.apk"] ]
 
 [[project]]
-repo = "stamma"
-name = "Stämma"
-image = "assets/stamma.webp"
-tagline = "Hear each instrument in any song playing on your PC."
+repo = "hxstompcontrol"
+name = "HX Stomp Control"
+image = "assets/hxstomp-v8.webp"
+tagline = "Play and edit the Line 6 HX Stomp from your phone or browser."
 section = "music"
-blurb = "AI splits the music from Spotify, YouTube or any app into vocals, bass, keys, guitar, drums and other as it plays, and you choose what you hear. Shows the chords bar by bar with scales to solo with, records the parts for your DAW, and Stämma Player on Android lets you practise with them."
-platform = "Windows, Ubuntu, Android"
-links = [ ["Windows app", "https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe"], ["Ubuntu app", "https://github.com/jonsolberg/stamma/releases/latest/download/stamma_amd64.deb"], ["Android player", "https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk"] ]
+blurb = "Play and edit the Line 6 HX Stomp in the browser or on Android: Direct mode puts the pedal on screen over USB MIDI (footswitches, knobs, presets, snapshots, tuner, tap tempo, EXP pedals, looper), and the editor opens presets and setlists exported from HX Edit. Plus a preset list with names, a MIDI monitor and a setup guide. Experimental."
+platform = "Web · Android · experimental"
+links = [ ["Web editor", "https://jonsolberg.github.io/hxstompcontrol/"], ["Android app (test)", "https://github.com/jonsolberg/hxstompcontrol/releases/latest/download/HXStompControl.apk"] ]
+
+[[project]]
+repo = "plektrum"
+name = "Plektrum"
+image = "assets/plektrum.webp"
+tagline = "Chords, tuner, scales and progressions for every string instrument."
+section = "music"
+blurb = "A toolbox for string players: chords for guitar, ukulele, mandolin, banjo and bass, a tuner for fifteen instruments, progressions with backing, the circle of fifths, scales and a metronome."
+platform = "Android"
+links = [ ["Android app", "https://github.com/jonsolberg/plektrum/releases/latest/download/Plektrum.apk"] ]
 
 [[project]]
 repo = "Flygel"
@@ -112,6 +122,7 @@ links = [ ["Web editor", "https://jonsolberg.github.io/wamplerterraformcontrol/"
 [[project]]
 repo = "BossMD200-Control"
 name = "MD-200 Control"
+hidden = true
 image = "assets/md200.webp"
 tagline = "Editor and presets for the BOSS MD-200 modulation pedal."
 section = "music"
@@ -120,18 +131,9 @@ platform = "Web · Android"
 links = [ ["Web editor", "https://jonsolberg.github.io/BossMD200-Control/"] ]
 
 [[project]]
-repo = "hxstompcontrol"
-name = "HX Stomp Control"
-image = "assets/hxstomp-v8.webp"
-tagline = "Play and edit the Line 6 HX Stomp from your phone or browser."
-section = "music"
-blurb = "Play and edit the Line 6 HX Stomp in the browser or on Android: Direct mode puts the pedal on screen over USB MIDI (footswitches, knobs, presets, snapshots, tuner, tap tempo, EXP pedals, looper), and the editor opens presets and setlists exported from HX Edit. Plus a preset list with names, a MIDI monitor and a setup guide. Experimental."
-platform = "Web · Android · experimental"
-links = [ ["Web editor", "https://jonsolberg.github.io/hxstompcontrol/"], ["Android app (test)", "https://github.com/jonsolberg/hxstompcontrol/releases/latest/download/HXStompControl.apk"] ]
-
-[[project]]
 repo = "klang"
 name = "Klang"
+hidden = true
 image = "assets/klang.webp"
 tagline = "Listens to an isolated guitar and suggests an HX Stomp preset with a similar tone."
 section = "music"
@@ -279,6 +281,7 @@ links = [ ["Play", "/Games/Crossfjords/"] ]
 
 [[project]]
 name = "Wake the Bear"
+hidden = true
 image = "assets/wakethebear.webp"
 tagline = "A small robin, a sleeping bear and a lot of ideas."
 section = "games"
@@ -288,6 +291,7 @@ links = [ ["Play", "/Games/WakeTheBear/"] ]
 
 [[project]]
 name = "The Naughty List Caper"
+hidden = true
 repo = "naughtylistcaper"
 image = "assets/naughtylistcaper.webp"
 tagline = "Point-and-click: get Barnaby off Santa's Naughty List."
