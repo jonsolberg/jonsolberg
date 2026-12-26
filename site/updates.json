@@ -36,10 +36,6 @@
    "version": "1.49",
    "date": "2026-12-21"
   },
-  "tea-timer": {
-   "version": "1.7",
-   "date": "2026-12-13"
-  },
   "wallpaper": {
    "version": "Android 1.5 · Linux 1.7 · Windows 1.13",
    "date": "2026-12-27"
@@ -150,15 +146,6 @@
    "title": "Levain 1.10",
    "text": "Cleaner typography; Fix alarm screen layout; Levain for Garmin: the step timers on the watch, synced with the phone (v1.10); Levain for Garmin: rename a help…",
    "url": "https://github.com/jonsolberg/levain/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "12:15",
-   "repo": "tea-timer",
-   "title": "Tea Timer 1.7",
-   "text": "Native-style app bar with theme and menu, themed dialogs, everything on one screen; Timer card: even margins so the −30 s button isn't clipped; Tea Timer for…",
-   "url": "https://github.com/jonsolberg/tea-timer/releases",
    "kind": "update"
   },
   {
@@ -678,15 +665,6 @@
   },
   {
    "date": "2026-12-13",
-   "time": "12:15",
-   "repo": "tea-timer",
-   "app": "Tea Timer",
-   "version": "1.7",
-   "text": "Native-style app bar with theme and menu, themed dialogs, everything on one screen; Timer card: even margins so the −30 s button isn't clipped; Tea Timer for…",
-   "url": "https://github.com/jonsolberg/tea-timer/releases"
-  },
-  {
-   "date": "2026-12-13",
    "time": "10:42",
    "repo": "stamma",
    "app": "Stämma",
@@ -813,30 +791,12 @@
   },
   {
    "date": "2026-12-06",
-   "time": "15:04",
-   "repo": "tea-timer",
-   "app": "Tea Timer",
-   "version": "1.6",
-   "text": "New app icon with shading and detail, plus a themed icon (1.5.1); Auto, light or dark theme, and the support links no longer wrap",
-   "url": "https://github.com/jonsolberg/tea-timer/releases"
-  },
-  {
-   "date": "2026-12-06",
    "time": "14:57",
    "repo": "levain",
    "app": "Levain",
    "version": "1.8",
    "text": "Keep the tab bar visible while typing; New app icon with shading and detail, plus a themed icon (1.7.2); Feels like an app – fixed tab bar that follows the k…",
    "url": "https://github.com/jonsolberg/levain/releases"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "14:49",
-   "repo": "tea-timer",
-   "app": "Tea Timer",
-   "version": "1.5.1",
-   "text": "New app icon with shading and detail, plus a themed icon (1.5.1)",
-   "url": "https://github.com/jonsolberg/tea-timer/releases"
   },
   {
    "date": "2026-12-06",
@@ -1062,15 +1022,6 @@
    "version": "1.0.6",
    "text": "About tab; Install note; Web editor: the pedal looks like the real one, as in the Android app; Check for new versions on GitHub",
    "url": "https://github.com/jonsolberg/wamplerterraformcontrol/releases"
-  },
-  {
-   "date": "2026-11-22",
-   "time": "14:40",
-   "repo": "tea-timer",
-   "app": "Tea Timer",
-   "version": "1.5",
-   "text": "GitHub and jonsolberg.se links and copyright under Support; Check for new versions on GitHub",
-   "url": "https://github.com/jonsolberg/tea-timer/releases"
   },
   {
    "date": "2026-11-22",
