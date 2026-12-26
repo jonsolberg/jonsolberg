@@ -146,12 +146,19 @@ Steep times and temperatures for eleven kinds of tea, on phone and watch.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/wallpaper"><img src="assets/wallpapers.webp" alt="Wallpapers" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/wallpaper">Wallpapers</a></h3>
-<sub><a href="https://github.com/jonsolberg/wallpaper/releases/tag/android-1.5-linux-1.6-windows-1.12">Android 1.5 · Linux 1.6 · Windows 1.12</a></sub><br>
+<sub><a href="https://github.com/jonsolberg/wallpaper/releases/tag/android-1.5-linux-1.6-windows-1.13">Android 1.5 · Linux 1.6 · Windows 1.13</a></sub><br>
 A fresh wallpaper from jonsolberg.se, every day.<br>
 <sub><a href="https://github.com/jonsolberg/wallpaper/releases/latest/download/Wallpapers.apk">Android</a> · <a href="https://github.com/jonsolberg/wallpaper/releases/latest/download/Wallpapers-Windows.exe">Windows</a> · <a href="https://github.com/jonsolberg/wallpaper/releases/latest/download/jonsolberg-wallpapers_all.deb">Linux</a> · <a href="https://jonsolberg.se:8080/Wallpapers/">Browse wallpapers</a> · <a href="https://github.com/jonsolberg/wallpaper">Source</a></sub>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://github.com/jonsolberg/vladstudio-wallpapers"><img src="assets/vladstudio.webp" alt="Vladstudio Wallpapers" width="100%"></a>
+<h3><a href="https://github.com/jonsolberg/vladstudio-wallpapers">Vladstudio Wallpapers</a></h3>
+<sub><a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/tag/android-1.0-windows-1.1">Android 1.0 · Windows 1.1</a></sub><br>
+Vlad Gerasimov's artwork as your wallpaper, with your own vlad.studio account.<br>
+<sub><a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio.apk">Android</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio-Windows.exe">Windows</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers">Source</a></sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/Encore"><img src="assets/encore.webp" alt="Encore" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/Encore">Encore</a></h3>
@@ -159,6 +166,8 @@ A fresh wallpaper from jonsolberg.se, every day.<br>
 A small overlay that shows what's playing, with play/pause, skip and stop.<br>
 <sub><a href="https://github.com/jonsolberg/Encore/releases/latest/download/Encore.exe">Windows app</a> · <a href="https://github.com/jonsolberg/Encore">Source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/Dager"><img src="assets/dager.webp" alt="Dager" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/Dager">Dager</a></h3>
@@ -166,6 +175,7 @@ A small overlay that shows what's playing, with play/pause, skip and stop.<br>
 A living wallpaper: a lake that goes from melting ice to today, under the real sun and weather.<br>
 <sub><a href="https://jonsolberg.github.io/Dager/">Open Dager</a> · <a href="https://jonsolberg.github.io/Dager/Dager-Lively.zip">Windows wallpaper</a> · <a href="https://github.com/jonsolberg/Dager">Source</a></sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -188,6 +198,19 @@ A small robin, a sleeping bear and a lot of ideas.<br>
 Point-and-click: get Barnaby off Santa's Naughty List.<br>
 <sub><a href="https://jonsolberg.se:8080/Games/NaughtyListCaper/">Play</a> · <a href="https://jonsolberg.se:8080/Games/NaughtyListCaper/Android/NaughtyListCaper.apk">Android app</a> · <a href="https://github.com/jonsolberg/naughtylistcaper">Source</a></sub>
 </td>
+</tr>
+</table>
+
+<h2 align="center">New & other</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/jonsolberg/BossMD200-Control">BossMD200-Control</a></h3>
+Editor and sound library for the BOSS MD-200 modulation pedal, for Android and the web (MIDI)<br>
+<sub><a href="https://jonsolberg.github.io/BossMD200-Control/">Website</a> · <a href="https://github.com/jonsolberg/BossMD200-Control">Source</a></sub>
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 
