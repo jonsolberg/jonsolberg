@@ -10,11 +10,11 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/jonsolberg/plektrum"><img src="assets/plektrum.webp" alt="Plektrum" width="100%"></a>
-<h3><a href="https://github.com/jonsolberg/plektrum">Plektrum</a></h3>
-<sub>Android · <a href="https://github.com/jonsolberg/plektrum/releases/tag/v1.40">v1.40</a></sub><br>
-Chords, tuner, scales and progressions for every string instrument.<br>
-<sub><a href="https://github.com/jonsolberg/plektrum/releases/latest/download/Plektrum.apk">Android app</a> · <a href="https://github.com/jonsolberg/plektrum">Source</a></sub>
+<a href="https://github.com/jonsolberg/stamma"><img src="assets/stamma.webp" alt="Stämma" width="100%"></a>
+<h3><a href="https://github.com/jonsolberg/stamma">Stämma</a></h3>
+<sub>Windows, Ubuntu, Android · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.22.3">v1.22.3</a></sub><br>
+Hear each instrument in any song playing on your PC.<br>
+<sub><a href="https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe">Windows app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/stamma_amd64.deb">Ubuntu app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk">Android player</a> · <a href="https://github.com/jonsolberg/stamma">Source</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/Side-B"><img src="assets/sideb.webp" alt="Side B" width="100%"></a>
@@ -26,12 +26,21 @@ An eight-track portastudio in your phone for catching ideas.<br>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/jonsolberg/stamma"><img src="assets/stamma.webp" alt="Stämma" width="100%"></a>
-<h3><a href="https://github.com/jonsolberg/stamma">Stämma</a></h3>
-<sub>Windows, Ubuntu, Android · <a href="https://github.com/jonsolberg/stamma/releases/tag/v1.22.3">v1.22.3</a></sub><br>
-Hear each instrument in any song playing on your PC.<br>
-<sub><a href="https://github.com/jonsolberg/stamma/releases/latest/download/Stamma-Setup.exe">Windows app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/stamma_amd64.deb">Ubuntu app</a> · <a href="https://github.com/jonsolberg/stamma/releases/latest/download/StammaPlayer.apk">Android player</a> · <a href="https://github.com/jonsolberg/stamma">Source</a></sub>
+<a href="https://github.com/jonsolberg/hxstompcontrol"><img src="assets/hxstomp-v8.webp" alt="HX Stomp Control" width="100%"></a>
+<h3><a href="https://github.com/jonsolberg/hxstompcontrol">HX Stomp Control</a></h3>
+<sub>Web · Android · experimental · <a href="https://github.com/jonsolberg/hxstompcontrol/releases/tag/v0.6.44">v0.6.44</a></sub><br>
+Play and edit the Line 6 HX Stomp from your phone or browser.<br>
+<sub><a href="https://jonsolberg.github.io/hxstompcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/hxstompcontrol/releases/latest/download/HXStompControl.apk">Android app (test)</a> · <a href="https://github.com/jonsolberg/hxstompcontrol">Source</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/jonsolberg/plektrum"><img src="assets/plektrum.webp" alt="Plektrum" width="100%"></a>
+<h3><a href="https://github.com/jonsolberg/plektrum">Plektrum</a></h3>
+<sub>Android · <a href="https://github.com/jonsolberg/plektrum/releases/tag/v1.40">v1.40</a></sub><br>
+Chords, tuner, scales and progressions for every string instrument.<br>
+<sub><a href="https://github.com/jonsolberg/plektrum/releases/latest/download/Plektrum.apk">Android app</a> · <a href="https://github.com/jonsolberg/plektrum">Source</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/tactus"><img src="assets/tactus.webp" alt="Tactus" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/tactus">Tactus</a></h3>
@@ -39,8 +48,6 @@ Hear each instrument in any song playing on your PC.<br>
 A metronome you feel: it buzzes the beat on your Garmin watch.<br>
 <sub><a href="https://apps.garmin.com/apps/4fb22149-d95c-454f-a482-f644301c5345">Connect IQ Store</a> · <a href="https://github.com/jonsolberg/tactus">Source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/strymoniridiumcontrol"><img src="assets/iridium.webp" alt="Iridium Control" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/strymoniridiumcontrol">Iridium Control</a></h3>
@@ -48,37 +55,14 @@ A metronome you feel: it buzzes the beat on your Garmin watch.<br>
 Editor and 300-preset library for the Strymon Iridium.<br>
 <sub><a href="https://jonsolberg.github.io/strymoniridiumcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/latest/download/IridiumControl.apk">Android app</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol">Source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/wamplerterraformcontrol"><img src="assets/terraform.webp" alt="Terraform Control" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/wamplerterraformcontrol">Terraform Control</a></h3>
 <sub>Web · Android · <a href="https://github.com/jonsolberg/wamplerterraformcontrol/releases/tag/v1.0.6">v1.0.6</a></sub><br>
 Editor and presets for the Wampler Terraform pedal.<br>
 <sub><a href="https://jonsolberg.github.io/wamplerterraformcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/wamplerterraformcontrol/releases/latest/download/TerraformControl.apk">Android app</a> · <a href="https://github.com/jonsolberg/wamplerterraformcontrol">Source</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/jonsolberg/BossMD200-Control"><img src="assets/md200.webp" alt="MD-200 Control" width="100%"></a>
-<h3><a href="https://github.com/jonsolberg/BossMD200-Control">MD-200 Control</a></h3>
-<sub>Web · Android</sub><br>
-Editor and presets for the BOSS MD-200 modulation pedal.<br>
-<sub><a href="https://jonsolberg.github.io/BossMD200-Control/">Web editor</a> · <a href="https://github.com/jonsolberg/BossMD200-Control">Source</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/jonsolberg/hxstompcontrol"><img src="assets/hxstomp-v8.webp" alt="HX Stomp Control" width="100%"></a>
-<h3><a href="https://github.com/jonsolberg/hxstompcontrol">HX Stomp Control</a></h3>
-<sub>Web · Android · experimental · <a href="https://github.com/jonsolberg/hxstompcontrol/releases/tag/v0.6.44">v0.6.44</a></sub><br>
-Play and edit the Line 6 HX Stomp from your phone or browser.<br>
-<sub><a href="https://jonsolberg.github.io/hxstompcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/hxstompcontrol/releases/latest/download/HXStompControl.apk">Android app (test)</a> · <a href="https://github.com/jonsolberg/hxstompcontrol">Source</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/jonsolberg/klang"><img src="assets/klang.webp" alt="Klang" width="100%"></a>
-<h3><a href="https://github.com/jonsolberg/klang">Klang</a></h3>
-<sub>Web</sub><br>
-Listens to an isolated guitar and suggests an HX Stomp preset with a similar tone.<br>
-<sub><a href="https://jonsolberg.github.io/klang/">Open Klang</a> · <a href="https://jonsolberg.github.io/klang/bench.html">Test bench</a> · <a href="https://github.com/jonsolberg/klang">Source</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/rc500editor"><img src="assets/rc500.webp" alt="RC-500 Editor" width="100%"></a>
@@ -149,28 +133,6 @@ Vlad Gerasimov's artwork as your wallpaper, with your own vlad.studio account.<b
 <sub>Web · Windows · Ubuntu</sub><br>
 A living wallpaper: a lake that goes from melting ice to today, under the real sun and weather.<br>
 <sub><a href="https://jonsolberg.github.io/Dager/">Open Dager</a> · <a href="https://jonsolberg.github.io/Dager/Dager-Lively.zip">Windows wallpaper</a> · <a href="https://github.com/jonsolberg/Dager">Source</a></sub>
-</td>
-</tr>
-</table>
-
-<h2 align="center">Games</h2>
-<p align="center"><sub>Play them in the browser on jonsolberg.se, or install the Android versions.</sub></p>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://jonsolberg.se:8080/Games/WakeTheBear/"><img src="assets/wakethebear.webp" alt="Wake the Bear" width="100%"></a>
-<h3><a href="https://jonsolberg.se:8080/Games/WakeTheBear/">Wake the Bear</a></h3>
-<sub>Browser</sub><br>
-A small robin, a sleeping bear and a lot of ideas.<br>
-<sub><a href="https://jonsolberg.se:8080/Games/WakeTheBear/">Play</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/jonsolberg/naughtylistcaper"><img src="assets/naughtylistcaper.webp" alt="The Naughty List Caper" width="100%"></a>
-<h3><a href="https://github.com/jonsolberg/naughtylistcaper">The Naughty List Caper</a></h3>
-<sub>Browser · Android</sub><br>
-Point-and-click: get Barnaby off Santa's Naughty List.<br>
-<sub><a href="https://jonsolberg.se:8080/Games/NaughtyListCaper/">Play</a> · <a href="https://jonsolberg.se:8080/Games/NaughtyListCaper/Android/NaughtyListCaper.apk">Android app</a> · <a href="https://github.com/jonsolberg/naughtylistcaper">Source</a></sub>
 </td>
 </tr>
 </table>
