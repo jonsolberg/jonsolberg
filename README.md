@@ -83,7 +83,7 @@ Play and edit the Line 6 HX Stomp from your phone or browser.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/klang"><img src="assets/klang.webp" alt="Klang" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/klang">Klang</a></h3>
-<sub>Web · experimental</sub><br>
+<sub>Web</sub><br>
 Listens to an isolated guitar and suggests an HX Stomp preset with a similar tone.<br>
 <sub><a href="https://jonsolberg.github.io/klang/">Open Klang</a> · <a href="https://jonsolberg.github.io/klang/bench.html">Test bench</a> · <a href="https://github.com/jonsolberg/klang">Source</a></sub>
 </td>
@@ -92,7 +92,7 @@ Listens to an isolated guitar and suggests an HX Stomp preset with a similar ton
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/rc500editor"><img src="assets/rc500.webp" alt="RC-500 Editor" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/rc500editor">RC-500 Editor</a></h3>
-<sub>Web · Android · experimental · <a href="https://github.com/jonsolberg/rc500editor/releases/tag/v2.50">v2.50</a></sub><br>
+<sub>Web · Android · <a href="https://github.com/jonsolberg/rc500editor/releases/tag/v2.50">v2.50</a></sub><br>
 Editor and live control for the BOSS RC-500 looper over its USB port.<br>
 <sub><a href="https://jonsolberg.github.io/rc500editor/">Web editor</a> · <a href="https://github.com/jonsolberg/rc500editor/releases/latest/download/RC500Editor.apk">Android app</a> · <a href="https://github.com/jonsolberg/rc500editor">Source</a></sub>
 </td>
