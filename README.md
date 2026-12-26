@@ -67,7 +67,7 @@ Editor and presets for the Wampler Terraform pedal.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/BossMD200-Control"><img src="assets/md200.webp" alt="MD-200 Control" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/BossMD200-Control">MD-200 Control</a></h3>
-<sub>Web · Android · experimental</sub><br>
+<sub>Web · Android</sub><br>
 Editor and presets for the BOSS MD-200 modulation pedal.<br>
 <sub><a href="https://jonsolberg.github.io/BossMD200-Control/">Web editor</a> · <a href="https://github.com/jonsolberg/BossMD200-Control">Source</a></sub>
 </td>
@@ -76,14 +76,14 @@ Editor and presets for the BOSS MD-200 modulation pedal.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/hxstompcontrol"><img src="assets/hxstomp-v8.webp" alt="HX Stomp Control" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/hxstompcontrol">HX Stomp Control</a></h3>
-<sub>Web · Android · experimental · <a href="https://github.com/jonsolberg/hxstompcontrol/releases/tag/v0.6.44">v0.6.44</a></sub><br>
+<sub>Web · Android · <a href="https://github.com/jonsolberg/hxstompcontrol/releases/tag/v0.6.44">v0.6.44</a></sub><br>
 Play and edit the Line 6 HX Stomp from your phone or browser.<br>
 <sub><a href="https://jonsolberg.github.io/hxstompcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/hxstompcontrol/releases/latest/download/HXStompControl.apk">Android app (test)</a> · <a href="https://github.com/jonsolberg/hxstompcontrol">Source</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/klang"><img src="assets/klang.webp" alt="Klang" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/klang">Klang</a></h3>
-<sub>Web · experimental</sub><br>
+<sub>Web</sub><br>
 Listens to an isolated guitar and suggests an HX Stomp preset with a similar tone.<br>
 <sub><a href="https://jonsolberg.github.io/klang/">Open Klang</a> · <a href="https://jonsolberg.github.io/klang/bench.html">Test bench</a> · <a href="https://github.com/jonsolberg/klang">Source</a></sub>
 </td>
@@ -92,7 +92,7 @@ Listens to an isolated guitar and suggests an HX Stomp preset with a similar ton
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/rc500editor"><img src="assets/rc500.webp" alt="RC-500 Editor" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/rc500editor">RC-500 Editor</a></h3>
-<sub>Web · Android · experimental · <a href="https://github.com/jonsolberg/rc500editor/releases/tag/v2.50">v2.50</a></sub><br>
+<sub>Web · Android · <a href="https://github.com/jonsolberg/rc500editor/releases/tag/v2.50">v2.50</a></sub><br>
 Editor and live control for the BOSS RC-500 looper over its USB port.<br>
 <sub><a href="https://jonsolberg.github.io/rc500editor/">Web editor</a> · <a href="https://github.com/jonsolberg/rc500editor/releases/latest/download/RC500Editor.apk">Android app</a> · <a href="https://github.com/jonsolberg/rc500editor">Source</a></sub>
 </td>
@@ -152,7 +152,7 @@ Steep times and temperatures for eleven kinds of tea, on phone and watch.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/wallpaper"><img src="assets/wallpapers.webp" alt="Wallpapers" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/wallpaper">Wallpapers</a></h3>
-<sub><a href="https://github.com/jonsolberg/wallpaper/releases/tag/android-1.5-linux-1.6-windows-1.13">Android 1.5 · Linux 1.6 · Windows 1.13</a></sub><br>
+<sub><a href="https://github.com/jonsolberg/wallpaper/releases/tag/android-1.5-linux-1.7-windows-1.13">Android 1.5 · Linux 1.7 · Windows 1.13</a></sub><br>
 A fresh wallpaper from jonsolberg.se, every day.<br>
 <sub><a href="https://github.com/jonsolberg/wallpaper/releases/latest/download/Wallpapers.apk">Android</a> · <a href="https://github.com/jonsolberg/wallpaper/releases/latest/download/Wallpapers-Windows.exe">Windows</a> · <a href="https://github.com/jonsolberg/wallpaper/releases/latest/download/jonsolberg-wallpapers_all.deb">Linux</a> · <a href="https://jonsolberg.se:8080/Wallpapers/">Browse wallpapers</a> · <a href="https://github.com/jonsolberg/wallpaper">Source</a></sub>
 </td>
@@ -161,7 +161,7 @@ A fresh wallpaper from jonsolberg.se, every day.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/vladstudio-wallpapers"><img src="assets/vladstudio.webp" alt="Vladstudio Wallpapers" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/vladstudio-wallpapers">Vladstudio Wallpapers</a></h3>
-<sub><a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/tag/android-1.3-linux-1.0-windows-1.2">Android 1.3 · Linux 1.0 · Windows 1.2</a></sub><br>
+<sub><a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/tag/android-1.4-linux-1.1-windows-1.3">Android 1.4 · Linux 1.1 · Windows 1.3</a></sub><br>
 Vlad Gerasimov's artwork as your wallpaper, with your own vlad.studio account.<br>
 <sub><a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio.apk">Android</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio-Windows.exe">Windows</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/vladstudio-wallpapers_all.deb">Linux</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers">Source</a></sub>
 </td>
