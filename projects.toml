@@ -71,6 +71,7 @@ links = [ ["Windows app", "https://github.com/jonsolberg/stamma/releases/latest/
 [[project]]
 repo = "Flygel"
 name = "Flygel"
+hidden = true
 image = "assets/flygel.webp"
 tagline = "A small piano for your MIDI keyboard, no DAW needed."
 section = "music"
@@ -234,6 +235,7 @@ links = [ ["Android", "https://github.com/jonsolberg/vladstudio-wallpapers/relea
 [[project]]
 repo = "Encore"
 name = "Encore"
+hidden = true
 image = "assets/encore.webp"
 tagline = "A small overlay that shows what's playing, with play/pause, skip and stop."
 section = "everyday"
