@@ -144,21 +144,14 @@ Steep times and temperatures for eleven kinds of tea, on phone and watch.<br>
 <sub><a href="https://github.com/jonsolberg/tea-timer/releases/latest/download/TeaTimer.apk">Android app</a> · <a href="https://apps.garmin.com/apps/cb12cd83-ab33-411e-a788-3ac206edbfc3">Connect IQ Store</a> · <a href="https://github.com/jonsolberg/tea-timer">Source</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/jonsolberg/wallpaper"><img src="assets/wallpapers.webp" alt="Wallpapers" width="100%"></a>
-<h3><a href="https://github.com/jonsolberg/wallpaper">Wallpapers</a></h3>
-<sub><a href="https://github.com/jonsolberg/wallpaper/releases/tag/android-1.5-linux-1.7-windows-1.13">Android 1.5 · Linux 1.7 · Windows 1.13</a></sub><br>
-A fresh wallpaper from jonsolberg.se, every day.<br>
-<sub><a href="https://github.com/jonsolberg/wallpaper/releases/latest/download/Wallpapers.apk">Android</a> · <a href="https://github.com/jonsolberg/wallpaper/releases/latest/download/Wallpapers-Windows.exe">Windows</a> · <a href="https://github.com/jonsolberg/wallpaper/releases/latest/download/jonsolberg-wallpapers_all.deb">Linux</a> · <a href="https://jonsolberg.se:8080/Wallpapers/">Browse wallpapers</a> · <a href="https://github.com/jonsolberg/wallpaper">Source</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/vladstudio-wallpapers"><img src="assets/vladstudio.webp" alt="Vladstudio Wallpapers" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/vladstudio-wallpapers">Vladstudio Wallpapers</a></h3>
 <sub><a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/tag/android-1.4-linux-1.1-windows-1.3">Android 1.4 · Linux 1.1 · Windows 1.3</a></sub><br>
 Vlad Gerasimov's artwork as your wallpaper, with your own vlad.studio account.<br>
 <sub><a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio.apk">Android</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio-Windows.exe">Windows</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/vladstudio-wallpapers_all.deb">Linux</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers">Source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/Dager"><img src="assets/dager.webp" alt="Dager" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/Dager">Dager</a></h3>
@@ -166,6 +159,7 @@ Vlad Gerasimov's artwork as your wallpaper, with your own vlad.studio account.<b
 A living wallpaper: a lake that goes from melting ice to today, under the real sun and weather.<br>
 <sub><a href="https://jonsolberg.github.io/Dager/">Open Dager</a> · <a href="https://jonsolberg.github.io/Dager/Dager-Lively.zip">Windows wallpaper</a> · <a href="https://github.com/jonsolberg/Dager">Source</a></sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
