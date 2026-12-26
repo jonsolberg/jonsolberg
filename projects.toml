@@ -109,6 +109,16 @@ platform = "Web · Android"
 links = [ ["Web editor", "https://jonsolberg.github.io/wamplerterraformcontrol/"], ["Android app", "https://github.com/jonsolberg/wamplerterraformcontrol/releases/latest/download/TerraformControl.apk"] ]
 
 [[project]]
+repo = "BossMD200-Control"
+name = "MD-200 Control"
+image = "assets/md200.webp"
+tagline = "Editor and presets for the BOSS MD-200 modulation pedal."
+section = "music"
+blurb = "Editor and preset library for the BOSS MD-200 modulation pedal: all 12 modes, knobs on screen and a library for its 127 memories over USB or Bluetooth MIDI. Experimental."
+platform = "Web · Android · experimental"
+links = [ ["Web editor", "https://jonsolberg.github.io/BossMD200-Control/"] ]
+
+[[project]]
 repo = "hxstompcontrol"
 name = "HX Stomp Control"
 image = "assets/hxstomp-v8.webp"
