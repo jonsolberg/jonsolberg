@@ -163,7 +163,7 @@ A small overlay that shows what's playing, with play/pause, skip and stop.<br>
 <a href="https://github.com/jonsolberg/Dager"><img src="assets/dager.webp" alt="Dager" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/Dager">Dager</a></h3>
 <sub>Web · Windows · Ubuntu</sub><br>
-A living wallpaper: a cottage by a lake under the real sun, moon and weather, answering music.<br>
+A living wallpaper: a lake that goes from Stone Age forest to today, under the real sun and weather.<br>
 <sub><a href="https://jonsolberg.github.io/Dager/">Open Dager</a> · <a href="https://jonsolberg.github.io/Dager/Dager-Lively.zip">Windows wallpaper</a> · <a href="https://github.com/jonsolberg/Dager">Source</a></sub>
 </td>
 </tr>
