@@ -114,8 +114,8 @@ name = "MD-200 Control"
 image = "assets/md200.webp"
 tagline = "Editor and presets for the BOSS MD-200 modulation pedal."
 section = "music"
-blurb = "Editor and preset library for the BOSS MD-200 modulation pedal: all 12 modes, knobs on screen and a library for its 127 memories over USB or Bluetooth MIDI. Experimental."
-platform = "Web · Android · experimental"
+blurb = "Editor and preset library for the BOSS MD-200 modulation pedal: all 12 modes, knobs on screen and a library for its 127 memories over USB or Bluetooth MIDI."
+platform = "Web · Android"
 links = [ ["Web editor", "https://jonsolberg.github.io/BossMD200-Control/"] ]
 
 [[project]]
@@ -124,8 +124,8 @@ name = "HX Stomp Control"
 image = "assets/hxstomp-v8.webp"
 tagline = "Play and edit the Line 6 HX Stomp from your phone or browser."
 section = "music"
-blurb = "Play and edit the Line 6 HX Stomp in the browser or on Android: Direct mode puts the pedal on screen over USB MIDI (footswitches, knobs, presets, snapshots, tuner, tap tempo, EXP pedals, looper), and the editor opens presets and setlists exported from HX Edit. Plus a preset list with names, a MIDI monitor and a setup guide. Experimental."
-platform = "Web · Android · experimental"
+blurb = "Play and edit the Line 6 HX Stomp in the browser or on Android: Direct mode puts the pedal on screen over USB MIDI (footswitches, knobs, presets, snapshots, tuner, tap tempo, EXP pedals, looper), and the editor opens presets and setlists exported from HX Edit. Plus a preset list with names, a MIDI monitor and a setup guide."
+platform = "Web · Android"
 links = [ ["Web editor", "https://jonsolberg.github.io/hxstompcontrol/"], ["Android app (test)", "https://github.com/jonsolberg/hxstompcontrol/releases/latest/download/HXStompControl.apk"] ]
 
 [[project]]
@@ -134,8 +134,8 @@ name = "Klang"
 image = "assets/klang.webp"
 tagline = "Listens to an isolated guitar and suggests an HX Stomp preset with a similar tone."
 section = "music"
-blurb = "Listens to an isolated guitar and suggests a Line 6 HX Stomp preset with a similar tone, then listens to you through the pedal and corrects itself. With a test bench for the HX Stomp, Strymon Iridium and TONEX One. Experimental."
-platform = "Web · experimental"
+blurb = "Listens to an isolated guitar and suggests a Line 6 HX Stomp preset with a similar tone, then listens to you through the pedal and corrects itself. With a test bench for the HX Stomp, Strymon Iridium and TONEX One."
+platform = "Web"
 links = [ ["Open Klang", "https://jonsolberg.github.io/klang/"], ["Test bench", "https://jonsolberg.github.io/klang/bench.html"] ]
 
 [[project]]
@@ -144,8 +144,8 @@ name = "RC-500 Editor"
 image = "assets/rc500.webp"
 tagline = "Editor and live control for the BOSS RC-500 looper over its USB port."
 section = "music"
-blurb = "Editor for the BOSS RC-500 Loop Station over its own USB port, in the browser or on Android: all 99 memories, ASSIGNs and system settings, loops (play, export, import), and a Direct mode that plays the pedal live from an on-screen copy of its panel, tempo as MIDI clock included. Experimental."
-platform = "Web · Android · experimental"
+blurb = "Editor for the BOSS RC-500 Loop Station over its own USB port, in the browser or on Android: all 99 memories, ASSIGNs and system settings, loops (play, export, import), and a Direct mode that plays the pedal live from an on-screen copy of its panel, tempo as MIDI clock included."
+platform = "Web · Android"
 links = [ ["Web editor", "https://jonsolberg.github.io/rc500editor/"], ["Android app", "https://github.com/jonsolberg/rc500editor/releases/latest/download/RC500Editor.apk"] ]
 
 
