@@ -111,12 +111,22 @@ links = [ ["Web editor", "https://jonsolberg.github.io/wamplerterraformcontrol/"
 [[project]]
 repo = "hxstompcontrol"
 name = "HX Stomp Control"
-image = "assets/hxstomp-v6.webp"
+image = "assets/hxstomp-v8.webp"
 tagline = "Play and edit the Line 6 HX Stomp from your phone or browser."
 section = "music"
 blurb = "Play and edit the Line 6 HX Stomp in the browser or on Android: Direct mode puts the pedal on screen over USB MIDI (footswitches, knobs, presets, snapshots, tuner, tap tempo, EXP pedals, looper), and the editor opens presets and setlists exported from HX Edit. Plus a preset list with names, a MIDI monitor and a setup guide. Experimental."
 platform = "Web · Android · experimental"
 links = [ ["Web editor", "https://jonsolberg.github.io/hxstompcontrol/"], ["Android app (test)", "https://github.com/jonsolberg/hxstompcontrol/releases/latest/download/HXStompControl.apk"] ]
+
+[[project]]
+repo = "klang"
+name = "Klang"
+image = "assets/klang.webp"
+tagline = "Listens to an isolated guitar and suggests an HX Stomp preset with a similar tone."
+section = "music"
+blurb = "Listens to an isolated guitar and suggests a Line 6 HX Stomp preset with a similar tone, then listens to you through the pedal and corrects itself. With a test bench for the HX Stomp, Strymon Iridium and TONEX One. Experimental."
+platform = "Web · experimental"
+links = [ ["Open Klang", "https://jonsolberg.github.io/klang/"], ["Test bench", "https://jonsolberg.github.io/klang/bench.html"] ]
 
 [[project]]
 repo = "rc500editor"
@@ -210,6 +220,16 @@ section = "everyday"
 blurb = "Shows the song, artist and album art from Spotify, browsers and other media apps in a corner of the screen, with buttons to play/pause, stop and skip. Translucent or text only, click-through, dark or light theme, English or Swedish."
 platform = "Windows"
 links = [ ["Windows app", "https://github.com/jonsolberg/Encore/releases/latest/download/Encore.exe"] ]
+
+[[project]]
+repo = "Dager"
+name = "Dager"
+image = "assets/dager.webp"
+tagline = "A living wallpaper: a cottage by a lake under the real sun, moon and weather, answering music."
+section = "everyday"
+blurb = "A living picture for your screen: a red cottage by a lake, under the real sun, moon and weather. It listens to music, and the water, lights and colours answer."
+platform = "Web · Windows · Ubuntu"
+links = [ ["Open Dager", "https://jonsolberg.github.io/Dager/"], ["Windows wallpaper", "https://jonsolberg.github.io/Dager/Dager-Lively.zip"] ]
 
 # --- Games (source not public) -------------------------------------------
 
