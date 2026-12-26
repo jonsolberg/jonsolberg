@@ -121,19 +121,13 @@ Identify Swedish mushrooms and find your way back to your spots.<br>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/jonsolberg/vladstudio-wallpapers"><img src="assets/vladstudio.webp" alt="Vladstudio Wallpapers" width="100%"></a>
-<h3><a href="https://github.com/jonsolberg/vladstudio-wallpapers">Vladstudio Wallpapers</a></h3>
-<sub><a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/tag/android-1.4-linux-1.1-windows-1.3">Android 1.4 · Linux 1.1 · Windows 1.3</a></sub><br>
-Vlad Gerasimov's artwork as your wallpaper, with your own vlad.studio account.<br>
-<sub><a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio.apk">Android</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/Vladstudio-Windows.exe">Windows</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers/releases/latest/download/vladstudio-wallpapers_all.deb">Linux</a> · <a href="https://github.com/jonsolberg/vladstudio-wallpapers">Source</a></sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/Dager"><img src="assets/dager.webp" alt="Dager" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/Dager">Dager</a></h3>
 <sub>Web · Windows · Ubuntu</sub><br>
 A living wallpaper: a lake that goes from melting ice to today, under the real sun and weather.<br>
 <sub><a href="https://jonsolberg.github.io/Dager/">Open Dager</a> · <a href="https://jonsolberg.github.io/Dager/Dager-Lively.zip">Windows wallpaper</a> · <a href="https://github.com/jonsolberg/Dager">Source</a></sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
