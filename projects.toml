@@ -215,6 +215,7 @@ links = [ ["Android app", "https://github.com/jonsolberg/tea-timer/releases/late
 [[project]]
 repo = "wallpaper"
 name = "Wallpapers"
+hidden = true
 image = "assets/wallpapers.webp"
 tagline = "A fresh wallpaper from jonsolberg.se, every day."
 section = "everyday"
