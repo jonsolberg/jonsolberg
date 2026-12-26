@@ -228,6 +228,7 @@ links = [ ["Android", "https://github.com/jonsolberg/wallpaper/releases/latest/d
 [[project]]
 repo = "vladstudio-wallpapers"
 name = "Vladstudio Wallpapers"
+hidden = true
 image = "assets/vladstudio.webp"
 tagline = "Vlad Gerasimov's artwork as your wallpaper, with your own vlad.studio account."
 section = "everyday"
