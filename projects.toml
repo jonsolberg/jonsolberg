@@ -127,7 +127,7 @@ tagline = "Editor and presets for the BOSS MD-200 modulation pedal."
 section = "music"
 blurb = "Editor and preset library for the BOSS MD-200 modulation pedal: all 12 modes, knobs on screen and a library for its 127 memories over USB or Bluetooth MIDI."
 platform = "Web · Android"
-links = [ ["Web editor", "https://jonsolberg.github.io/BossMD200-Control/"] ]
+links = [ ["Web editor", "https://jonsolberg.github.io/BossMD200-Control/"], ["Android app", "https://github.com/jonsolberg/BossMD200-Control/releases/latest/download/MD200Control.apk"] ]
 
 [[project]]
 repo = "klang"
