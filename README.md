@@ -124,7 +124,7 @@ Identify Swedish mushrooms and find your way back to your spots.<br>
 <a href="https://github.com/jonsolberg/Dager"><img src="assets/dager.webp" alt="Dager" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/Dager">Dager</a></h3>
 <sub>Web · Windows · Ubuntu</sub><br>
-A living wallpaper: a lake that goes from melting ice to today, under the real sun and weather.<br>
+A living picture of a lake, from the Ice Age to today, with the real sun and weather. It reacts to sound.<br>
 <sub><a href="https://jonsolberg.github.io/Dager/">Open Dager</a> · <a href="https://jonsolberg.github.io/Dager/Dager-Lively.zip">Windows wallpaper</a> · <a href="https://github.com/jonsolberg/Dager">Source</a></sub>
 </td>
 <td width="50%"></td>
