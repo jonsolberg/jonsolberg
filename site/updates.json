@@ -36,10 +36,6 @@
    "version": "1.49",
    "date": "2026-12-21"
   },
-  "wallpaper": {
-   "version": "Android 1.5 · Linux 1.7 · Windows 1.13",
-   "date": "2026-12-27"
-  },
   "efx-le-loop-swither-editor": {
    "version": "1.0",
    "date": "2026-11-22"
@@ -58,24 +54,6 @@
   }
  },
  "updates": [
-  {
-   "date": "2026-12-27",
-   "time": "00:01",
-   "repo": "wallpaper",
-   "title": "Wallpapers Android 1.5 · Linux 1.7 · Windows 1.13",
-   "text": "",
-   "url": "https://github.com/jonsolberg/wallpaper/releases",
-   "kind": "update"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "23:11",
-   "repo": "wallpaper",
-   "title": "Wallpapers Android 1.5 · Linux 1.6 · Windows 1.13",
-   "text": "Gallery window like the Linux app's; Keep changing wallpapers after a failed download",
-   "url": "https://github.com/jonsolberg/wallpaper/releases",
-   "kind": "update"
-  },
   {
    "date": "2026-12-25",
    "time": "00:31",
@@ -167,15 +145,6 @@
    "kind": "update"
   },
   {
-   "date": "2026-11-29",
-   "time": "21:55",
-   "repo": "wallpaper",
-   "title": "Wallpapers Android 1.5 · Linux 1.6 · Windows 1.12",
-   "text": "Choose where the wallpaper goes – desktop, lock screen or both; Fix variable name clash",
-   "url": "https://github.com/jonsolberg/wallpaper/releases",
-   "kind": "update"
-  },
-  {
    "date": "2026-11-22",
    "time": "14:41",
    "repo": "wamplerterraformcontrol",
@@ -204,24 +173,6 @@
   }
  ],
  "history": [
-  {
-   "date": "2026-12-27",
-   "time": "00:01",
-   "repo": "wallpaper",
-   "app": "Wallpapers",
-   "version": "Android 1.5 · Linux 1.7 · Windows 1.13",
-   "text": "",
-   "url": "https://github.com/jonsolberg/wallpaper/releases"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "23:11",
-   "repo": "wallpaper",
-   "app": "Wallpapers",
-   "version": "Android 1.5 · Linux 1.6 · Windows 1.13",
-   "text": "Gallery window like the Linux app's; Keep changing wallpapers after a failed download",
-   "url": "https://github.com/jonsolberg/wallpaper/releases"
-  },
   {
    "date": "2026-12-25",
    "time": "00:31",
@@ -962,15 +913,6 @@
   },
   {
    "date": "2026-11-29",
-   "time": "21:55",
-   "repo": "wallpaper",
-   "app": "Wallpapers",
-   "version": "Android 1.5 · Linux 1.6 · Windows 1.12",
-   "text": "Choose where the wallpaper goes – desktop, lock screen or both; Fix variable name clash",
-   "url": "https://github.com/jonsolberg/wallpaper/releases"
-  },
-  {
-   "date": "2026-11-29",
    "time": "20:33",
    "repo": "Side-B",
    "app": "Side B",
@@ -1004,15 +946,6 @@
    "version": "1.2.0",
    "text": "Open the app when the Iridium is plugged in; Keep the screen on while connected",
    "url": "https://github.com/jonsolberg/strymoniridiumcontrol/releases"
-  },
-  {
-   "date": "2026-11-22",
-   "time": "21:24",
-   "repo": "wallpaper",
-   "app": "Wallpapers",
-   "version": "Android 1.5 · Linux 1.6 · Windows 1.11",
-   "text": "Copyright and GitHub links; Fixed-name .deb in releases; Check for new versions on GitHub; Preview pictures from the site's Images/thumbs folder",
-   "url": "https://github.com/jonsolberg/wallpaper/releases"
   },
   {
    "date": "2026-11-22",
@@ -1085,14 +1018,6 @@
    "version": "1.0",
    "text": "Web editor: presets, routing, songs, sets, global settings, SysEx load/save and Direct mode; Remove the maker's brand name from the editor and its screenshot…",
    "url": "https://github.com/jonsolberg/efx-le-loop-swither-editor/releases"
-  },
-  {
-   "date": "2026-11-22",
-   "repo": "wallpaper",
-   "app": "Wallpapers",
-   "version": "Android 1.4 · Linux 1.5 · Windows 1.10",
-   "text": "Copyright and GitHub links; Fixed-name .deb in releases; Check for new versions on GitHub",
-   "url": "https://github.com/jonsolberg/wallpaper/releases"
   },
   {
    "date": "2026-11-16",
