@@ -13,7 +13,7 @@ USER = 'jonsolberg'
 TZ = ZoneInfo('Europe/Stockholm')
 APPS = {
     'plektrum': 'Plektrum', 'strymoniridiumcontrol': 'Iridium Control', 'wamplerterraformcontrol': 'Terraform Control',
-    'rc500editor': 'RC-500 Editor', 'hxstompcontrol': 'HX Stomp Control', 'midi_muppet_max': 'MIDI Muppet Max',
+    'rc500editor': 'RC-500 Editor', 'BossMD200-Control': 'MD-200 Control', 'hxstompcontrol': 'HX Stomp Control', 'midi_muppet_max': 'MIDI Muppet Max',
     'tactus': 'Tactus', 'levain': 'Levain', 'lamell': 'Lamell',
     'efx-le-loop-swither-editor': 'EFX-LE Editor', 'Side-B': 'Side B', 'stamma': 'Stämma', 'trampa': 'Trampa',
 }

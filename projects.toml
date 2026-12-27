@@ -121,7 +121,6 @@ links = [ ["Web editor", "https://jonsolberg.github.io/wamplerterraformcontrol/"
 [[project]]
 repo = "BossMD200-Control"
 name = "MD-200 Control"
-hidden = true
 image = "assets/md200.webp"
 tagline = "Editor and presets for the BOSS MD-200 modulation pedal."
 section = "music"
