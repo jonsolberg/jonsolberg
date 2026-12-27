@@ -5,7 +5,7 @@
 # full list of changes on jonsolberg.se/changes.html. The website reads the file straight from GitHub (its own server can't reach the
 # GitHub API). Run by .github/workflows/site-data.yml every 15 minutes.
 # Copyright (C) 2026 Jon Solberg - GPL v3 or later, see LICENSE.
-import json, os, re, sys, urllib.request
+import base64, json, os, re, sys, urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -17,6 +17,8 @@ APPS = {
     'tactus': 'Tactus', 'levain': 'Levain', 'lamell': 'Lamell',
     'efx-le-loop-swither-editor': 'EFX-LE Editor', 'Side-B': 'Side B', 'stamma': 'Stämma', 'trampa': 'Trampa',
 }
+# Web apps without releases: their version is read from their own code
+WEB_APPS = {'Dager': ('index.html', r"const VERSION = '([\d.]+)'")}
 DAYS_PER_APP = 6
 SKIP = re.compile(r'^(Merge|Update project overview|Cache-bust|Screenshot|README|Release workflow|Rename|Docs?:|Bump)', re.I)
 
@@ -27,6 +29,16 @@ def api(path):
         **({'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN']} if os.environ.get('GITHUB_TOKEN') else {})})
     with urllib.request.urlopen(req, timeout=20) as r:
         return json.load(r)
+
+
+def web_version(repo, path, pattern, before):
+    info = api(f'repos/{USER}/{repo}/contents/{path}')
+    code = api(f"repos/{USER}/{repo}/git/blobs/{info['sha']}")['content']
+    v = re.search(pattern, base64.b64decode(code).decode('utf-8')).group(1)
+    if before and before['version'] == v:            # same version: keep the day it first appeared
+        return before
+    commit = api(f'repos/{USER}/{repo}/commits?path={path}&per_page=1')[0]
+    return {'version': v, 'date': local_day(commit['commit']['committer']['date'])}
 
 
 def version(tag):
@@ -106,6 +118,14 @@ def main():
             # the full list keeps every version ever seen (the releases are replaced, so the file is the record)
             known[(repo, by_day[d]['v'])] = {'date': d, 'time': by_day[d]['t'], 'repo': repo, 'app': name, 'version': by_day[d]['v'],
                                              'text': u['text'], 'url': u['url']}
+    for repo, (file, pattern) in WEB_APPS.items():
+        before = (json.loads(old).get('versions', {}) if old else {}).get(repo)
+        try:
+            versions[repo] = web_version(repo, file, pattern, before)
+        except Exception as e:                       # keep the last known version
+            print(f'{repo}: {e}', file=sys.stderr)
+            if before:
+                versions[repo] = before
     updates.sort(key=lambda u: (u['date'], u['time']), reverse=True)
     history = sorted(known.values(), key=lambda h: (h['date'], h.get('time', ''), h['app']), reverse=True)
     data = {'versions': versions, 'updates': updates, 'history': history}
