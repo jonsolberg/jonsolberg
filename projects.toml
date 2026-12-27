@@ -296,5 +296,5 @@ image = "assets/naughtylistcaper.webp"
 tagline = "Point-and-click: get Barnaby off Santa's Naughty List."
 section = "games"
 blurb = "A point-and-click adventure in the old pirate-island style: bad boy Barnaby Sneer heads for the North Pole to get his name off Santa's Naughty List."
-platform = "Browser · Android"
-links = [ ["Play", "/Games/NaughtyListCaper/"], ["Android app", "/Games/NaughtyListCaper/Android/NaughtyListCaper.apk"] ]
+platform = "Browser"
+links = [ ["Play", "/Games/NaughtyListCaper/"] ]
