@@ -16,6 +16,10 @@
    "version": "2.50",
    "date": "2026-11-22"
   },
+  "BossMD200-Control": {
+   "version": "0.3.2",
+   "date": "2026-12-27"
+  },
   "hxstompcontrol": {
    "version": "0.6.44",
    "date": "2026-12-25"
@@ -58,6 +62,15 @@
   }
  },
  "updates": [
+  {
+   "date": "2026-12-27",
+   "time": "01:49",
+   "repo": "BossMD200-Control",
+   "title": "MD-200 Control 0.3.2",
+   "text": "Heart on the support button, as in the other apps",
+   "url": "https://github.com/jonsolberg/BossMD200-Control/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-12-25",
    "time": "00:31",
@@ -177,6 +190,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2026-12-27",
+   "time": "01:49",
+   "repo": "BossMD200-Control",
+   "app": "MD-200 Control",
+   "version": "0.3.2",
+   "text": "Heart on the support button, as in the other apps",
+   "url": "https://github.com/jonsolberg/BossMD200-Control/releases"
+  },
   {
    "date": "2026-12-25",
    "time": "00:31",
