@@ -253,7 +253,7 @@ name = "Dager"
 image = "assets/dager.webp"
 tagline = "A living wallpaper: a lake that goes from melting ice to today, under the real sun and weather."
 section = "everyday"
-blurb = "A living picture for your screen: people settle by a lake, from the Ice Age to today, under the real sun, moon and weather. Play music, and the lake ripples to the bass, the reeds sway and the stars twinkle."
+blurb = "A living picture of a lake and the people who live by it, from the Ice Age to today, with the real sun, moon and weather. It reacts to sound, such as music."
 platform = "Web · Windows · Ubuntu"
 links = [ ["Open Dager", "https://jonsolberg.github.io/Dager/"], ["Windows wallpaper", "https://jonsolberg.github.io/Dager/Dager-Lively.zip"] ]
 
