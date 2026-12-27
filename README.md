@@ -65,14 +65,21 @@ Editor and presets for the Wampler Terraform pedal.<br>
 <sub><a href="https://jonsolberg.github.io/wamplerterraformcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/wamplerterraformcontrol/releases/latest/download/TerraformControl.apk">Android app</a> · <a href="https://github.com/jonsolberg/wamplerterraformcontrol">Source</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/jonsolberg/BossMD200-Control"><img src="assets/md200.webp" alt="MD-200 Control" width="100%"></a>
+<h3><a href="https://github.com/jonsolberg/BossMD200-Control">MD-200 Control</a></h3>
+<sub>Web · Android · <a href="https://github.com/jonsolberg/BossMD200-Control/releases/tag/v0.3.2">v0.3.2</a></sub><br>
+Editor and presets for the BOSS MD-200 modulation pedal.<br>
+<sub><a href="https://jonsolberg.github.io/BossMD200-Control/">Web editor</a> · <a href="https://github.com/jonsolberg/BossMD200-Control/releases/latest/download/MD200Control.apk">Android app</a> · <a href="https://github.com/jonsolberg/BossMD200-Control">Source</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/rc500editor"><img src="assets/rc500.webp" alt="RC-500 Editor" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/rc500editor">RC-500 Editor</a></h3>
 <sub>Web · Android · <a href="https://github.com/jonsolberg/rc500editor/releases/tag/v2.50">v2.50</a></sub><br>
 Editor and live control for the BOSS RC-500 looper over its USB port.<br>
 <sub><a href="https://jonsolberg.github.io/rc500editor/">Web editor</a> · <a href="https://github.com/jonsolberg/rc500editor/releases/latest/download/RC500Editor.apk">Android app</a> · <a href="https://github.com/jonsolberg/rc500editor">Source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/efx-le-loop-swither-editor"><img src="assets/efx-le.webp" alt="EFX-LE Editor" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/efx-le-loop-swither-editor">EFX-LE Editor</a></h3>
@@ -80,6 +87,8 @@ Editor and live control for the BOSS RC-500 looper over its USB port.<br>
 Editor and live control for the Musicom Lab EFX-LE loop switcher.<br>
 <sub><a href="https://jonsolberg.github.io/efx-le-loop-swither-editor/">Web editor</a> · <a href="https://github.com/jonsolberg/efx-le-loop-swither-editor">Source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/midi_muppet_max"><img src="assets/midimuppet-editor.webp" alt="MIDI Muppet Max" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/midi_muppet_max">MIDI Muppet Max</a></h3>
@@ -87,8 +96,6 @@ Editor and live control for the Musicom Lab EFX-LE loop switcher.<br>
 DIY MIDI foot switch you set up in the browser: pick your pedal, pick a command for every switch.<br>
 <sub><a href="https://jonsolberg.github.io/midi_muppet_max/">Web editor</a> · <a href="https://github.com/jonsolberg/midi_muppet_max/releases/latest/download/MidiMuppetMax.apk">Android app</a> · <a href="https://github.com/jonsolberg/midi_muppet_max#hardware">Build guide</a> · <a href="https://github.com/jonsolberg/midi_muppet_max">Source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/Trampa"><img src="assets/trampa.webp" alt="Trampa" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/Trampa">Trampa</a></h3>
@@ -96,7 +103,6 @@ DIY MIDI foot switch you set up in the browser: pick your pedal, pick a command 
 DIY ESP32 Bluetooth foot switch: page turner, keyboard or MIDI controller, set up in the browser.<br>
 <sub><a href="https://jonsolberg.github.io/trampa/">Web editor</a> · <a href="https://github.com/jonsolberg/trampa/tree/main/hardware">Build guide</a> · <a href="https://github.com/jonsolberg/Trampa">Source</a></sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
