@@ -291,7 +291,7 @@ links = [ ["Play", "/Games/WakeTheBear/"] ]
 [[project]]
 name = "The Naughty List Caper"
 hidden = true
-repo = "naughtylistcaper"
+repo = "BarnabySneer"
 image = "assets/naughtylistcaper.webp"
 tagline = "Point-and-click: get Barnaby off Santa's Naughty List."
 section = "games"
