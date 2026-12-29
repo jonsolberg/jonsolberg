@@ -149,6 +149,6 @@ d = ImageDraw.Draw(bg)
 d.text((88, 92), "JONSOLBERG.SE", font=inter_b, fill=(255, 150, 70))
 d.text((78, 125), "Jon Solberg", font=serif_b, fill=(245, 245, 240))
 d.text((88, 255), "Free apps for musicians, bakers", font=inter, fill=(205, 215, 225))
-d.text((88, 297), "and tea lovers – and a few games.", font=inter, fill=(205, 215, 225))
+d.text((88, 297), "and mushroom pickers – and a few games.", font=inter, fill=(205, 215, 225))
 
 bg.save(OUT, quality=88, optimize=True, progressive=True)
