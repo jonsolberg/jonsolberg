@@ -172,7 +172,7 @@ def main():
     out.append(
         '\n<p align="center"><sub>This page updates itself every day from '
         f'<a href="https://github.com/{USER}/{USER}/blob/main/projects.toml">projects.toml</a> '
-        "and my public repositories · All my code is licensed under GPL v3</sub></p>\n"
+        "and my public repositories · My apps are licensed under GPL v3</sub></p>\n"
     )
 
     text = "".join(out)

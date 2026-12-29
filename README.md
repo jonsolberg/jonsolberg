@@ -137,4 +137,4 @@ A living picture of a lake, from the Ice Age to today, with the real sun and wea
 </tr>
 </table>
 
-<p align="center"><sub>This page updates itself every day from <a href="https://github.com/jonsolberg/jonsolberg/blob/main/projects.toml">projects.toml</a> and my public repositories · All my code is licensed under GPL v3</sub></p>
+<p align="center"><sub>This page updates itself every day from <a href="https://github.com/jonsolberg/jonsolberg/blob/main/projects.toml">projects.toml</a> and my public repositories · My apps are licensed under GPL v3</sub></p>
