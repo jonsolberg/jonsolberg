@@ -58,18 +58,18 @@ Editor and 300-preset library for the Strymon Iridium.<br>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/jonsolberg/wamplerterraformcontrol"><img src="assets/terraform.webp" alt="Terraform Control" width="100%"></a>
+<a href="https://github.com/jonsolberg/wamplerterraformcontrol"><img src="assets/terraform-web.webp" alt="Terraform Control" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/wamplerterraformcontrol">Terraform Control</a></h3>
-<sub>Web · Android · <a href="https://github.com/jonsolberg/wamplerterraformcontrol/releases/tag/v1.0.6">v1.0.6</a></sub><br>
+<sub>Web · <a href="https://github.com/jonsolberg/wamplerterraformcontrol/releases/tag/v1.0.6">v1.0.6</a></sub><br>
 Editor and presets for the Wampler Terraform pedal.<br>
-<sub><a href="https://jonsolberg.github.io/wamplerterraformcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/wamplerterraformcontrol/releases/latest/download/TerraformControl.apk">Android app</a> · <a href="https://github.com/jonsolberg/wamplerterraformcontrol">Source</a></sub>
+<sub><a href="https://jonsolberg.github.io/wamplerterraformcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/wamplerterraformcontrol">Source</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/jonsolberg/BossMD200-Control"><img src="assets/md200.webp" alt="MD-200 Control" width="100%"></a>
+<a href="https://github.com/jonsolberg/BossMD200-Control"><img src="assets/md200-web.webp" alt="MD-200 Control" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/BossMD200-Control">MD-200 Control</a></h3>
-<sub>Web · Android · <a href="https://github.com/jonsolberg/BossMD200-Control/releases/tag/v0.3.2">v0.3.2</a></sub><br>
+<sub>Web · <a href="https://github.com/jonsolberg/BossMD200-Control/releases/tag/v0.3.2">v0.3.2</a></sub><br>
 Editor and presets for the BOSS MD-200 modulation pedal.<br>
-<sub><a href="https://jonsolberg.github.io/BossMD200-Control/">Web editor</a> · <a href="https://github.com/jonsolberg/BossMD200-Control/releases/latest/download/MD200Control.apk">Android app</a> · <a href="https://github.com/jonsolberg/BossMD200-Control">Source</a></sub>
+<sub><a href="https://jonsolberg.github.io/BossMD200-Control/">Web editor</a> · <a href="https://github.com/jonsolberg/BossMD200-Control">Source</a></sub>
 </td>
 </tr>
 <tr>
