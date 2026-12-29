@@ -111,22 +111,22 @@ links = [ ["Web editor", "https://jonsolberg.github.io/strymoniridiumcontrol/"],
 [[project]]
 repo = "wamplerterraformcontrol"
 name = "Terraform Control"
-image = "assets/terraform.webp"
+image = "assets/terraform-web.webp"
 tagline = "Editor and presets for the Wampler Terraform pedal."
 section = "music"
-blurb = "Editor and preset library for the Wampler Terraform modulation pedal: all 11 effects, knobs on screen, tempo and 128 presets over USB or Bluetooth MIDI."
-platform = "Web · Android"
-links = [ ["Web editor", "https://jonsolberg.github.io/wamplerterraformcontrol/"], ["Android app", "https://github.com/jonsolberg/wamplerterraformcontrol/releases/latest/download/TerraformControl.apk"] ]
+blurb = "Editor and preset library for the Wampler Terraform modulation pedal: all 11 effects, knobs on screen, tempo, MIDI clock and 128 presets. Runs in the browser, on a phone too."
+platform = "Web"
+links = [ ["Web editor", "https://jonsolberg.github.io/wamplerterraformcontrol/"] ]
 
 [[project]]
 repo = "BossMD200-Control"
 name = "MD-200 Control"
-image = "assets/md200.webp"
+image = "assets/md200-web.webp"
 tagline = "Editor and presets for the BOSS MD-200 modulation pedal."
 section = "music"
-blurb = "Editor and preset library for the BOSS MD-200 modulation pedal: all 12 modes, knobs on screen and a library for its 127 memories over USB or Bluetooth MIDI."
-platform = "Web · Android"
-links = [ ["Web editor", "https://jonsolberg.github.io/BossMD200-Control/"], ["Android app", "https://github.com/jonsolberg/BossMD200-Control/releases/latest/download/MD200Control.apk"] ]
+blurb = "Editor and preset library for the BOSS MD-200 modulation pedal: all 12 modes, knobs on screen, MIDI clock and a library for its 127 memories. Runs in the browser, on a phone too."
+platform = "Web"
+links = [ ["Web editor", "https://jonsolberg.github.io/BossMD200-Control/"] ]
 
 [[project]]
 repo = "klang"

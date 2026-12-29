@@ -166,7 +166,7 @@
    "time": "14:41",
    "repo": "wamplerterraformcontrol",
    "title": "Terraform Control 1.0.6",
-   "text": "About tab; Install note; Web editor: the pedal looks like the real one, as in the Android app; Check for new versions on GitHub",
+   "text": "The pedal in the web editor looks like the real one",
    "url": "https://github.com/jonsolberg/wamplerterraformcontrol/releases",
    "kind": "update"
   },
@@ -979,7 +979,7 @@
    "repo": "wamplerterraformcontrol",
    "app": "Terraform Control",
    "version": "1.0.6",
-   "text": "About tab; Install note; Web editor: the pedal looks like the real one, as in the Android app; Check for new versions on GitHub",
+   "text": "The pedal in the web editor looks like the real one",
    "url": "https://github.com/jonsolberg/wamplerterraformcontrol/releases"
   },
   {

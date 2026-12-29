@@ -12,13 +12,15 @@ from zoneinfo import ZoneInfo
 USER = 'jonsolberg'
 TZ = ZoneInfo('Europe/Stockholm')
 APPS = {
-    'plektrum': 'Plektrum', 'strymoniridiumcontrol': 'Iridium Control', 'wamplerterraformcontrol': 'Terraform Control',
-    'rc500editor': 'RC-500 Editor', 'BossMD200-Control': 'MD-200 Control', 'hxstompcontrol': 'HX Stomp Control', 'midi_muppet_max': 'MIDI Muppet Max',
+    'plektrum': 'Plektrum', 'strymoniridiumcontrol': 'Iridium Control',
+    'rc500editor': 'RC-500 Editor', 'hxstompcontrol': 'HX Stomp Control', 'midi_muppet_max': 'MIDI Muppet Max',
     'tactus': 'Tactus', 'levain': 'Levain', 'lamell': 'Lamell',
     'efx-le-loop-swither-editor': 'EFX-LE Editor', 'Side-B': 'Side B', 'stamma': 'Stämma', 'trampa': 'Trampa',
 }
 # Web apps without releases: their version is read from their own code
-WEB_APPS = {'Dager': ('index.html', r"const VERSION = '([\d.]+)'")}
+WEB_APPS = {'Dager': ('index.html', r"const VERSION = '([\d.]+)'"),
+            'wamplerterraformcontrol': ('web/index.html', r"const VERSION = '([\d.]+)'"),
+            'BossMD200-Control': ('web/index.html', r"const VERSION = '([\d.]+)'")}
 DAYS_PER_APP = 6
 SKIP = re.compile(r'^(Merge|Update project overview|Cache-bust|Screenshot|README|Release workflow|Rename|Docs?:|Bump)', re.I)
 
@@ -127,6 +129,9 @@ def main():
             if before:
                 versions[repo] = before
     updates.sort(key=lambda u: (u['date'], u['time']), reverse=True)
+    for h in known.values():                         # web only now: their releases are gone
+        if h['repo'] in WEB_APPS:
+            h['url'] = f"https://github.com/{USER}/{h['repo']}"
     history = sorted(known.values(), key=lambda h: (h['date'], h.get('time', ''), h['app']), reverse=True)
     data = {'versions': versions, 'updates': updates, 'history': history}
     os.makedirs('site', exist_ok=True)
