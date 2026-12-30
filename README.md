@@ -51,7 +51,7 @@ A metronome you feel: it buzzes the beat on your Garmin watch.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/strymoniridiumcontrol"><img src="assets/iridium.webp" alt="Iridium Control" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/strymoniridiumcontrol">Iridium Control</a></h3>
-<sub>Web · Android · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/tag/v1.3.2">v1.3.2</a></sub><br>
+<sub>Web · Android · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/tag/v1.3.3">v1.3.3</a></sub><br>
 Editor and 300-preset library for the Strymon Iridium.<br>
 <sub><a href="https://jonsolberg.github.io/strymoniridiumcontrol/">Web editor</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol/releases/latest/download/IridiumControl.apk">Android app</a> · <a href="https://github.com/jonsolberg/strymoniridiumcontrol">Source</a></sub>
 </td>
