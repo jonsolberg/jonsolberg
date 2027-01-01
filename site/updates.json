@@ -41,8 +41,8 @@
    "date": "2026-12-13"
   },
   "stamma": {
-   "version": "1.22.3",
-   "date": "2026-12-21"
+   "version": "1.23.0",
+   "date": "2027-01-01"
   },
   "trampa": {
    "version": "1.1.0",
@@ -62,6 +62,15 @@
   }
  },
  "updates": [
+  {
+   "date": "2027-01-01",
+   "time": "16:17",
+   "repo": "stamma",
+   "title": "Stämma 1.23.0",
+   "text": "Capo: open chords instead of barre chords, with a capo where it helps (Easiest, no capo, or capo 1–7)",
+   "url": "https://github.com/jonsolberg/stamma/releases",
+   "kind": "update"
+  },
   {
    "date": "2026-12-30",
    "time": "16:18",
@@ -172,6 +181,15 @@
   }
  ],
  "history": [
+  {
+   "date": "2027-01-01",
+   "time": "16:17",
+   "repo": "stamma",
+   "app": "Stämma",
+   "version": "1.23.0",
+   "text": "Capo: open chords instead of barre chords, with a capo where it helps (Easiest, no capo, or capo 1–7)",
+   "url": "https://github.com/jonsolberg/stamma/releases"
+  },
   {
    "date": "2026-12-30",
    "time": "16:18",
