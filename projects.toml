@@ -9,7 +9,7 @@
 # Only projects with a [[project]] block here are shown.
 # Add hidden = true to a block to keep it off the page.
 
-site = "https://jonsolberg.se:8080"
+site = "https://jonsolberg.se"
 kofi = "https://ko-fi.com/jonsolberg"
 email = "github@jonsolberg.se"
 
