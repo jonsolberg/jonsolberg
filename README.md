@@ -1,9 +1,9 @@
-<p align="center"><a href="https://jonsolberg.se:8080"><img src="assets/header-code-music-4.jpg" alt="Jon Solberg – apps and games" width="100%"></a></p>
+<p align="center"><a href="https://jonsolberg.se"><img src="assets/header-code-music-4.jpg" alt="Jon Solberg – apps and games" width="100%"></a></p>
 
-<p align="center"><a href="https://jonsolberg.se:8080">🌐 Website</a> &nbsp;·&nbsp; <a href="https://jonsolberg.se:8080/tools.html">🧰 Tools</a> &nbsp;·&nbsp; <a href="https://jonsolberg.se:8080/music.html">🎸 Music</a> &nbsp;·&nbsp; <a href="https://jonsolberg.se:8080/games.html">🎮 Games</a> &nbsp;·&nbsp; <a href="https://ko-fi.com/jonsolberg">❤️ Support me</a> &nbsp;·&nbsp; <a href="mailto:github@jonsolberg.se">✉️ github@jonsolberg.se</a></p>
+<p align="center"><a href="https://jonsolberg.se">🌐 Website</a> &nbsp;·&nbsp; <a href="https://jonsolberg.se/tools.html">🧰 Tools</a> &nbsp;·&nbsp; <a href="https://jonsolberg.se/music.html">🎸 Music</a> &nbsp;·&nbsp; <a href="https://jonsolberg.se/games.html">🎮 Games</a> &nbsp;·&nbsp; <a href="https://ko-fi.com/jonsolberg">❤️ Support me</a> &nbsp;·&nbsp; <a href="mailto:github@jonsolberg.se">✉️ github@jonsolberg.se</a></p>
 
 <p align="center"><i>I make free apps for musicians – pedal editors, an eight-track portastudio, an app that takes songs apart into their instruments, a chord and scale toolbox, a metronome for your watch – plus a few everyday helpers and some games you can play in the browser. The apps are open source under GPL v3.</i></p>
-<p align="center">By day I work with IT strategy, requirements and information architecture – see my <a href="https://jonsolberg.se:8080">portfolio and CV</a>.</p>
+<p align="center">By day I work with IT strategy, requirements and information architecture – see my <a href="https://jonsolberg.se">portfolio and CV</a>.</p>
 
 <h2 align="center">For musicians</h2>
 
