@@ -21,6 +21,8 @@ APPS = {
 WEB_APPS = {'Dager': ('index.html', r"const VERSION = '([\d.]+)'"),
             'wamplerterraformcontrol': ('web/index.html', r"const VERSION = '([\d.]+)'"),
             'BossMD200-Control': ('web/index.html', r"const VERSION = '([\d.]+)'")}
+# The day an app was published, when its commits are about everything there is
+FIRST_DAY = {'kika': '2027-01-02'}
 DAYS_PER_APP = 6
 SKIP = re.compile(r'^(Merge|Update project overview|Cache-bust|Screenshot|README|Release workflow|Rename|Docs?:|Bump)', re.I)
 
@@ -114,7 +116,7 @@ def main():
             if best is None or vkey(v) > vkey(best['v']):
                 by_day[d] = {'v': v, 't': local_time(r['published_at'])}
         for d in sorted(by_day, reverse=True)[:DAYS_PER_APP]:
-            u = {'date': d, 'time': by_day[d]['t'], 'repo': repo, 'title': f"{name} {by_day[d]['v']}", 'text': changes(repo, d),
+            u = {'date': d, 'time': by_day[d]['t'], 'repo': repo, 'title': f"{name} {by_day[d]['v']}", 'text': 'First release' if FIRST_DAY.get(repo) == d else changes(repo, d),
                  'url': f'https://github.com/{USER}/{repo}/releases', 'kind': 'update'}
             updates.append(u)
             # the full list keeps every version ever seen (the releases are replaced, so the file is the record)
