@@ -136,7 +136,7 @@ A living picture of a lake, from the Ice Age to today, with the real sun and wea
 <td width="50%" valign="top">
 <a href="https://github.com/jonsolberg/kika"><img src="assets/kika.webp" alt="Kika" width="100%"></a>
 <h3><a href="https://github.com/jonsolberg/kika">Kika</a></h3>
-<sub>Windows · <a href="https://github.com/jonsolberg/kika/releases/tag/v2.4.4">v2.4.4</a></sub><br>
+<sub>Windows · <a href="https://github.com/jonsolberg/kika/releases/tag/v2.4.6">v2.4.6</a></sub><br>
 Monitor and control ComfyUI from your phone.<br>
 <sub><a href="https://github.com/jonsolberg/kika/releases/latest/download/Kika.exe">Windows app</a> · <a href="https://github.com/jonsolberg/kika">Source</a></sub>
 </td>
