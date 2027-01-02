@@ -259,6 +259,16 @@ links = [ ["Open Dager", "https://jonsolberg.github.io/Dager/"], ["Windows wallp
 # --- Games (source not public) -------------------------------------------
 
 [[project]]
+repo = "kika"
+name = "Kika"
+image = "assets/kika.webp"
+tagline = "Monitor and control ComfyUI from your phone."
+section = "everyday"
+blurb = "See what ComfyUI is doing, browse the results, manage the queue and send new jobs, from your phone. Works on your home network, encrypted and with a password."
+platform = "Windows"
+links = [ ["Windows app", "https://github.com/jonsolberg/kika/releases/latest/download/Kika.exe"] ]
+
+[[project]]
 name = "Crossroads"
 hidden = true   # only reachable by direct link for now
 image = "assets/crossroads.webp"
