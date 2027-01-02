@@ -133,7 +133,13 @@ Identify Swedish mushrooms and find your way back to your spots.<br>
 A living picture of a lake, from the Ice Age to today, with the real sun and weather. It reacts to sound.<br>
 <sub><a href="https://jonsolberg.github.io/Dager/">Open Dager</a> · <a href="https://jonsolberg.github.io/Dager/Dager-Lively.zip">Windows wallpaper</a> · <a href="https://github.com/jonsolberg/Dager">Source</a></sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://github.com/jonsolberg/kika"><img src="assets/kika.webp" alt="Kika" width="100%"></a>
+<h3><a href="https://github.com/jonsolberg/kika">Kika</a></h3>
+<sub>Windows · <a href="https://github.com/jonsolberg/kika/releases/tag/v2.4.2">v2.4.2</a></sub><br>
+Monitor and control ComfyUI from your phone.<br>
+<sub><a href="https://github.com/jonsolberg/kika/releases/latest/download/Kika.exe">Windows app</a> · <a href="https://github.com/jonsolberg/kika">Source</a></sub>
+</td>
 </tr>
 </table>
 
