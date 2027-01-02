@@ -15,7 +15,7 @@ APPS = {
     'plektrum': 'Plektrum', 'strymoniridiumcontrol': 'Iridium Control',
     'rc500editor': 'RC-500 Editor', 'hxstompcontrol': 'HX Stomp Control', 'midi_muppet_max': 'MIDI Muppet Max',
     'tactus': 'Tactus', 'levain': 'Levain', 'lamell': 'Lamell',
-    'efx-le-loop-swither-editor': 'EFX-LE Editor', 'Side-B': 'Side B', 'stamma': 'Stämma', 'trampa': 'Trampa',
+    'efx-le-loop-swither-editor': 'EFX-LE Editor', 'Side-B': 'Side B', 'stamma': 'Stämma', 'trampa': 'Trampa', 'kika': 'Kika',
 }
 # Web apps without releases: their version is read from their own code
 WEB_APPS = {'Dager': ('index.html', r"const VERSION = '([\d.]+)'"),
