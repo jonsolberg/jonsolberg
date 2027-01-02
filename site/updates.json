@@ -71,7 +71,7 @@
    "time": "20:38",
    "repo": "kika",
    "title": "Kika 2.4.2",
-   "text": "Https, device approval, notifications and idle stop, 1.3.0; Kika: status page for ComfyUI; Live preview switch, off by default; Install from a zip; Hide all…",
+   "text": "First release",
    "url": "https://github.com/jonsolberg/kika/releases",
    "kind": "update"
   },
@@ -191,7 +191,7 @@
    "repo": "kika",
    "app": "Kika",
    "version": "2.4.2",
-   "text": "Https, device approval, notifications and idle stop, 1.3.0; Kika: status page for ComfyUI; Live preview switch, off by default; Install from a zip; Hide all…",
+   "text": "First release",
    "url": "https://github.com/jonsolberg/kika/releases"
   },
   {
